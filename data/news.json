@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T22:41:14+00:00",
+ "generated": "2026-11-30T08:26:13+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-11-29T22:41:14+00:00",
+   "date": "2026-11-30T08:26:13+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-11-29T22:41:14+00:00",
+   "date": "2026-11-30T08:26:13+00:00",
    "countries": []
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-11-29T22:41:14+00:00",
+   "date": "2026-11-30T08:26:13+00:00",
    "countries": []
   },
   {
@@ -38,7 +38,7 @@
    "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-11-29T22:41:14+00:00",
+   "date": "2026-11-30T08:26:13+00:00",
    "countries": []
   },
   {
@@ -46,24 +46,141 @@
    "url": "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-11-29T22:41:14+00:00",
+   "date": "2026-11-30T08:26:13+00:00",
    "countries": []
   },
   {
-   "title": "Boris Vujčić: Interview with Kurier",
-   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-11-28T08:00:00+00:00",
-   "countries": []
+   "title": "50 bps December rate hike could trigger bond volatility , shift foreign flows : SBI Research",
+   "url": "http://www.hongkongherald.com/news/279474115/50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research",
+   "source": "hongkongherald.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
   },
   {
-   "title": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2604",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-11-27T23:00:00+00:00",
-   "countries": []
+   "title": "Oman Business : Oman LNG outlines new growth , expansion plans",
+   "url": "https://www.gdnonline.com:443/Details/1414328/Oman-LNG-outlines-new-growth,-expansion-plans",
+   "source": "gdnonline.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "50 bps December rate hike could trigger bond volatility , shift foreign flows : SBI Research",
+   "url": "http://www.britainnews.net/news/279474115/50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research",
+   "source": "britainnews.net",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "Andy Burnham government dealt major vase is broken warning as bills set to soar",
+   "url": "https://www.dailystar.co.uk/news/latest-news/andy-burnhams-government-dealt-major-37927654",
+   "source": "dailystar.co.uk",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "SP Group asks Tata Sons for ₹25 , 000 - crore buyback to allow stake sale | Inside Shapoor Mistry Nov 23 letter",
+   "url": "https://www.livemint.com/companies/sp-group-asks-tata-sons-for-25-000-crore-buyback-to-allow-stake-sale-inside-shapoor-mistry-s-nov-23-letter-11796010917506.html",
+   "source": "livemint.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "Gábor Stier : Azerbaijan indispensable as Hungary seeks to end Russian gas imports by 2027 - INTERVIEW",
+   "url": "https://news.az/news/gbor-stier-azerbaijan-indispensable-as-hungary-seeks-to-end-russian-gas-imports-by-2027-interview",
+   "source": "news.az",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "Modi childhood friend wins 19 - year land battle : How a meeting with the PM changed the course of the dispute",
+   "url": "https://www.livemint.com/news/india/modis-childhood-friend-wins-19-year-land-battle-how-a-meeting-with-the-pm-changed-the-course-of-the-dispute-11796013406910.html",
+   "source": "livemint.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "Morning Bid : Mr Huang goes to Washington",
+   "url": "https://www.aol.com/articles/morning-bid-mr-huang-goes-053106000.html",
+   "source": "aol.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "BoJ Ueda Signals Further Tightening as Core Inflation Could Exceed 3 %",
+   "url": "https://www.actionforex.com/live-comments/662463-bojs-ueda-signals-further-tightening-as-core-inflation-could-exceed-3/",
+   "source": "actionforex.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "For the first time , Tukaram Mundhe suspends an FDA officer for failing to act on Goras Bhandar inspection reports",
+   "url": "https://www.livemint.com/news/india/for-the-first-time-tukaram-mundhe-suspends-an-fda-officer-for-failing-to-act-on-goras-bhandar-inspection-reports-11796017535278.html",
+   "source": "livemint.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "Three forces dragging global markets into the red",
+   "url": "https://www.aol.com/articles/three-forces-dragging-global-markets-060000000.html",
+   "source": "aol.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "Gold , silver rates today : 50 bps or 25 bps how may US Fed rate hike impact MCX gold , silver prices in India ? Explained",
+   "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-50-bps-or-25-bps-how-may-us-fed-rate-hike-impact-mcx-gold-silver-prices-in-india-explained-11796009288967.html",
+   "source": "livemint.com",
+   "theme": "press",
+   "date": "2026-11-30T06:45:00+00:00"
+  },
+  {
+   "title": "50 bps December rate hike could trigger bond volatility , shift foreign flows : SBI Research",
+   "url": "http://www.newzealandstar.com/news/279474115/50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research",
+   "source": "newzealandstar.com",
+   "theme": "press",
+   "date": "2026-11-30T05:45:00+00:00"
+  },
+  {
+   "title": "JPMorgan Strategist Yuxuan Tang Sets Gold End - 2027 Mark at $4 , 600",
+   "url": "https://econotimes.com/JPMorgan-Strategist-Yuxuan-Tang-Sets-Gold-s-End-2027-Mark-at-4-600-1781602",
+   "source": "econotimes.com",
+   "theme": "press",
+   "date": "2026-11-30T05:45:00+00:00"
+  },
+  {
+   "title": "Crypto $2 trillion question : What comes after the hype ?",
+   "url": "https://www.thenationalnews.com/future/technology/2026/11/30/cryptos-2-trillion-question-what-comes-after-the-hype/",
+   "source": "thenationalnews.com",
+   "theme": "press",
+   "date": "2026-11-30T05:45:00+00:00"
+  },
+  {
+   "title": "Tata Investment shares rise 4 % as Bombay HC allows Tata Sons board meeting today",
+   "url": "https://www.moneycontrol.com/news/business/markets/tata-investment-shares-rise-4-as-bombay-hc-allows-tata-sons-board-meeting-today-14091525.html",
+   "source": "moneycontrol.com",
+   "theme": "press",
+   "date": "2026-11-30T05:45:00+00:00"
+  },
+  {
+   "title": "Kenyan civil servants to retain full pension contributions after early exit from public service",
+   "url": "https://kenya-today.com/report-kenyan-civil-servants-to-retain-full-pension-contributions-after-early-exit-from-public-service-35380/",
+   "source": "kenya-today.com",
+   "theme": "press",
+   "date": "2026-11-30T05:45:00+00:00"
+  },
+  {
+   "title": "Jindal Drilling shares rally over 15 % after receiving contracts worth Rs 1 , 143 crore from ONGC",
+   "url": "https://www.moneycontrol.com/news/business/markets/jindal-drilling-shares-rally-over-15-after-receiving-contracts-worth-rs-1-143-crore-from-ongc-14091532.html",
+   "source": "moneycontrol.com",
+   "theme": "press",
+   "date": "2026-11-30T05:45:00+00:00"
+  },
+  {
+   "title": "50 bps December rate hike could trigger bond volatility , shift foreign flows : SBI Research",
+   "url": "http://www.tucsonpost.com/news/279474115/50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research",
+   "source": "tucsonpost.com",
+   "theme": "press",
+   "date": "2026-11-30T05:45:00+00:00"
   }
  ],
  "countries": {
@@ -73,77 +190,7 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "George Russell loses to Kimi Antonelli in Qatar after board is stuck under Mercedes",
-    "url": "https://www.abc.net.au/news/2026-11-30/george-russell-loses-to-kimi-antonelli-in-qatar/107441060",
-    "source": "abc.net.au",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "Media distortions about inflation surge to a new record high",
-    "url": "http://www.greekherald.com/news/279473770/media-distortions-about-inflation-surge-to-a-new-record-high",
-    "source": "greekherald.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
-    "url": "http://www.sitkasentinel.com/stories/tiny-caribbean-island-turns-to-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program-ends,189680",
-    "source": "sitkasentinel.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "Google paused data centers in Belgium and Virginia in the same week , exposing AI policy split",
-    "url": "https://fortune.com/2026/11/29/google-belgium-data-center-halt-us-europe-ai-policy/",
-    "source": "fortune.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
-    "url": "http://www.stardem.com/ap/world/tiny-caribbean-island-turns-to-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program/article_fec609bc-40fc-54ac-aae7-29b66e0bb5db.html",
-    "source": "stardem.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
-    "url": "https://www.niagarafallsreview.ca/business/tiny-caribbean-island-turns-to-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program-ends/article_6da0c002-aed6-5e49-bd3f-e5e4f59e5c30.html",
-    "source": "niagarafallsreview.ca",
-    "theme": "press",
-    "date": "2026-11-29T21:30:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
-    "url": "http://www.rockymounttelegram.com/news/world/tiny-caribbean-island-turns-to-bitcoin-tycoon-to-help-save-its-economy-as-citizenship-program/article_c44cbccc-d8c7-5f61-aaf2-fa03d18c7721.html",
-    "source": "rockymounttelegram.com",
-    "theme": "press",
-    "date": "2026-11-29T21:30:00+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "BE"
     ]
@@ -155,77 +202,7 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Why haredi life is the backbone of Jewish continuity",
-    "url": "http://www.jpost.com/opinion/article-916065",
-    "source": "jpost.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Conservatives and far - right lead Spain PM and allies , with half votes counted",
-    "url": "https://www.borehamwoodtimes.co.uk/news/national/26772200.conservatives-far-right-lead-spains-pm-allies-half-votes-counted/",
-    "source": "borehamwoodtimes.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "newsroomamerica . com",
-    "url": "https://newsroomamerica.com/?before=125405",
-    "source": "newsroomamerica.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Alzina and the curse of Columbus | Ross Eric Gibson , Local History",
-    "url": "https://www.santacruzsentinel.com/2026/11/29/alzina-and-the-curse-of-columbus-ross-eric-gibson-local-history/",
-    "source": "santacruzsentinel.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Conservatives and far - right lead Spain PM and allies , with half votes counted",
-    "url": "https://www.wiltshiretimes.co.uk/news/national/26772200.conservatives-far-right-lead-spains-pm-allies-half-votes-counted/",
-    "source": "wiltshiretimes.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Conservatives and far - right lead Spain PM and allies , with half votes counted",
-    "url": "https://www.somersetcountygazette.co.uk/news/national/26772200.conservatives-far-right-lead-spains-pm-allies-half-votes-counted/",
-    "source": "somersetcountygazette.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Conservatives and far - right lead Spain PM and allies , with half votes counted",
-    "url": "https://www.warringtonguardian.co.uk/news/national/26772200.conservatives-far-right-lead-spains-pm-allies-half-votes-counted/",
-    "source": "warringtonguardian.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "FR"
     ]
@@ -237,7 +214,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "DE"
     ]
@@ -247,7 +224,7 @@
     "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "DE"
     ]
@@ -257,7 +234,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "DE"
     ]
@@ -267,7 +244,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261126_Strategiepapier.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "DE"
     ]
@@ -277,7 +254,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261123_DWD.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "DE"
     ]
@@ -287,7 +264,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "DE"
     ]
@@ -297,7 +274,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "DE"
     ]
@@ -307,7 +284,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261116_DataAct.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "DE"
     ]
@@ -319,7 +296,7 @@
     "url": "https://www.acer.europa.eu/news/acer-finds-latest-slovak-gas-transmission-tariff-proposal-not-aligned-eu-rules",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-11-29T22:41:14+00:00",
+    "date": "2026-11-30T08:26:13+00:00",
     "countries": [
      "SK"
     ]
@@ -339,405 +316,87 @@
   ],
   "GB": [
    {
-    "title": "Chancellor to write to households suggesting they consider fixing energy bills",
-    "url": "https://www.gazetteherald.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
-    "source": "gazetteherald.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
+    "title": "Payments systems Memorandum of Understanding",
+    "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-11-26T15:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Chancellor to write to households suggesting they consider fixing energy bills",
-    "url": "https://www.ledburyreporter.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
-    "source": "ledburyreporter.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
+    "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
+    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-11-26T12:33:57+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Chancellor to write to households suggesting they consider fixing energy bills",
-    "url": "https://www.barryanddistrictnews.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
-    "source": "barryanddistrictnews.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
+    "title": "Financial Policy Committee Record – November 2026",
+    "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-11-26T10:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Chancellor to write to households suggesting they consider fixing energy bills",
-    "url": "https://www.wiltshiretimes.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
-    "source": "wiltshiretimes.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
+    "title": "Regulators implement growth-friendly securitisation reforms",
+    "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-11-25T10:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Chancellor to write to households suggesting they consider fixing energy bills",
-    "url": "https://www.borehamwoodtimes.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
-    "source": "borehamwoodtimes.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
+    "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
+    "url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-11-24T16:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Boxing schedule for Dec 1 - 6 , 2026 : Benavidez - Cieslak , Ortiz , Azim , more",
-    "url": "https://www.badlefthook.com/boxing-schedule/120615/how-to-watch-david-benavidez-cieslak-vergil-ortiz-azim-walker-rocha-streaming-tv-schedule-boxing-news-2026",
-    "source": "badlefthook.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
+    "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
+    "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-11-23T10:00:00+00:00",
     "countries": [
      "GB"
-    ]
-   },
-   {
-    "title": "Chancellor to write to households suggesting they consider fixing energy bills",
-    "url": "https://www.warringtonguardian.co.uk/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
-    "source": "warringtonguardian.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Chancellor to write to households suggesting they consider fixing energy bills",
-    "url": "https://www.irvinetimes.com/news/national/26772911.chancellor-write-households-suggesting-consider-fixing-energy-bills/",
-    "source": "irvinetimes.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   }
-  ],
-  "NL": [
-   {
-    "title": "Van t Wout claims eighth gold of season as Shanghai short track meet concludes",
-    "url": "http://www.torontotelegraph.com/news/279473212/van-t-wout-claims-eighth-gold-of-season-as-shanghai-short-track-meet-concludes",
-    "source": "torontotelegraph.com",
-    "theme": "press",
-    "date": "2026-11-29T18:30:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "Prince Aurèle and Princess Estelle de Merode welcome first child",
-    "url": "https://www.hellomagazine.com/royalty/937872/prince-aurele-princess-estelle-de-merode-welcome-first-child/",
-    "source": "hellomagazine.com",
-    "theme": "press",
-    "date": "2026-11-29T16:45:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "AP News Summary at 8 : 43 a . m . EST",
-    "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-8-43-a-m-est/article_69643266-df9e-5130-b7ff-7b66e7fccac0.html",
-    "source": "hngnews.com",
-    "theme": "press",
-    "date": "2026-11-29T14:45:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "Skiing in China was once a luxury . Local manufacturers are slashing costs",
-    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/skiing-in-china-was-once-a-luxury-local-manufacturers-are-slashing-costs",
-    "source": "thestar.com.my",
-    "theme": "press",
-    "date": "2026-11-29T13:45:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "In Europe , Moderation Has Become a Rare Commodity",
-    "url": "https://english.aawsat.com/opinion/5346855-europe-moderation-has-become-rare-commodity",
-    "source": "english.aawsat.com",
-    "theme": "press",
-    "date": "2026-11-29T12:15:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "AP News Summary at 4 : 35 a . m . EST",
-    "url": "http://www.hngnews.com/nation_world/ap-news-summary-at-4-35-a-m-est/article_69643266-df9e-5130-b7ff-7b66e7fccac0.html",
-    "source": "hngnews.com",
-    "theme": "press",
-    "date": "2026-11-29T10:15:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "Signalling : Understanding the complexity of retrofitting ETCS",
-    "url": "https://www.railwaygazette.com/ertms/2026/11/29/understanding-the-complexity-of-retrofitting-etcs/",
-    "source": "railwaygazette.com",
-    "theme": "press",
-    "date": "2026-11-29T07:15:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "Governments urge households to stockpile emergency supplies amid growing global risks",
-    "url": "https://www.magnoliareporter.com/news_and_business/regional_news/article_781b18d3-f0b7-461a-83c2-4a7113373fd1.html",
-    "source": "magnoliareporter.com",
-    "theme": "press",
-    "date": "2026-11-29T07:15:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   }
-  ],
-  "IE": [
-   {
-    "title": "The fossil fuel endgame does not require a COP consensus",
-    "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/30/2003868609",
-    "source": "taipeitimes.com",
-    "theme": "press",
-    "date": "2026-11-29T21:15:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Carlow bowling teams do the double in Killarney - News",
-    "url": "https://www.carlow-nationalist.ie/news/carlow-bowling-teams-do-the-double-in-killarney_arid-20334199.html",
-    "source": "carlow-nationalist.ie",
-    "theme": "press",
-    "date": "2026-11-29T19:15:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Massive united kingdom high street store and 4 more collapse into administration",
-    "url": "https://www.dailyrecord.co.uk/news/uk-world-news/massive-uk-high-street-store-37926918",
-    "source": "dailyrecord.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T18:15:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Vue Reading to screen theatre , ballet and music this winter",
-    "url": "https://www.readingchronicle.co.uk/news/26760578.vue-reading-screen-theatre-ballet-music-winter/",
-    "source": "readingchronicle.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T16:45:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Darina Allen : Ireland has lots to learn from the nine principals of natural farming",
-    "url": "https://www.irishexaminer.com/food-columnists/arid-41942439.html",
-    "source": "irishexaminer.com",
-    "theme": "press",
-    "date": "2026-11-29T16:30:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Excel Tip of the Week index",
-    "url": "https://www.icaew.com/technical/technology/excel-community/tip-of-the-week-index",
-    "source": "icaew.com",
-    "theme": "press",
-    "date": "2026-11-29T16:15:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Unearthed Macroom time capsule was scarily accurate – 30 years on",
-    "url": "https://www.echolive.ie/corknews/arid-41943285.html",
-    "source": "echolive.ie",
-    "theme": "press",
-    "date": "2026-11-29T14:30:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "DWP boost worth £575 confirmed for millions of households",
-    "url": "https://www.birminghammail.co.uk/news/cost-of-living/dwp-payments-worth-575-confirmed-34956597",
-    "source": "birminghammail.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T13:45:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   }
-  ],
-  "CH": [
-   {
-    "title": "Iran conflict helps stir Gulf demand for bunkers and safe rooms",
-    "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-conflict-helps-stir-gulf-demand-for-bunkers-and-safe-rooms/articleshow/136275026.cms",
-    "source": "timesofindia.indiatimes.com",
-    "theme": "press",
-    "date": "2026-11-29T20:30:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "title": "Trump tariff war escalates as China , EU and allies push back – NaturalNews . com",
-    "url": "https://www.naturalnews.com/2026-11-29-tariff-war-escalates-china-eu-allies-push-back.html",
-    "source": "naturalnews.com",
-    "theme": "press",
-    "date": "2026-11-29T15:15:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "title": "Iran conflict helps stir Gulf demand for bunkers and safe rooms",
-    "url": "https://www.business-standard.com/world-news/iran-conflict-helps-stir-gulf-s-demand-for-bunkers-and-safe-rooms-126112900368_1.html",
-    "source": "business-standard.com",
-    "theme": "press",
-    "date": "2026-11-29T14:30:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "title": "Could potential US tariffs put the US - China trade truce at risk ?",
-    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/could-potential-us-tariffs-put-the-us-china-trade-truce-at-risk",
-    "source": "thestar.com.my",
-    "theme": "press",
-    "date": "2026-11-29T13:45:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "title": "Why Che Guevara is an odd narrator for Evita",
-    "url": "https://reason.com/2026/11/29/evitas-strange-conscience/",
-    "source": "reason.com",
-    "theme": "press",
-    "date": "2026-11-29T12:45:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "title": "Best winter wellness destinations to book now | Jefferson City News Tribune",
-    "url": "https://www.newstribune.com/news/2026/nov/29/best-winter-wellness-destinations-to-book-now/",
-    "source": "newstribune.com",
-    "theme": "press",
-    "date": "2026-11-29T12:30:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "title": "Ruth Jones MP : On Andy Burnham , the M4 , and being bolshy",
-    "url": "https://www.walesonline.co.uk/news/politics/ruth-jones-mp-andy-burnham-34959971",
-    "source": "walesonline.co.uk",
-    "theme": "press",
-    "date": "2026-11-29T05:15:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "title": "How the awareness of death brings more life",
-    "url": "https://dailypioneer.com/agenda/how-the-awareness-of-death-brings-more-life",
-    "source": "dailypioneer.com",
-    "theme": "press",
-    "date": "2026-11-28T20:30:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   }
-  ],
-  "AT": [
-   {
-    "title": "Arnold Schwarzenegger 12 - Workout Rule – How to Make Exercise Stick When Youre Starting from Scratch",
-    "url": "https://www.menshealth.com/uk/fitness/a74528859/arnold-schwarzenegger-12-workout-rule-beginners/",
-    "source": "menshealth.com",
-    "theme": "press",
-    "date": "2026-11-29T21:45:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   },
-   {
-    "title": "Austria Christmas House Sets World Record With Lights",
-    "url": "https://voiceofvienna.org/austria-christmas-house-world-record/",
-    "source": "voiceofvienna.org",
-    "theme": "press",
-    "date": "2026-11-29T20:30:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   },
-   {
-    "title": "Major OPEC+ members end meeting without disclosing 2027 production targets – Winnipeg Free Press",
-    "url": "https://www.winnipegfreepress.com/business/2026/11/29/major-opec-members-end-meeting-without-disclosing-2027-production-targets",
-    "source": "winnipegfreepress.com",
-    "theme": "press",
-    "date": "2026-11-29T20:30:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   },
-   {
-    "title": "Invisible Fronts : How Austria Is Stepping Up Its Efforts Against Disinformation and Subversion",
-    "url": "https://www.vindobona.org/article/invisible-fronts-how-austria-is-stepping-up-its-efforts-against-disinformation-and-subversion",
-    "source": "vindobona.org",
-    "theme": "press",
-    "date": "2026-11-29T16:45:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   },
-   {
-    "title": "Two suspected Ukrainian spies detained in Vienna",
-    "url": "http://www.europesun.com/news/279472589/two-suspected-ukrainian-spies-detained-in-vienna-media",
-    "source": "europesun.com",
-    "theme": "press",
-    "date": "2026-11-29T15:30:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   },
-   {
-    "title": "The ALPS International Visitor Program Celebrates Its 10th Anniversary",
-    "url": "https://www.vindobona.org/article/the-alps-international-visitor-program-celebrates-its-10th-anniversary",
-    "source": "vindobona.org",
-    "theme": "press",
-    "date": "2026-11-29T12:30:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   },
-   {
-    "title": "80 Years of the Federation of Austrian Industries : A Festive Atmosphere at the Hofburg",
-    "url": "https://www.vindobona.org/article/80-years-of-the-federation-of-austrian-industries-a-festive-atmosphere-at-the-hofburg",
-    "source": "vindobona.org",
-    "theme": "press",
-    "date": "2026-11-29T12:30:00+00:00",
-    "countries": [
-     "AT"
     ]
    }
   ],
   "EE": [
+   {
+    "title": "SSL Gold Cup Rio : Ecuador Fight Back in 1 / 16 Finals",
+    "url": "https://www.livesaildie.com/ecuadors-golden-sunday-comeback-headlines-ssl-gold-cup-1-16-finals",
+    "source": "livesaildie.com",
+    "theme": "press",
+    "date": "2026-11-30T05:45:00+00:00",
+    "countries": [
+     "EE"
+    ]
+   },
+   {
+    "title": "Ukraine war spreads across five seas - Investment Watch Blog",
+    "url": "https://www.investmentwatchblog.com/ukraine-war-spreads-across-five-seas/",
+    "source": "investmentwatchblog.com",
+    "theme": "press",
+    "date": "2026-11-30T02:45:00+00:00",
+    "countries": [
+     "EE"
+    ]
+   },
    {
     "title": "Chris Moseley obituary",
     "url": "https://www.theguardian.com/education/2026/nov/29/chris-moseley-obituary",
@@ -797,29 +456,19 @@
     "countries": [
      "EE"
     ]
-   },
-   {
-    "title": "NATO sends ships , jets east , Ireland rejects Russia drills over Ukraine threat",
-    "url": "https://www.marinecorpstimes.com/flashpoints/2022/01/24/nato-sends-ships-jets-east-ireland-rejects-russia-drills-over-ukraine-threat/",
-    "source": "marinecorpstimes.com",
-    "theme": "press",
-    "date": "2026-11-29T06:30:00+00:00",
-    "countries": [
-     "EE"
-    ]
-   },
-   {
-    "title": "Rio Delivers on SSL Gold Cup 1 / 16 Finals Penultimate Day",
-    "url": "https://www.sail-world.com/news/301915/SSL-Gold-Cup-1-16-Finals-Day-3",
-    "source": "sail-world.com",
-    "theme": "press",
-    "date": "2026-11-29T01:45:00+00:00",
-    "countries": [
-     "EE"
-    ]
    }
   ],
   "LV": [
+   {
+    "title": "Costa bets his legacy on EU fear",
+    "url": "https://www.politico.eu/article/antonio-costa-bets-his-entire-legacy-on-eu-fear/",
+    "source": "politico.eu",
+    "theme": "press",
+    "date": "2026-11-30T04:30:00+00:00",
+    "countries": [
+     "LV"
+    ]
+   },
    {
     "title": "What the China summit actually produced besides a photo op",
     "url": "https://www.stcatharinesstandard.ca/opinion/contributors/janice-stein-on-what-the-china-summit-actually-produced-besides-a-photo-op/article_d8d9f13b-ee64-5a73-9cfe-4b7e4cea7d6b.html",
@@ -879,25 +528,203 @@
     "countries": [
      "LV"
     ]
-   },
+   }
+  ],
+  "LT": [
    {
-    "title": "Norse Atlantic Norwegian unit files for bankruptcy amid soaring fuel costs linked to Iran war",
-    "url": "https://aninews.in/news/world/europe/norse-atlantics-norwegian-unit-files-for-bankruptcy-amid-soaring-fuel-costs-linked-to-iran-war20261128023225/",
-    "source": "aninews.in",
+    "title": "Europe loses its loudest left - wing leader as Spain Sanchez defeated - Europe",
+    "url": "http://www.thejakartapost.com/world/2026/11/30/europe-loses-its-loudest-left-wing-leader-as-spains-sanchez-defeated",
+    "source": "thejakartapost.com",
     "theme": "press",
-    "date": "2026-11-28T00:15:00+00:00",
+    "date": "2026-11-30T05:15:00+00:00",
     "countries": [
-     "LV"
+     "LT"
     ]
    },
    {
-    "title": "Zelensky Libya attack , Merz freezes battle in Brussels , the USAID propaganda machine exposed : RT top stories of the week",
-    "url": "http://www.kenyastar.com/news/279468536/zelensky-libya-attack-merz-freezes-battle-in-brussels-the-usaid-propaganda-machine-exposed-rt-top-stories-of-the-week",
-    "source": "kenyastar.com",
+    "title": "KN Energies signs term sheet for minority stake in Vietnamese LNG station",
+    "url": "https://vir.com.vn/kn-energies-signs-term-sheet-for-minority-stake-in-vietnamese-lng-station-166144.html",
+    "source": "vir.com.vn",
     "theme": "press",
-    "date": "2026-11-27T23:45:00+00:00",
+    "date": "2026-11-30T02:30:00+00:00",
     "countries": [
-     "LV"
+     "LT"
+    ]
+   },
+   {
+    "title": "Strong turnout in Spainish election as far right close to winning power",
+    "url": "https://www.lbc.co.uk/article/spain-election-pedro-sanchez-voting-vox-5HjdnhG_2/",
+    "source": "lbc.co.uk",
+    "theme": "press",
+    "date": "2026-11-29T16:30:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "There Wasnt Even A Hint Of The Moscow Spirit Here .",
+    "url": "https://charter97.org/en/news/2026/11/29/707228/",
+    "source": "charter97.org",
+    "theme": "press",
+    "date": "2026-11-29T13:45:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Spain heads to polls as far right eyes gains",
+    "url": "https://www.timeslive.co.za/news/world/2026-11-29-spain-heads-to-polls-as-far-right-eyes-gains/",
+    "source": "timeslive.co.za",
+    "theme": "press",
+    "date": "2026-11-29T13:45:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   }
+  ],
+  "SI": [
+   {
+    "title": "Europe Can Import Green Inputs Without Making All Its Hydrogen",
+    "url": "https://cleantechnica.com/2026/11/28/europe-industrial-inputs-hydrogen-strategy/",
+    "source": "cleantechnica.com",
+    "theme": "press",
+    "date": "2026-11-28T17:45:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "the games of deceit and cooperation in the EU and beyond .....",
+    "url": "https://www.yourdemocracy.net.au/drupal/node/62022",
+    "source": "yourdemocracy.net.au",
+    "theme": "press",
+    "date": "2026-11-28T07:15:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "the games of deceit and cooperation in the EU and beyond .....",
+    "url": "https://yourdemocracy.net/drupal/node/62022",
+    "source": "yourdemocracy.net",
+    "theme": "press",
+    "date": "2026-11-28T04:45:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   }
+  ],
+  "HR": [
+   {
+    "title": "Croatia High Criminal Court overturns extradition of Nord Stream suspect to Germany",
+    "url": "https://en.interfax.com.ua/news/general/1243883.html",
+    "source": "en.interfax.com.ua",
+    "theme": "press",
+    "date": "2026-11-28T14:15:00+00:00",
+    "countries": [
+     "HR"
+    ]
+   },
+   {
+    "title": "Croatian Court Overturns Nord Stream Suspect Extradition to Germany",
+    "url": "https://www.kyivpost.com/post/91454",
+    "source": "kyivpost.com",
+    "theme": "press",
+    "date": "2026-11-28T00:15:00+00:00",
+    "countries": [
+     "HR"
+    ]
+   },
+   {
+    "title": "Montenegro to compensate victims of wartime camps in Croatia , Bosnia",
+    "url": "https://aa.com.tr/en/europe/montenegro-to-compensate-victims-of-wartime-camps-in-croatia-bosnia/4141071",
+    "source": "aa.com.tr",
+    "theme": "press",
+    "date": "2026-11-27T22:45:00+00:00",
+    "countries": [
+     "HR"
+    ]
+   }
+  ],
+  "RS": [
+   {
+    "title": "Revolt Against Oligarchy - OrissaPOST",
+    "url": "https://www.orissapost.com/revolt-against-oligarchy/",
+    "source": "orissapost.com",
+    "theme": "press",
+    "date": "2026-11-30T03:30:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "Abbreviated Pundit Roundup : Of innocent flowers and subterranean serpents",
+    "url": "https://www.dailykos.com/stories/2026/11/29/800135185/community/abbreviated-pundit-roundup/",
+    "source": "dailykos.com",
+    "theme": "press",
+    "date": "2026-11-29T13:45:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "Wimbledon champion Novak Djokovic : Before I am an athlete , I am an Orthodox Christian -- Aleteia",
+    "url": "https://aleteia.org/2018/01/20/novak-djokovic-before-i-am-an-athlete-i-am-an-orthodox-christian/",
+    "source": "aleteia.org",
+    "theme": "press",
+    "date": "2026-11-29T12:30:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "EU restricts Chinese hybrid car shipments from December",
+    "url": "https://thearabianpost.com/eu-restricts-chinese-hybrid-car-shipments-from-december/",
+    "source": "thearabianpost.com",
+    "theme": "press",
+    "date": "2026-11-29T10:15:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet",
+    "url": "http://www.centralasiatimes.com/news/279470925/feature-experts-unlock-next-ai-frontiers-from-agentic-trade-to-robot-ballet",
+    "source": "centralasiatimes.com",
+    "theme": "press",
+    "date": "2026-11-28T19:00:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "Who is Radomir Saicic , the professor candidate in the elections in Serbia from the student list",
+    "url": "https://www.thevermilion.com/who-is-radomir-saicic-the-professor-candidate-in-the-elections-in-serbia-from-the-student-list/article_23344/",
+    "source": "thevermilion.com",
+    "theme": "press",
+    "date": "2026-11-28T15:30:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet",
+    "url": "http://www.azerbaijannews.net/news/279470925/feature-experts-unlock-next-ai-frontiers-from-agentic-trade-to-robot-ballet",
+    "source": "azerbaijannews.net",
+    "theme": "press",
+    "date": "2026-11-28T13:30:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet - Xinhua",
+    "url": "https://english.news.cn/20261128/5a98a94c91ca44988affcfc4fad08760/c.html",
+    "source": "english.news.cn",
+    "theme": "press",
+    "date": "2026-11-28T12:45:00+00:00",
+    "countries": [
+     "RS"
     ]
    }
   ]
@@ -960,6 +787,14 @@
   }
  },
  "errors": [
+  "gdelt/FR: HTTPError",
+  "gdelt/DE: HTTPError",
+  "gdelt/NL: HTTPError",
+  "gdelt/BE: HTTPError",
+  "gdelt/GB: HTTPError",
+  "gdelt/IE: HTTPError",
+  "gdelt/CH: HTTPError",
+  "gdelt/AT: HTTPError",
   "gdelt/ES: HTTPError",
   "gdelt/PT: HTTPError",
   "gdelt/IT: HTTPError",
@@ -973,11 +808,6 @@
   "gdelt/NO: HTTPError",
   "gdelt/SE: HTTPError",
   "gdelt/DK: HTTPError",
-  "gdelt/FI: HTTPError",
-  "gdelt/LT: HTTPError",
-  "gdelt/SI: HTTPError",
-  "gdelt/HR: HTTPError",
-  "gdelt/RS: HTTPError",
-  "gdelt/world: HTTPError"
+  "gdelt/FI: HTTPError"
  ]
 }

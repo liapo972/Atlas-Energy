@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T02:08:08+00:00",
+ "generated": "2026-12-01T22:40:22+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -10,104 +10,80 @@
    "countries": []
   },
   {
-   "title": "Getting authorised to report REMIT data: new guidance for inside information platforms and reporting mechanisms",
-   "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-01T02:08:08+00:00",
-   "countries": []
-  },
-  {
-   "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
-   "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-01T02:08:08+00:00",
-   "countries": []
-  },
-  {
-   "title": "Is energy grids development keeping pace with Europe’s evolving needs?",
-   "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-01T02:08:08+00:00",
-   "countries": []
-  },
-  {
-   "title": "Assessing EU electricity flexibility needs: a first look at ACER’s open-source model",
-   "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-01T02:08:08+00:00",
-   "countries": []
-  },
-  {
-   "title": "EU electricity market integration progresses but significant benefits remain untapped",
-   "url": "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-01T02:08:08+00:00",
-   "countries": []
-  },
-  {
-   "title": "Daily News 30 / 11 / 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2625",
+   "title": "Commission welcomes political agreement on an EU Digital Travel system for easier and safer travel",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2641",
    "source": "Commission européenne",
    "theme": "grid",
-   "date": "2026-11-30T10:59:20+00:00",
+   "date": "2026-12-01T11:02:58+00:00",
    "countries": []
   },
   {
-   "title": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617",
+   "title": "Entry into force or application of EU legislation - Key milestones (1 - 31 December)",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2640",
    "source": "Commission européenne",
    "theme": "grid",
-   "date": "2026-11-30T08:27:09+00:00",
+   "date": "2026-12-01T11:00:42+00:00",
+   "countries": []
+  },
+  {
+   "title": "Daily News 01 / 12 / 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2638",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-01T10:43:15+00:00",
+   "countries": []
+  },
+  {
+   "title": "New European capacity allocation system will support more efficient electricity markets",
+   "url": "https://www.entsoe.eu/news/2026/11/30/new-european-capacity-allocation-system-will-support-more-efficient-electricity-markets/",
+   "source": "ENTSO-E",
+   "theme": "grid",
+   "date": "2026-11-29T23:00:00+00:00",
+   "countries": []
+  },
+  {
+   "title": "Boris Vujčić: Interview with Kurier",
+   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+   "source": "BCE",
+   "theme": "policy",
+   "date": "2026-11-28T08:00:00+00:00",
+   "countries": []
+  },
+  {
+   "title": "ECB Consumer Expectations Survey results – October 2026",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+   "source": "BCE",
+   "theme": "policy",
+   "date": "2026-11-27T09:00:00+00:00",
+   "countries": []
+  },
+  {
+   "title": "ENTSO-E report identifies solutions to accelerate grid connections across Europe",
+   "url": "https://www.entsoe.eu/news/2026/11/27/entso-e-report-identifies-solutions-to-accelerate-grid-connections-across-europe/",
+   "source": "ENTSO-E",
+   "theme": "grid",
+   "date": "2026-11-26T23:00:00+00:00",
    "countries": []
   }
  ],
  "countries": {
-  "BE": [
-   {
-    "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
-    "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
-    "countries": [
-     "BE"
-    ]
-   }
-  ],
-  "FR": [
-   {
-    "title": "New REMIT reporting guidance and algorithmic trading feature in ACER’s latest REMIT Quarterly",
-    "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
-    "countries": [
-     "FR"
-    ]
-   }
-  ],
   "DE": [
    {
-    "title": "REMIT breach: E-Control fines managing director of balancing service provider for manipulating the electricity market",
-    "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
-    "source": "ACER",
+    "title": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
+    "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
+    "date": "2026-12-01T22:40:22+00:00",
     "countries": [
      "DE"
     ]
    },
    {
-    "title": "Hydrogen from electricity is growing in the EU, but not fast enough",
-    "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
-    "source": "ACER",
+    "title": "Wind an Land: Gebotstermin 1. November 2026",
+    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/GT01112026/artikel.html",
+    "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
+    "date": "2026-12-01T22:40:22+00:00",
     "countries": [
      "DE"
     ]
@@ -117,7 +93,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
+    "date": "2026-12-01T22:40:22+00:00",
     "countries": [
      "DE"
     ]
@@ -127,7 +103,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261126_Strategiepapier.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
+    "date": "2026-12-01T22:40:22+00:00",
     "countries": [
      "DE"
     ]
@@ -137,7 +113,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261123_DWD.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
+    "date": "2026-12-01T22:40:22+00:00",
     "countries": [
      "DE"
     ]
@@ -147,7 +123,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
+    "date": "2026-12-01T22:40:22+00:00",
     "countries": [
      "DE"
     ]
@@ -157,7 +133,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
+    "date": "2026-12-01T22:40:22+00:00",
     "countries": [
      "DE"
     ]
@@ -167,71 +143,96 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261116_DataAct.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
+    "date": "2026-12-01T22:40:22+00:00",
     "countries": [
      "DE"
     ]
    }
   ],
-  "SK": [
+  "PT": [
    {
-    "title": "ACER finds latest Slovak gas transmission tariff proposal not aligned with EU rules",
-    "url": "https://www.acer.europa.eu/news/acer-finds-latest-slovak-gas-transmission-tariff-proposal-not-aligned-eu-rules",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-01T02:08:08+00:00",
-    "countries": [
-     "SK"
-    ]
-   },
-   {
-    "title": "Commission partially greenlights Slovakia's final payment request for €647 million under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2620",
+    "title": "Speech by Commissioner Šefčovič at the EU Investment and Business Forum in Argentina",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2647",
     "source": "Commission européenne",
     "theme": "grid",
-    "date": "2026-11-30T09:39:21+00:00",
+    "date": "2026-12-01T14:05:48+00:00",
     "countries": [
-     "SK"
-    ]
-   }
-  ],
-  "ES": [
-   {
-    "title": "Commission partially greenlights Spain's seventh and final payment request for €25.9 billion under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2622",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-11-30T09:43:07+00:00",
-    "countries": [
-     "ES"
-    ]
-   }
-  ],
-  "RO": [
-   {
-    "title": "Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2621",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-11-30T09:41:04+00:00",
-    "countries": [
-     "RO"
-    ]
-   }
-  ],
-  "IT": [
-   {
-    "title": "Commission greenlights Italy's final payment request for €28.4 billion under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2619",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-11-30T09:37:47+00:00",
-    "countries": [
-     "IT"
+     "DE",
+     "PT"
     ]
    }
   ],
   "SE": [
+   {
+    "title": "Iran News in Brief – December 1 , 2026",
+    "url": "https://www.ncr-iran.org/en/news/iran-news-in-brief-december-1-2026/",
+    "source": "ncr-iran.org",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "Generation Mining Closes Marathon Project Financing",
+    "url": "https://www.elliotlakestandard.ca/press-releases/business-wire/generation-mining-closes-marathon-project-financing/",
+    "source": "elliotlakestandard.ca",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "Far - right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections",
+    "url": "http://www.leadertelegram.com/news/world/far-right-leaders-across-europe-cheer-results-of-election-in-spain-and-look-ahead-to/article_34843b0b-ca09-5c81-ae38-a9eadb246558.html",
+    "source": "leadertelegram.com",
+    "theme": "press",
+    "date": "2026-11-30T22:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "Far - right leaders across Europe cheer results of election in Spain",
+    "url": "https://www.fortmorgantimes.com/2026/11/30/far-right-leaders-spain-election/",
+    "source": "fortmorgantimes.com",
+    "theme": "press",
+    "date": "2026-11-30T22:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "The strange story of how Britain greatest living explorer disappeared",
+    "url": "https://www.nzherald.co.nz/world/the-strange-story-of-how-britains-greatest-living-explorer-disappeared/premium/UTKMCGRG6VAEDPVHQYHJB4YDHQ/",
+    "source": "nzherald.co.nz",
+    "theme": "press",
+    "date": "2026-11-30T21:45:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "Far - right leaders across Europe cheer results of election in Spain",
+    "url": "https://www.capitalgazette.com/2026/11/30/far-right-leaders-spain-election/",
+    "source": "capitalgazette.com",
+    "theme": "press",
+    "date": "2026-11-30T21:45:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "Jonathan Turley Warns That the Biden Administration Censorship Apparatus Could Return After 2028",
+    "url": "https://townhall.com/news/amy-curtis/2026/11/30/turley-biden-administration-and-censorshp-n2687198",
+    "source": "townhall.com",
+    "theme": "press",
+    "date": "2026-11-30T21:45:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
    {
     "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
@@ -245,77 +246,475 @@
   ],
   "GB": [
    {
-    "title": "Bank of England statement: Bank Sepah International Plc",
-    "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-30T09:30:00+00:00",
+    "title": "Streeting : united kingdom must overhaul defence procurement to be warfighting ready",
+    "url": "https://www.andoveradvertiser.co.uk/news/national/26780280.streeting-uk-must-overhaul-defence-procurement-warfighting-ready/",
+    "source": "andoveradvertiser.co.uk",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Payments systems Memorandum of Understanding",
-    "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-26T15:00:00+00:00",
+    "title": "Streeting : united kingdom must overhaul defence procurement to be warfighting ready",
+    "url": "https://www.bridportnews.co.uk/news/national/26780280.streeting-uk-must-overhaul-defence-procurement-warfighting-ready/",
+    "source": "bridportnews.co.uk",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-26T12:49:47+00:00",
+    "title": "Streeting : united kingdom must overhaul defence procurement to be warfighting ready",
+    "url": "https://www.whtimes.co.uk/news/national/26780280.streeting-uk-must-overhaul-defence-procurement-warfighting-ready/",
+    "source": "whtimes.co.uk",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Financial Policy Committee Record – November 2026",
-    "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-26T10:30:00+00:00",
+    "title": "Streeting : united kingdom must overhaul defence procurement to be warfighting ready",
+    "url": "https://www.timesandstar.co.uk/news/national/26780280.streeting-uk-must-overhaul-defence-procurement-warfighting-ready/",
+    "source": "timesandstar.co.uk",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Regulators implement growth-friendly securitisation reforms",
-    "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-25T10:00:00+00:00",
+    "title": "India - US trade deal likely soon , significant growth potential for Indian exporters in US market : Trident Group Founder and Rajya Sabha MP Rajinder Gupta",
+    "url": "http://www.southeastasiapost.com/news/279477299/india-us-trade-deal-likely-soon-significant-growth-potential-for-indian-exporters-in-us-market-trident-group-founder-and-rajya-sabha-mp-rajinder-gupta",
+    "source": "southeastasiapost.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
-    "url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-24T16:00:00+00:00",
+    "title": "Top signs united kingdom winter has arrived – and how to keep healthy this cold season",
+    "url": "https://www.gazettelive.co.uk/news/uk-world-news/top-signs-uk-winter-tendendo-34992778",
+    "source": "gazettelive.co.uk",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-    "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-23T10:00:00+00:00",
+    "title": "GRAIL Announces Inducement Grants Under NASDAQ Listing Rule 5635 ( c )( 4 )",
+    "url": "https://www.prnewswire.com/news-releases/grail-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302954451.html",
+    "source": "prnewswire.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Streeting : united kingdom must overhaul defence procurement to be warfighting ready",
+    "url": "https://www.gazette-news.co.uk/news/national/26780280.streeting-uk-must-overhaul-defence-procurement-warfighting-ready/",
+    "source": "gazette-news.co.uk",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
     "countries": [
      "GB"
     ]
    }
   ],
-  "EE": [
+  "FR": [
+   {
+    "title": "Minotaur review : This bitter thriller is a portrait of life under Putin : NPR",
+    "url": "https://www.npr.org/transcripts/nx-s1-6059394",
+    "source": "npr.org",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "The 25 Defining Art Events of 2026",
+    "url": "https://www.artnews.com/list/art-news/news/2026-defining-art-events-1234807889/",
+    "source": "artnews.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Lucid Group : Lucid Gravity Sets New GUINNESS WORLD RECORDS Title with 1 , 002 Kilometers on a Single Charge",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70277610-lucid-group-lucid-gravity-sets-new-guinness-world-records-title-with-1-002-kilometers-on-a-single-charge-008.htm",
+    "source": "finanznachrichten.de",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Minotaur review : This bitter thriller is a portrait of life under Putin : NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6059394/minotaur-andrey-zvyagintsev-review",
+    "source": "npr.org",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "What Spain political shift means for EU ? - Shafaqna English | International Shia News & Fatwas",
+    "url": "https://en.shafaqna.com/496127/what-spains-political-shift-means-for-eu/",
+    "source": "en.shafaqna.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Waiken ILW partners with Broadpeak to power dynamic ad insertion for Sky+ and DGO",
+    "url": "https://www.streamingmedia.com/PressRelease/Waiken-ILW-partners-with-Broadpeak-to-power-dynamic-ad-insertion-for-Sky--and-DGO_58121.aspx",
+    "source": "streamingmedia.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Minotaur is a bitter thriller and a searing portrait of life under Putin",
+    "url": "https://www.klcc.org/movies-tv/2026-12-01/minotaur-is-a-bitter-thriller-and-a-searing-portrait-of-life-under-putin",
+    "source": "klcc.org",
+    "theme": "press",
+    "date": "2026-12-01T20:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Ford to stop producing cars in Germany",
+    "url": "https://arynews.tv/ford-to-stop-producing-cars-in-germany",
+    "source": "arynews.tv",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   }
+  ],
+  "NL": [
+   {
+    "title": "Supermicro DCBBS Architecture Unifies Data Center Infrastructure and Operations with AI - Driven Software and Service Solutions",
+    "url": "https://www.thehindu.com/brandhub/pr-release/supermicros-dcbbs-architecture-unifies-data-center-infrastructure-and-operations-with-ai-driven-software-and-service-solutions/article71763879.ece",
+    "source": "thehindu.com",
+    "theme": "press",
+    "date": "2026-12-01T06:30:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "California Capital Meets Aussie Innovation Janus Update",
+    "url": "https://cleantechnica.com/2026/11/30/california-capital-meets-aussie-innovation-janus-update/",
+    "source": "cleantechnica.com",
+    "theme": "press",
+    "date": "2026-12-01T03:30:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "The fossil - fuel endgame doesnt require a COP consensus | Opinion | Eco - Business",
+    "url": "https://www.eco-business.com/opinion/the-fossil-fuel-endgame-doesnt-require-a-cop-consensus/",
+    "source": "eco-business.com",
+    "theme": "press",
+    "date": "2026-12-01T01:30:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "NANO Nuclear Advances KRONOS MMR ( TM ) Fuel Qualification Program with NRG PALLAS Irradiation Campaign",
+    "url": "https://www.elliotlakestandard.ca/press-releases/newsfile/nano-nuclear-advances-kronos-mmrtm-fuel-qualification-program-with-nrg-pallas-irradiation-campaign/",
+    "source": "elliotlakestandard.ca",
+    "theme": "press",
+    "date": "2026-11-30T21:45:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "AI Investment boom is facing cooling pressures",
+    "url": "https://thenorthlines.com/ai-investment-boom-is-facing-cooling-pressures/",
+    "source": "thenorthlines.com",
+    "theme": "press",
+    "date": "2026-11-30T21:45:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "NANO Nuclear Energy Inc .: NANO Nuclear Advances KRONOS MMR Fuel Qualification Program with NRG PALLAS Irradiation Campaign",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70265203-nano-nuclear-energy-inc-nano-nuclear-advances-kronos-mmr-fuel-qualification-program-with-nrg-pallas-irradiation-campaign-296.htm",
+    "source": "finanznachrichten.de",
+    "theme": "press",
+    "date": "2026-11-30T21:45:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "PSP Investments in joint venture selling London office space to Google , Caisse investing in Montreal furniture company",
+    "url": "https://www.benefitscanada.com/canadian-investment-review/alts/psp-investments-in-joint-venture-selling-london-office-space-to-google-caisse-investing-in-montreal-furniture-company/",
+    "source": "benefitscanada.com",
+    "theme": "press",
+    "date": "2026-11-30T21:45:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   }
+  ],
+  "BE": [
+   {
+    "title": "Meeting of Styles returns bigger - Jamaica Observer",
+    "url": "https://www.jamaicaobserver.com/2026/12/01/meeting-styles-returns-bigger/",
+    "source": "jamaicaobserver.com",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "EU bill for Russian LNG to reach more than £8 billion for 2026",
+    "url": "https://www.energylivenews.com/2026/12/01/eus-bill-for-russian-lng-to-reach-more-than-8-billion-for-2026/",
+    "source": "energylivenews.com",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
+    "url": "https://www.fortmorgantimes.com/2026/11/30/nevis-land-deal-2/",
+    "source": "fortmorgantimes.com",
+    "theme": "press",
+    "date": "2026-12-01T03:30:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy as citizenship program ends",
+    "url": "https://www.capitalgazette.com/2026/11/30/nevis-land-deal/",
+    "source": "capitalgazette.com",
+    "theme": "press",
+    "date": "2026-12-01T02:30:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "How remote surgery could transform access to healthcare in Nigeria",
+    "url": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria",
+    "source": "aljazeera.com",
+    "theme": "press",
+    "date": "2026-12-01T01:30:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Google data center projects face shutdowns in Virginia",
+    "url": "https://americanbazaaronline.com/2026/11/30/google-data-center-projects-face-shutdowns-in-virginia-493378/",
+    "source": "americanbazaaronline.com",
+    "theme": "press",
+    "date": "2026-11-30T21:30:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "NiobiumX Prepares To Fly an Airborne Survey at Shipshaw After Closing $3 . 25 Million in Flow - Through Financing , Amid Growing Research Interest in Superconducting Niobium for AI Chips",
+    "url": "http://www.theusnews.com/news/279474138/niobiumx-prepares-to-fly-an-airborne-survey-at-shipshaw-after-closing-325-million-in-flow-through-financing-amid-growing-research-interest-in-superconducting-niobium-for-ai-chips",
+    "source": "theusnews.com",
+    "theme": "press",
+    "date": "2026-11-30T06:45:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "On Getting To Know Opportunity , And Aldous Harding",
+    "url": "https://www.scoop.co.nz/stories/HL2611/S00074/on-getting-to-know-opportunity-and-aldous-harding.htm",
+    "source": "scoop.co.nz",
+    "theme": "press",
+    "date": "2026-11-30T05:15:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   }
+  ],
+  "IE": [
+   {
+    "title": "County council members pass €139 . 7 million budget for 2027",
+    "url": "https://www.westmeathexaminer.ie/2026/12/01/county-council-members-pass-e139-7-million-budget-for-2027/",
+    "source": "westmeathexaminer.ie",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Scientists Just Found the Most Distant Quasar Ever Recorded , and Its Black Hole Is 360 Million Times the Mass of the Sun",
+    "url": "https://dailygalaxy.com/2026/12/record-breaking-quasar-discovered/",
+    "source": "dailygalaxy.com",
+    "theme": "press",
+    "date": "2026-12-01T20:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Have my details been stolen in the DWP cyber attack and what will it mean for my state pension ? Here everything you need to know",
+    "url": "https://www.dailymail.com/money/pensions/article-16333665/Have-details-stolen-DWP-cyber-attack-mean-state-pension-Heres-you-need-know.html",
+    "source": "dailymail.com",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Spain election sparks debate on immigration and Europe rightward shift",
+    "url": "https://kval.com/news/nation-world/spain-election-sparks-debate-on-immigration-and-europes-rightward-shift-france",
+    "source": "kval.com",
+    "theme": "press",
+    "date": "2026-12-01T04:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Spain election sparks debate on immigration and Europe rightward shift",
+    "url": "https://wgxa.tv/news/nation-world/spain-election-sparks-debate-on-immigration-and-europes-rightward-shift-france",
+    "source": "wgxa.tv",
+    "theme": "press",
+    "date": "2026-12-01T04:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Spain election sparks debate on immigration and Europe rightward shift",
+    "url": "https://nbc16.com/news/nation-world/spain-election-sparks-debate-on-immigration-and-europes-rightward-shift-france",
+    "source": "nbc16.com",
+    "theme": "press",
+    "date": "2026-12-01T04:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Far - right leaders across Europe cheer results of election in Spain and look ahead to 2027 elections",
+    "url": "https://mymotherlode.com/news/world/11353131/far-right-leaders-across-europe-cheer-results-of-election-in-spain-and-look-ahead-to-2027-elections.html",
+    "source": "mymotherlode.com",
+    "theme": "press",
+    "date": "2026-12-01T03:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Redding Chico Eureka",
+    "url": "https://krcrtv.com/news/nation-world/spain-election-sparks-debate-on-immigration-and-europes-rightward-shift-france",
+    "source": "krcrtv.com",
+    "theme": "press",
+    "date": "2026-12-01T03:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   }
+  ],
+  "CH": [
+   {
+    "title": "Europe SPAC Summit 2026 : Kyivstar , Terra Quantum and NYSE Executives to Headline Europe SPAC Summit in Zurich",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70271408-europe-spac-summit-2026-kyivstar-terra-quantum-and-nyse-executives-to-headline-europe-spac-summit-in-zurich-200.htm",
+    "source": "finanznachrichten.de",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "SA takes stability to scale message to Davos",
+    "url": "https://www.sanews.gov.za/south-africa/sa-takes-stability-scale-message-davos",
+    "source": "sanews.gov.za",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "President Ramaphosa calls for economic growth above 3 %, one million jobs by 2030",
+    "url": "https://www.sanews.gov.za/south-africa/president-ramaphosa-calls-economic-growth-above-3-one-million-jobs-2030",
+    "source": "sanews.gov.za",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "USD / CHF Forecast - 01 / 12 : Dollar Gains Ground Against Franc",
+    "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/01-usdchf-remains-supported/252361",
+    "source": "dailyforex.com",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Malaysia displays Picasso and Miró art recovered from 1MDB looting",
+    "url": "https://www.wfmz.com/business/picasso-mir-artworks-recovered-in-malaysia-s-1mdb-scandal-go-on-display/article_4de907c9-2e51-5711-93af-5e6ef77c3da0.html",
+    "source": "wfmz.com",
+    "theme": "press",
+    "date": "2026-12-01T04:30:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Glencore Provides Update in Respect of Tantalex Lithium Resources Corporation",
+    "url": "https://www.simcoereformer.ca/press-releases/globe-newswire/glencore-provides-update-in-respect-of-tantalex-lithium-resources-corporation/",
+    "source": "simcoereformer.ca",
+    "theme": "press",
+    "date": "2026-12-01T00:30:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Artwork recovered in Malaysia 1MDB scandal go on display",
+    "url": "https://www.wsbradio.com/entertainment/picasso-mir-artworks/6HT65FVHEI5DDJJ7FANY2RWJ34/",
+    "source": "wsbradio.com",
+    "theme": "press",
+    "date": "2026-11-30T11:30:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
    {
     "title": "SSL Gold Cup Rio : Ecuador Fight Back in 1 / 16 Finals",
     "url": "https://www.livesaildie.com/ecuadors-golden-sunday-comeback-headlines-ssl-gold-cup-1-16-finals",
@@ -323,29 +722,237 @@
     "theme": "press",
     "date": "2026-11-30T05:45:00+00:00",
     "countries": [
-     "EE"
+     "CH"
+    ]
+   }
+  ],
+  "AT": [
+   {
+    "title": "Fueling up is getting more expensive again : What changing in December",
+    "url": "https://www.vol.at/fueling-up-is-getting-more-expensive-again-whats-changing-in-december/11626181",
+    "source": "vol.at",
+    "theme": "press",
+    "date": "2026-12-01T11:30:00+00:00",
+    "countries": [
+     "AT"
     ]
    },
    {
-    "title": "Ukraine war spreads across five seas - Investment Watch Blog",
-    "url": "https://www.investmentwatchblog.com/ukraine-war-spreads-across-five-seas/",
-    "source": "investmentwatchblog.com",
+    "title": "Tom Kim Appears Beside Trump And Musk In Mar - a - Lago Thanksgiving Photos Days Before Hero World Return",
+    "url": "https://www.ibtimes.com.au/tom-kim-trump-musk-mar-lago-gathering-1879620",
+    "source": "ibtimes.com.au",
     "theme": "press",
-    "date": "2026-11-30T02:45:00+00:00",
+    "date": "2026-12-01T03:30:00+00:00",
     "countries": [
-     "EE"
+     "AT"
     ]
    },
    {
-    "title": "Chris Moseley obituary",
-    "url": "https://www.theguardian.com/education/2026/nov/29/chris-moseley-obituary",
-    "source": "theguardian.com",
+    "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+    "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+    "source": "oilprice.com",
     "theme": "press",
-    "date": "2026-11-29T18:45:00+00:00",
+    "date": "2026-12-01T03:30:00+00:00",
     "countries": [
-     "EE"
+     "AT"
     ]
    },
+   {
+    "title": "dont we believe in rome coincidences during a game of roulette ?....",
+    "url": "https://www.yourdemocracy.net.au/drupal/node/62040",
+    "source": "yourdemocracy.net.au",
+    "theme": "press",
+    "date": "2026-11-30T04:30:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   },
+   {
+    "title": "Why bid to force TikTok Europe sale doesnt add up – POLITICO",
+    "url": "https://www.politico.eu/article/why-bid-to-force-tiktok-europe-sale-doesnt-add-up/",
+    "source": "politico.eu",
+    "theme": "press",
+    "date": "2026-11-30T04:30:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   },
+   {
+    "title": "Nigerians Are Highest Applicants for Grenada ₦328m Citizenship",
+    "url": "https://allafrica.com/stories/202611300027.html",
+    "source": "allafrica.com",
+    "theme": "press",
+    "date": "2026-11-30T04:15:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   },
+   {
+    "title": "Should we have our own big tech alternatives ? What Australia can learn from Europe successes",
+    "url": "https://theconversation.com/should-we-have-our-own-big-tech-alternatives-what-australia-can-learn-from-europes-successes-297387",
+    "source": "theconversation.com",
+    "theme": "press",
+    "date": "2026-11-30T01:45:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   },
+   {
+    "title": "Arnold Schwarzenegger 12 - Workout Rule – How to Make Exercise Stick When Youre Starting from Scratch",
+    "url": "https://www.menshealth.com/uk/fitness/a74528859/arnold-schwarzenegger-12-workout-rule-beginners/",
+    "source": "menshealth.com",
+    "theme": "press",
+    "date": "2026-11-29T21:45:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   }
+  ],
+  "ES": [
+   {
+    "title": "Feijóo faces coalition challenge after Spanish election victory",
+    "url": "http://www.cambodiantimes.com/news/279475342/feijoo-faces-coalition-challenge-after-spanish-election-victory",
+    "source": "cambodiantimes.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Spain right - wing parties secure majority in election",
+    "url": "http://www.australiannews.net/news/279475342/spain-s-right-wing-parties-secure-majority-in-election",
+    "source": "australiannews.net",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "The Best New Movies on Streaming This Weekend",
+    "url": "https://97zokonline.com/ixp/442/p/new-movies-streaming-this-weekend-120226/",
+    "source": "97zokonline.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Feijóo faces coalition challenge after Spanish election victory",
+    "url": "http://www.iraqsun.com/news/279475342/feijoo-faces-coalition-challenge-after-spanish-election-victory",
+    "source": "iraqsun.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "The Best New Movies on Streaming This Weekend",
+    "url": "https://q961.com/ixp/442/p/new-movies-streaming-this-weekend-120226/",
+    "source": "q961.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Machado Calls on 8 Million Exiled Venezuelans to Return and Help Rebuild the Country From Scratch",
+    "url": "https://www.latintimes.com/machado-urges-venezuelan-diaspora-return-rebuilding-plan-602039",
+    "source": "latintimes.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Spain right - wing parties secure majority in election",
+    "url": "http://www.shanghainews.net/news/279475342/spain-s-right-wing-parties-secure-majority-in-election",
+    "source": "shanghainews.net",
+    "theme": "press",
+    "date": "2026-12-01T20:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   }
+  ],
+  "PL": [
+   {
+    "title": "Cleco and ADG Energy Services help Rapides Parish schools reduce energy use",
+    "url": "https://www.kalb.com/2026/12/01/cleco-adg-energy-services-help-rapides-parish-schools-reduce-energy-use/",
+    "source": "kalb.com",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+    "url": "https://www.hindustantimes.com/world-news/estonia-closes-its-border-with-russia-after-officials-blame-moscow-for-sabotage-and-arson-plots-101796104585085.html",
+    "source": "hindustantimes.com",
+    "theme": "press",
+    "date": "2026-12-01T06:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Why the end of Pedro Sánchez tenure in Spain has thrilled Trump and Europe far right",
+    "url": "https://www.hindustantimes.com/world-news/why-the-end-of-pedro-s-nchezs-tenure-in-spain-has-thrilled-trump-and-europes-far-right-101796104302576.html",
+    "source": "hindustantimes.com",
+    "theme": "press",
+    "date": "2026-12-01T06:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Why the end of Pedro Sánchez tenure in Spain has thrilled Trump and Europe far right",
+    "url": "http://www.sitkasentinel.com/stories/why-the-end-of-pedro-snchezs-tenure-in-spain-has-thrilled-trump-and-europes-far-right,189965",
+    "source": "sitkasentinel.com",
+    "theme": "press",
+    "date": "2026-12-01T06:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "LG ELECTRONICS TO SHOWCASE",
+    "url": "http://www.philippinetimes.com/news/279476357/lg-electronics-to-showcase-lifes-good-where-physical-ai-moves-life-forward-at-ces-2027",
+    "source": "philippinetimes.com",
+    "theme": "press",
+    "date": "2026-12-01T04:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "European Council EU Budget Blackmail : Fund Ukraine or Else",
+    "url": "https://hotair.com/headlines/2026/11/30/european-council-eu-budget-blackmail-fund-ukraine-or-else-n3821449",
+    "source": "hotair.com",
+    "theme": "press",
+    "date": "2026-12-01T04:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "European Diversity Awards 2026 winners announced at London ceremony",
+    "url": "https://www.voice-online.co.uk/news/uk-news/2026/12/01/european-diversity-awards-2026-winners-announced-at-london-ceremony/",
+    "source": "voice-online.co.uk",
+    "theme": "press",
+    "date": "2026-12-01T04:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   }
+  ],
+  "CZ": [
    {
     "title": "Zelensky Backs Front - Line Ceasefire as 542 Drones Target Moscow",
     "url": "https://www.hngn.com/articles/273991/20261129/zelensky-backs-front-line-ceasefire-542-drones-target-moscow.htm",
@@ -353,59 +960,19 @@
     "theme": "press",
     "date": "2026-11-29T16:45:00+00:00",
     "countries": [
-     "EE"
-    ]
-   },
-   {
-    "title": "If There Is a War with China , It Is Going to Start Here , Not There",
-    "url": "https://www.gatestoneinstitute.org/23027/war-with-china",
-    "source": "gatestoneinstitute.org",
-    "theme": "press",
-    "date": "2026-11-29T12:15:00+00:00",
-    "countries": [
-     "EE"
-    ]
-   },
-   {
-    "title": "NATO Is Moving Underground in Face of Russia Threat",
-    "url": "https://www.newsweek.com/nato-is-moving-underground-in-face-of-russia-threat-12745253",
-    "source": "newsweek.com",
-    "theme": "press",
-    "date": "2026-11-29T10:30:00+00:00",
-    "countries": [
-     "EE"
-    ]
-   },
-   {
-    "title": "Maryland Guard Estonia Cyber Defense Partnership",
-    "url": "https://voiceofvienna.org/maryland-guard-estonia-cyber-defense-13/",
-    "source": "voiceofvienna.org",
-    "theme": "press",
-    "date": "2026-11-29T09:30:00+00:00",
-    "countries": [
-     "EE"
-    ]
-   },
-   {
-    "title": "Maryland Guard Estonia Cyber Defense Partnership",
-    "url": "https://voiceofvienna.org/maryland-guard-estonia-cyber-defense-12/",
-    "source": "voiceofvienna.org",
-    "theme": "press",
-    "date": "2026-11-29T09:30:00+00:00",
-    "countries": [
-     "EE"
+     "CZ"
     ]
    }
   ],
-  "LV": [
+  "RO": [
    {
-    "title": "Costa bets his legacy on EU fear",
-    "url": "https://www.politico.eu/article/antonio-costa-bets-his-entire-legacy-on-eu-fear/",
-    "source": "politico.eu",
+    "title": "Gábor Stier : Azerbaijan indispensable as Hungary seeks to end Russian gas imports by 2027 - INTERVIEW",
+    "url": "https://news.az/news/gbor-stier-azerbaijan-indispensable-as-hungary-seeks-to-end-russian-gas-imports-by-2027-interview",
+    "source": "news.az",
     "theme": "press",
-    "date": "2026-11-30T04:30:00+00:00",
+    "date": "2026-11-30T06:45:00+00:00",
     "countries": [
-     "LV"
+     "RO"
     ]
    },
    {
@@ -415,7 +982,7 @@
     "theme": "press",
     "date": "2026-11-29T14:45:00+00:00",
     "countries": [
-     "LV"
+     "RO"
     ]
    },
    {
@@ -425,57 +992,67 @@
     "theme": "press",
     "date": "2026-11-29T14:30:00+00:00",
     "countries": [
-     "LV"
+     "RO"
     ]
    },
    {
-    "title": "Russia accuses EU state of facilitating Ukrainian terrorist attacks",
-    "url": "http://www.russiaherald.com/news/279470846/russia-accuses-eu-state-of-facilitating-ukrainian-terrorist-attacks",
-    "source": "russiaherald.com",
+    "title": "Signalling : Understanding the complexity of retrofitting ETCS",
+    "url": "https://www.railwaygazette.com/ertms/2026/11/29/understanding-the-complexity-of-retrofitting-etcs/",
+    "source": "railwaygazette.com",
     "theme": "press",
-    "date": "2026-11-28T15:45:00+00:00",
+    "date": "2026-11-29T07:15:00+00:00",
     "countries": [
-     "LV"
+     "RO"
     ]
    },
    {
-    "title": "Russia accuses EU state of facilitating Ukrainian terrorist attacks",
-    "url": "http://www.europesun.com/news/279470846/russia-accuses-eu-state-of-facilitating-ukrainian-terrorist-attacks",
-    "source": "europesun.com",
+    "title": "Azerbaijan fertilizer push connects energy , industry and global shipping",
+    "url": "https://www.azernews.az/analysis/268288.html",
+    "source": "azernews.az",
     "theme": "press",
-    "date": "2026-11-28T15:30:00+00:00",
+    "date": "2026-11-29T06:30:00+00:00",
     "countries": [
-     "LV"
+     "RO"
     ]
    },
    {
-    "title": "Norse Atlantic ends flights : How Iran war continues to batter aviation - Dominican Republic Post – Caribbean News , Business , Travel & Culture",
-    "url": "https://dominicanrepublicpost.com/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation/",
-    "source": "dominicanrepublicpost.com",
+    "title": "The Supermarket Squeeze : How Romania Capped Grocery Markups and Fed the Farm Gate Directly",
+    "url": "https://english.pravda.ru/news/world/174772-romania-grocery-price-caps-farmer-subsidy/",
+    "source": "english.pravda.ru",
     "theme": "press",
-    "date": "2026-11-28T15:30:00+00:00",
+    "date": "2026-11-29T01:15:00+00:00",
     "countries": [
-     "LV"
-    ]
-   },
-   {
-    "title": "Norse Atlantic ends flights : How Iran war continues to batter aviation",
-    "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation",
-    "source": "aljazeera.com",
-    "theme": "press",
-    "date": "2026-11-28T15:15:00+00:00",
-    "countries": [
-     "LV"
+     "RO"
     ]
    }
   ],
   "LT": [
+   {
+    "title": "A twist on The Truman Show shocks Denmark into debate over TV bullying",
+    "url": "https://www.nzherald.co.nz/entertainment/a-twist-on-the-truman-show-shocks-denmark-into-debate-over-tv-bullying/premium/MUH4OFZGEFDVLEPPCXPRCAXLKE/",
+    "source": "nzherald.co.nz",
+    "theme": "press",
+    "date": "2026-12-01T21:30:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
    {
     "title": "Europe loses its loudest left - wing leader as Spain Sanchez defeated - Europe",
     "url": "http://www.thejakartapost.com/world/2026/11/30/europe-loses-its-loudest-left-wing-leader-as-spains-sanchez-defeated",
     "source": "thejakartapost.com",
     "theme": "press",
     "date": "2026-11-30T05:15:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Ukraine war spreads across five seas - Investment Watch Blog",
+    "url": "https://www.investmentwatchblog.com/ukraine-war-spreads-across-five-seas/",
+    "source": "investmentwatchblog.com",
+    "theme": "press",
+    "date": "2026-11-30T02:45:00+00:00",
     "countries": [
      "LT"
     ]
@@ -491,6 +1068,16 @@
     ]
    },
    {
+    "title": "Chris Moseley obituary",
+    "url": "https://www.theguardian.com/education/2026/nov/29/chris-moseley-obituary",
+    "source": "theguardian.com",
+    "theme": "press",
+    "date": "2026-11-29T18:45:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
     "title": "Strong turnout in Spainish election as far right close to winning power",
     "url": "https://www.lbc.co.uk/article/spain-election-pedro-sanchez-voting-vox-5HjdnhG_2/",
     "source": "lbc.co.uk",
@@ -499,138 +1086,13 @@
     "countries": [
      "LT"
     ]
-   },
-   {
-    "title": "There Wasnt Even A Hint Of The Moscow Spirit Here .",
-    "url": "https://charter97.org/en/news/2026/11/29/707228/",
-    "source": "charter97.org",
-    "theme": "press",
-    "date": "2026-11-29T13:45:00+00:00",
-    "countries": [
-     "LT"
-    ]
-   },
-   {
-    "title": "Spain heads to polls as far right eyes gains",
-    "url": "https://www.timeslive.co.za/news/world/2026-11-29-spain-heads-to-polls-as-far-right-eyes-gains/",
-    "source": "timeslive.co.za",
-    "theme": "press",
-    "date": "2026-11-29T13:45:00+00:00",
-    "countries": [
-     "LT"
-    ]
-   }
-  ],
-  "HR": [
-   {
-    "title": "Spain election sparks debate on immigration and Europe rightward shift",
-    "url": "https://katv.com/news/nation-world/spain-election-sparks-debate-on-immigration-and-europes-rightward-shift-france",
-    "source": "katv.com",
-    "theme": "press",
-    "date": "2026-12-01T01:30:00+00:00",
-    "countries": [
-     "HR"
-    ]
-   },
-   {
-    "title": "Croatia High Criminal Court overturns extradition of Nord Stream suspect to Germany",
-    "url": "https://en.interfax.com.ua/news/general/1243883.html",
-    "source": "en.interfax.com.ua",
-    "theme": "press",
-    "date": "2026-11-28T14:15:00+00:00",
-    "countries": [
-     "HR"
-    ]
-   }
-  ],
-  "RS": [
-   {
-    "title": "Spain election : People Party and Vox set to form government after shift to the right",
-    "url": "https://www.theage.com.au/world/europe/spain-turns-right-but-it-is-too-soon-to-predict-a-wave-across-europe-20261201-p61ikv.html",
-    "source": "theage.com.au",
-    "theme": "press",
-    "date": "2026-12-01T01:30:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "China economic statecraft faces voter resistance",
-    "url": "https://www.washingtonexaminer.com/op-eds/4815404/china-economic-statecraft-limits-serbia-hungary/",
-    "source": "washingtonexaminer.com",
-    "theme": "press",
-    "date": "2026-12-01T00:30:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Revolt Against Oligarchy - OrissaPOST",
-    "url": "https://www.orissapost.com/revolt-against-oligarchy/",
-    "source": "orissapost.com",
-    "theme": "press",
-    "date": "2026-11-30T03:30:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Abbreviated Pundit Roundup : Of innocent flowers and subterranean serpents",
-    "url": "https://www.dailykos.com/stories/2026/11/29/800135185/community/abbreviated-pundit-roundup/",
-    "source": "dailykos.com",
-    "theme": "press",
-    "date": "2026-11-29T13:45:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Wimbledon champion Novak Djokovic : Before I am an athlete , I am an Orthodox Christian -- Aleteia",
-    "url": "https://aleteia.org/2018/01/20/novak-djokovic-before-i-am-an-athlete-i-am-an-orthodox-christian/",
-    "source": "aleteia.org",
-    "theme": "press",
-    "date": "2026-11-29T12:30:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "EU restricts Chinese hybrid car shipments from December",
-    "url": "https://thearabianpost.com/eu-restricts-chinese-hybrid-car-shipments-from-december/",
-    "source": "thearabianpost.com",
-    "theme": "press",
-    "date": "2026-11-29T10:15:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Feature : Experts unlock next AI frontiers , from agentic trade to robot ballet",
-    "url": "http://www.centralasiatimes.com/news/279470925/feature-experts-unlock-next-ai-frontiers-from-agentic-trade-to-robot-ballet",
-    "source": "centralasiatimes.com",
-    "theme": "press",
-    "date": "2026-11-28T19:00:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Who is Radomir Saicic , the professor candidate in the elections in Serbia from the student list",
-    "url": "https://www.thevermilion.com/who-is-radomir-saicic-the-professor-candidate-in-the-elections-in-serbia-from-the-student-list/article_23344/",
-    "source": "thevermilion.com",
-    "theme": "press",
-    "date": "2026-11-28T15:30:00+00:00",
-    "countries": [
-     "RS"
-    ]
    }
   ]
  },
  "feed_status": {
   "ACER": {
-   "ok": true,
-   "url": "https://www.acer.europa.eu/rss.xml",
-   "items": 10
+   "ok": false,
+   "tried": "https://www.acer.europa.eu/rss.xml -> URLError"
   },
   "ENTSOG": {
    "ok": true,
@@ -684,29 +1146,21 @@
   }
  },
  "errors": [
-  "gdelt/FR: HTTPError",
-  "gdelt/DE: HTTPError",
-  "gdelt/NL: HTTPError",
-  "gdelt/BE: HTTPError",
-  "gdelt/GB: HTTPError",
-  "gdelt/IE: HTTPError",
-  "gdelt/CH: HTTPError",
-  "gdelt/AT: HTTPError",
-  "gdelt/ES: HTTPError",
+  "ACER: https://www.acer.europa.eu/rss.xml -> URLError",
   "gdelt/PT: HTTPError",
   "gdelt/IT: HTTPError",
-  "gdelt/PL: HTTPError",
-  "gdelt/CZ: HTTPError",
   "gdelt/SK: HTTPError",
   "gdelt/HU: HTTPError",
-  "gdelt/RO: HTTPError",
   "gdelt/GR: HTTPError",
   "gdelt/BG: HTTPError",
   "gdelt/NO: HTTPError",
-  "gdelt/SE: HTTPError",
   "gdelt/DK: HTTPError",
   "gdelt/FI: HTTPError",
+  "gdelt/EE: HTTPError",
+  "gdelt/LV: HTTPError",
   "gdelt/SI: HTTPError",
+  "gdelt/HR: HTTPError",
+  "gdelt/RS: HTTPError",
   "gdelt/world: HTTPError"
  ]
 }

@@ -1,409 +1,409 @@
 {
- "generated": "2026-11-30T20:16:49+00:00",
- "day": "2026-11-29",
+ "generated": "2026-12-02T04:24:22+00:00",
+ "day": "2026-12-01",
  "metrics": {
   "price": {
    "FR": {
-    "value": 222.66,
+    "value": 240.62,
     "currency": "EUR"
    },
    "DE": {
-    "value": 224.79,
+    "value": 224.84,
     "currency": "EUR"
    },
    "NL": {
-    "value": 204.29,
+    "value": 216.18,
     "currency": "EUR"
    },
    "BE": {
-    "value": 208.3,
+    "value": 225.6,
     "currency": "EUR"
    },
    "IE": {
-    "value": 196.99,
+    "value": 270.17,
     "currency": "EUR"
    },
    "CH": {
-    "value": 239.93,
+    "value": 250.64,
     "currency": "EUR"
    },
    "AT": {
-    "value": 240.52,
+    "value": 267.34,
     "currency": "EUR"
    },
    "ES": {
-    "value": 215.08,
+    "value": 227.08,
     "currency": "EUR"
    },
    "PT": {
-    "value": 220.27,
+    "value": 228.13,
     "currency": "EUR"
    },
    "IT": {
-    "value": 229.35,
+    "value": 254.64,
     "currency": "EUR"
    },
    "PL": {
-    "value": 195.31,
+    "value": 258.43,
     "currency": "EUR"
    },
    "CZ": {
-    "value": 231.79,
+    "value": 292.33,
     "currency": "EUR"
    },
    "SK": {
-    "value": 233.24,
+    "value": 293.61,
     "currency": "EUR"
    },
    "HU": {
-    "value": 232.96,
+    "value": 284.14,
     "currency": "EUR"
    },
    "RO": {
-    "value": 214.34,
+    "value": 282.83,
     "currency": "EUR"
    },
    "GR": {
-    "value": 205.81,
+    "value": 234.71,
     "currency": "EUR"
    },
    "BG": {
-    "value": 218.91,
+    "value": 282.7,
     "currency": "EUR"
    },
    "NO": {
-    "value": 202.82,
+    "value": 204.44,
     "currency": "EUR"
    },
    "SE": {
-    "value": 141.99,
+    "value": 126.65,
     "currency": "EUR"
    },
    "DK": {
-    "value": 199.72,
+    "value": 206.79,
     "currency": "EUR"
    },
    "FI": {
-    "value": 87.72,
+    "value": 56.11,
     "currency": "EUR"
    },
    "EE": {
-    "value": 126.78,
+    "value": 119.72,
     "currency": "EUR"
    },
    "LV": {
-    "value": 148.0,
+    "value": 149.89,
     "currency": "EUR"
    },
    "LT": {
-    "value": 157.99,
+    "value": 166.86,
     "currency": "EUR"
    },
    "SI": {
-    "value": 230.49,
+    "value": 274.76,
     "currency": "EUR"
    },
    "HR": {
-    "value": 228.37,
+    "value": 277.1,
     "currency": "EUR"
    },
    "RS": {
-    "value": 216.93,
+    "value": 275.5,
     "currency": "EUR"
    }
   },
   "load": {
    "FR": {
-    "value": 1415.7
+    "value": 1561.6
    },
    "DE": {
-    "value": 1350.4
+    "value": 1628.1
    },
    "NL": {
-    "value": 288.0
+    "value": 278.4
    },
    "BE": {
-    "value": 240.4
+    "value": 269.8
    },
    "CH": {
-    "value": 182.2
+    "value": 212.0
    },
    "AT": {
-    "value": 162.7
+    "value": 205.6
    },
    "ES": {
-    "value": 617.2
+    "value": 754.8
    },
    "PT": {
-    "value": 135.7
+    "value": 148.3
    },
    "IT": {
-    "value": 375.5
+    "value": 537.9
    },
    "PL": {
-    "value": 468.8
+    "value": 566.5
    },
    "CZ": {
-    "value": 195.9
+    "value": 228.3
    },
    "SK": {
-    "value": 80.7
+    "value": 96.1
    },
    "HU": {
-    "value": 136.8
+    "value": 161.4
    },
    "RO": {
-    "value": 152.8
+    "value": 166.5
    },
    "GR": {
-    "value": 132.8
+    "value": 162.4
    },
    "BG": {
-    "value": 142.5
+    "value": 156.4
    },
    "NO": {
-    "value": 120.7
+    "value": 113.6
    },
    "SE": {
-    "value": 283.5
+    "value": 288.4
    },
    "DK": {
-    "value": 73.6
+    "value": 79.5
    },
    "FI": {
-    "value": 270.2
+    "value": 257.8
    },
    "EE": {
-    "value": 26.3
+    "value": 27.9
    },
    "LV": {
-    "value": 22.8
+    "value": 25.8
    },
    "LT": {
-    "value": 40.6
+    "value": 46.1
    },
    "SI": {
-    "value": 42.0
+    "value": 52.6
    },
    "HR": {
-    "value": 54.4
+    "value": 63.3
    },
    "RS": {
-    "value": 112.5
+    "value": 127.6
    }
   },
   "storage": {
    "FR": {
-    "value": 66.4,
-    "asof": "2026-11-29"
+    "value": 65.5,
+    "asof": "2026-11-30"
    },
    "DE": {
-    "value": 52.1,
-    "asof": "2026-11-29"
+    "value": 51.4,
+    "asof": "2026-11-30"
    },
    "NL": {
-    "value": 55.1,
-    "asof": "2026-11-29"
+    "value": 54.6,
+    "asof": "2026-11-30"
    },
    "BE": {
-    "value": 67.3,
-    "asof": "2026-11-29"
+    "value": 66.8,
+    "asof": "2026-11-30"
    },
    "AT": {
-    "value": 59.9,
-    "asof": "2026-11-29"
+    "value": 59.5,
+    "asof": "2026-11-30"
    },
    "ES": {
-    "value": 77.9,
-    "asof": "2026-11-29"
+    "value": 77.7,
+    "asof": "2026-11-30"
    },
    "PT": {
     "value": 95.5,
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "IT": {
-    "value": 82.4,
-    "asof": "2026-11-29"
+    "value": 82.0,
+    "asof": "2026-11-30"
    },
    "PL": {
-    "value": 91.3,
-    "asof": "2026-11-29"
+    "value": 90.5,
+    "asof": "2026-11-30"
    },
    "CZ": {
-    "value": 63.6,
-    "asof": "2026-11-29"
+    "value": 62.8,
+    "asof": "2026-11-30"
    },
    "SK": {
-    "value": 44.4,
-    "asof": "2026-11-29"
+    "value": 43.9,
+    "asof": "2026-11-30"
    },
    "HU": {
-    "value": 71.1,
-    "asof": "2026-11-29"
+    "value": 70.5,
+    "asof": "2026-11-30"
    },
    "RO": {
-    "value": 80.0,
-    "asof": "2026-11-29"
+    "value": 79.5,
+    "asof": "2026-11-30"
    },
    "BG": {
-    "value": 67.6,
-    "asof": "2026-11-29"
+    "value": 67.0,
+    "asof": "2026-11-30"
    },
    "DK": {
-    "value": 81.2,
-    "asof": "2026-11-29"
+    "value": 80.3,
+    "asof": "2026-11-30"
    },
    "LV": {
     "value": 51.4,
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "HR": {
-    "value": 69.8,
-    "asof": "2026-11-29"
+    "value": 68.8,
+    "asof": "2026-11-30"
    }
   },
   "netwd": {
    "FR": {
-    "value": 885.0,
-    "asof": "2026-11-29"
+    "value": 1164.7,
+    "asof": "2026-11-30"
    },
    "DE": {
-    "value": 1119.0,
-    "asof": "2026-11-29"
+    "value": 1573.1,
+    "asof": "2026-11-30"
    },
    "NL": {
-    "value": 716.4,
-    "asof": "2026-11-29"
+    "value": 724.9,
+    "asof": "2026-11-30"
    },
    "BE": {
-    "value": 32.0,
-    "asof": "2026-11-29"
+    "value": 36.7,
+    "asof": "2026-11-30"
    },
    "AT": {
-    "value": 297.5,
-    "asof": "2026-11-29"
+    "value": 400.8,
+    "asof": "2026-11-30"
    },
    "ES": {
-    "value": 87.1,
-    "asof": "2026-11-29"
+    "value": 102.3,
+    "asof": "2026-11-30"
    },
    "PT": {
     "value": 0.0,
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "IT": {
-    "value": 616.7,
-    "asof": "2026-11-29"
+    "value": 925.7,
+    "asof": "2026-11-30"
    },
    "PL": {
-    "value": 228.3,
-    "asof": "2026-11-29"
+    "value": 296.5,
+    "asof": "2026-11-30"
    },
    "CZ": {
-    "value": 312.5,
-    "asof": "2026-11-29"
+    "value": 350.7,
+    "asof": "2026-11-30"
    },
    "SK": {
-    "value": 167.0,
-    "asof": "2026-11-29"
+    "value": 200.8,
+    "asof": "2026-11-30"
    },
    "HU": {
-    "value": 340.1,
-    "asof": "2026-11-29"
+    "value": 399.3,
+    "asof": "2026-11-30"
    },
    "RO": {
-    "value": 153.5,
-    "asof": "2026-11-29"
+    "value": 172.9,
+    "asof": "2026-11-30"
    },
    "BG": {
-    "value": 41.7,
-    "asof": "2026-11-29"
+    "value": 43.3,
+    "asof": "2026-11-30"
    },
    "DK": {
-    "value": 36.8,
-    "asof": "2026-11-29"
+    "value": 66.7,
+    "asof": "2026-11-30"
    },
    "LV": {
     "value": 0.0,
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "HR": {
-    "value": 41.7,
-    "asof": "2026-11-29"
+    "value": 50.4,
+    "asof": "2026-11-30"
    }
   },
   "lng": {
    "FR": {
-    "value": 811.6,
+    "value": 812.6,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "DE": {
-    "value": 214.5,
+    "value": 351.6,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "NL": {
-    "value": 658.2,
+    "value": 658.0,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "BE": {
-    "value": 486.9,
+    "value": 544.8,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "ES": {
-    "value": 726.8,
+    "value": 1005.2,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "PT": {
     "value": 172.8,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "IT": {
-    "value": 465.4,
+    "value": 357.0,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "PL": {
-    "value": 220.0,
+    "value": 253.9,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "GR": {
-    "value": 103.4,
+    "value": 112.2,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "FI": {
-    "value": 74.0,
+    "value": 69.0,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "LT": {
-    "value": 108.6,
+    "value": 110.1,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    },
    "HR": {
     "value": 101.4,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-11-29"
+    "asof": "2026-11-30"
    }
   }
  },
@@ -411,14 +411,14 @@
  "errors": [
   "gas/GB: RuntimeError: aucun champ parmi [full] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
   "netwd/GB: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
-  "lng/GB: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"United Kingdom (Pre-Brexit)\", \"code\": \"GB\", \"url\": \"GB\", \"updatedAt\": \"2026-11-30 18:25:06\", \"gasDayStart\": \"2026-11-29\", \"gasDayEnd\": \"2026-11-30\", \"inventory\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"sendOut\": \"-\", \"dtmi\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"dtrs\": \"-\", \"contractedCapacity\": \"-\", \"availableCapacity\": \"-\", \"coveredCapacity\": \"-\", \"info\": [], \"status\": \"N\"}",
+  "lng/GB: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"United Kingdom (Pre-Brexit)\", \"code\": \"GB\", \"url\": \"GB\", \"updatedAt\": \"2026-12-01 23:02:15\", \"gasDayStart\": \"2026-11-30\", \"gasDayEnd\": \"2026-12-01\", \"inventory\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"sendOut\": \"-\", \"dtmi\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"dtrs\": \"-\", \"contractedCapacity\": \"-\", \"availableCapacity\": \"-\", \"coveredCapacity\": \"-\", \"info\": [], \"status\": \"N\"}",
   "gas/GR: RuntimeError: aucun champ parmi [full] — champs disponibles : code, dtmi, dtrs, gasDayStart, info, inventory, name, sendOut, status, url",
   "netwd/GR: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : code, dtmi, dtrs, gasDayStart, info, inventory, name, sendOut, status, url",
-  "lng/SE: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"SE\", \"code\": \"SE\", \"url\": \"SE\", \"gasDayStart\": \"2026-11-29\", \"inventory\": \"-\", \"sendOut\": \"-\", \"dtmi\": \"-\", \"dtrs\": \"-\", \"info\": [], \"status\": \"N\"}",
+  "lng/SE: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"SE\", \"code\": \"SE\", \"url\": \"SE\", \"gasDayStart\": \"2026-11-30\", \"inventory\": \"-\", \"sendOut\": \"-\", \"dtmi\": \"-\", \"dtrs\": \"-\", \"info\": [], \"status\": \"N\"}",
   "gas/RS: RuntimeError: aucun champ parmi [full] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
   "netwd/RS: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
-  "price/GB: RuntimeError: No matching data found for Data item ENERGY_PRICES [12.1.D] (10YGB----------A, 10YGB----------A) and interval 2026-11-29T00:00:00Z/2026-11-30T00:00:00Z.",
-  "load/GB: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10YGB----------A) and interval 2026-11-29T00:00:00Z/2026-11-30T00:00:00Z.",
-  "load/IE: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10Y1001A1001A59C) and interval 2026-11-29T00:00:00Z/2026-11-30T00:00:00Z."
+  "price/GB: RuntimeError: No matching data found for Data item ENERGY_PRICES [12.1.D] (10YGB----------A, 10YGB----------A) and interval 2026-12-01T00:00:00Z/2026-12-02T00:00:00Z.",
+  "load/GB: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10YGB----------A) and interval 2026-12-01T00:00:00Z/2026-12-02T00:00:00Z.",
+  "load/IE: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10Y1001A1001A59C) and interval 2026-12-01T00:00:00Z/2026-12-02T00:00:00Z."
  ]
 }

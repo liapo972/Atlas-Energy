@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:31:49+00:00",
+ "generated": "2026-12-06T22:47:17+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-06T13:31:49+00:00",
+   "date": "2026-12-06T22:47:17+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-06T13:31:49+00:00",
+   "date": "2026-12-06T22:47:17+00:00",
    "countries": []
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-06T13:31:49+00:00",
+   "date": "2026-12-06T22:47:17+00:00",
    "countries": []
   },
   {
@@ -38,7 +38,7 @@
    "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-06T13:31:49+00:00",
+   "date": "2026-12-06T22:47:17+00:00",
    "countries": []
   },
   {
@@ -46,24 +46,141 @@
    "url": "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-06T13:31:49+00:00",
+   "date": "2026-12-06T22:47:17+00:00",
    "countries": []
   },
   {
-   "title": "Daily News 04 / 12 / 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2701",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-04T10:21:41+00:00",
-   "countries": []
+   "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+   "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+   "source": "theguardian.com",
+   "theme": "press",
+   "date": "2026-12-06T16:00:00+00:00"
   },
   {
-   "title": "Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-04T09:19:31+00:00",
-   "countries": []
+   "title": "State highlights HEAP energy assistance program",
+   "url": "https://www.pressrepublican.com/news/state-highlights-heap-energy-assistance-program/article_b704712a-4cdb-46e7-8f4d-1f3849312da4.html",
+   "source": "pressrepublican.com",
+   "theme": "press",
+   "date": "2026-12-06T16:00:00+00:00"
+  },
+  {
+   "title": "Israel electricity prices to rise by 2 . 17 % in January 2027",
+   "url": "http://www.jpost.com/business-and-innovation/energy-and-infrastructure/article-917287",
+   "source": "jpost.com",
+   "theme": "press",
+   "date": "2026-12-06T16:00:00+00:00"
+  },
+  {
+   "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+   "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+   "source": "fool.com",
+   "theme": "press",
+   "date": "2026-12-06T16:00:00+00:00"
+  },
+  {
+   "title": "Majority of Palestinians predict Israel will take over West Bank",
+   "url": "http://www.jpost.com/middle-east/article-917299",
+   "source": "jpost.com",
+   "theme": "press",
+   "date": "2026-12-06T16:00:00+00:00"
+  },
+  {
+   "title": "Armenia ties with Iran draw scrutiny on Capitol Hill amid US sanctions push",
+   "url": "http://www.jpost.com/middle-east/iran-news/article-917289",
+   "source": "jpost.com",
+   "theme": "press",
+   "date": "2026-12-06T16:00:00+00:00"
+  },
+  {
+   "title": "U . S . unexpectedly sheds jobs in November - Xinhua",
+   "url": "https://english.news.cn/20261206/e00701d3ec3b4228a32ed613affa1c4b/c.html",
+   "source": "english.news.cn",
+   "theme": "press",
+   "date": "2026-12-06T07:30:00+00:00"
+  },
+  {
+   "title": "Budget relief for truckies but no fuel joy for drivers",
+   "url": "https://www.nynganobserver.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+   "source": "nynganobserver.com.au",
+   "theme": "press",
+   "date": "2026-12-06T07:30:00+00:00"
+  },
+  {
+   "title": "Rate hike respite on the cards as economic risks remain",
+   "url": "https://www.hardenexpress.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+   "source": "hardenexpress.com.au",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "Budget relief for truckies but no fuel joy for drivers",
+   "url": "https://www.bunburymail.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+   "source": "bunburymail.com.au",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "JXG perturbed by negative and misrepresenting social media posts | Print Edition",
+   "url": "https://www.sundaytimes.lk/261206/business-times/jxg-perturbed-by-negative-and-misrepresenting-social-media-posts-665698.html",
+   "source": "sundaytimes.lk",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "Rate hike respite on the cards as economic risks remain",
+   "url": "https://www.juneesoutherncross.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+   "source": "juneesoutherncross.com.au",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "Rate hike respite on the cards as economic risks remain",
+   "url": "https://www.standard.net.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+   "source": "standard.net.au",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "Rate hike respite on the cards as economic risks remain",
+   "url": "https://www.bunburymail.com.au/story/9403906/rate-hike-respite-on-the-cards-as-economic-risks-remain/",
+   "source": "bunburymail.com.au",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "Will Bitcoin Bounce Back Next Week ? Fed Rate Decision , ETF Outflows and Quantum Fears Hold the Key After Crash",
+   "url": "https://www.ibtimes.com.au/bitcoin-price-outlook-fed-etf-outflows-quantum-fears-1879857",
+   "source": "ibtimes.com.au",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "Budget relief for truckies but no fuel joy for drivers",
+   "url": "https://www.hardenexpress.com.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+   "source": "hardenexpress.com.au",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "The NSA Quantum Warning Should Change What The World Buys - OpEd",
+   "url": "https://www.eurasiareview.com/06122026-the-nsas-quantum-warning-should-change-what-the-world-buys-oped/",
+   "source": "eurasiareview.com",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "Budget relief for truckies but no fuel joy for drivers",
+   "url": "https://www.standard.net.au/story/9403821/budget-relief-for-truckies-but-no-fuel-joy-for-drivers/",
+   "source": "standard.net.au",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
+  },
+  {
+   "title": "Ill winds blow in Black Protest Week to signal the coming turbulent storm | Print Edition",
+   "url": "https://www.sundaytimes.lk/261206/columns/ill-winds-blow-in-black-protest-week-to-signal-the-coming-turbulent-storm-665961.html",
+   "source": "sundaytimes.lk",
+   "theme": "press",
+   "date": "2026-12-06T04:15:00+00:00"
   }
  ],
  "countries": {
@@ -73,7 +190,7 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "BE"
     ]
@@ -85,7 +202,7 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "FR"
     ]
@@ -97,7 +214,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "DE"
     ]
@@ -107,7 +224,7 @@
     "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "DE"
     ]
@@ -117,7 +234,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "DE"
     ]
@@ -127,7 +244,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "DE"
     ]
@@ -137,7 +254,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/GT01112026/artikel.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "DE"
     ]
@@ -147,7 +264,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "DE"
     ]
@@ -157,7 +274,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261126_Strategiepapier.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "DE"
     ]
@@ -167,7 +284,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261123_DWD.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "DE"
     ]
@@ -179,7 +296,7 @@
     "url": "https://www.acer.europa.eu/news/acer-finds-latest-slovak-gas-transmission-tariff-proposal-not-aligned-eu-rules",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-06T13:31:49+00:00",
+    "date": "2026-12-06T22:47:17+00:00",
     "countries": [
      "SK"
     ]
@@ -215,19 +332,61 @@
     "countries": [
      "GB"
     ]
+   }
+  ],
+  "GR": [
+   {
+    "title": "THE WEEK IN REVIEW 30 . 11 - 4 . 12 . 2026 - Radio Romania International",
+    "url": "https://www.rri.ro/en/news-and-current-affairs/the-week-in-review/the-week-in-review-30-11-4-12-2026-id1090912.html",
+    "source": "rri.ro",
+    "theme": "press",
+    "date": "2026-12-05T12:30:00+00:00",
+    "countries": [
+     "GR"
+    ]
    },
    {
-    "title": "Payments systems Memorandum of Understanding",
-    "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-26T15:00:00+00:00",
+    "title": "ABS enters dynamically into passenger shipping market",
+    "url": "https://www.naftemporiki.gr/english/2198485/abs-enters-dynamically-into-passenger-shipping-market/",
+    "source": "naftemporiki.gr",
+    "theme": "press",
+    "date": "2026-12-04T11:00:00+00:00",
     "countries": [
-     "GB"
+     "GR"
+    ]
+   },
+   {
+    "title": "Cop31 host Turkey leads push to sink shipping carbon levy",
+    "url": "https://www.aol.co.uk/articles/cop31-host-turkey-leads-push-050036000.html",
+    "source": "aol.co.uk",
+    "theme": "press",
+    "date": "2026-12-04T06:30:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   },
+   {
+    "title": "Liberia : Boakai Leads UN Security Council in Call to Shield Seafarers Caught in Conflicts",
+    "url": "https://allafrica.com/stories/202612040061.html",
+    "source": "allafrica.com",
+    "theme": "press",
+    "date": "2026-12-04T06:15:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   },
+   {
+    "title": "Foo Fighters Announce 2027 North American Tour Dates",
+    "url": "https://961theeagle.com/ixp/366/p/foo-fighters-2027-north-american-tour-dates/",
+    "source": "961theeagle.com",
+    "theme": "press",
+    "date": "2026-12-04T01:30:00+00:00",
+    "countries": [
+     "GR"
     ]
    }
   ],
-  "LT": [
+  "LV": [
    {
     "title": "Ukraine Fighting Spills Into NATO Backyard As Wargame Shows Estonia Invasion Would Be Bloodbath",
     "url": "https://www.zerohedge.com/political/ukraine-fighting-spills-natos-backyard-wargame-shows-estonia-invasion-would-be-bloodbath",
@@ -235,77 +394,17 @@
     "theme": "press",
     "date": "2026-12-05T21:30:00+00:00",
     "countries": [
-     "LT"
+     "LV"
     ]
    },
    {
-    "title": "Four killed at Kyiv mall in third straight daytime raid",
-    "url": "https://www.maitlandmercury.com.au/story/9403028/four-killed-at-kyiv-mall-in-third-straight-daytime-raid/",
-    "source": "maitlandmercury.com.au",
+    "title": "David Pugliese : They called me a Russian spy",
+    "url": "https://ottawacitizen.com/news/they-called-me-a-russian-spy/",
+    "source": "ottawacitizen.com",
     "theme": "press",
-    "date": "2026-12-04T04:30:00+00:00",
+    "date": "2026-12-05T12:30:00+00:00",
     "countries": [
-     "LT"
-    ]
-   },
-   {
-    "title": "SSL Gold Cup Rio : Les Bleus and Monsoon star in the rain",
-    "url": "https://www.livesaildie.com/les-bleus-and-monsoon-thrive-in-the-rio-rain-at-the-ssl-gold-cup",
-    "source": "livesaildie.com",
-    "theme": "press",
-    "date": "2026-12-04T04:30:00+00:00",
-    "countries": [
-     "LT"
-    ]
-   },
-   {
-    "title": "Four killed at Kyiv mall in third straight daytime raid",
-    "url": "https://www.westernadvocate.com.au/story/9403028/four-killed-at-kyiv-mall-in-third-straight-daytime-raid/",
-    "source": "westernadvocate.com.au",
-    "theme": "press",
-    "date": "2026-12-04T03:30:00+00:00",
-    "countries": [
-     "LT"
-    ]
-   },
-   {
-    "title": "Four killed at Kyiv mall in third straight daytime raid",
-    "url": "https://www.singletonargus.com.au/story/9403028/four-killed-at-kyiv-mall-in-third-straight-daytime-raid/",
-    "source": "singletonargus.com.au",
-    "theme": "press",
-    "date": "2026-12-04T02:30:00+00:00",
-    "countries": [
-     "LT"
-    ]
-   },
-   {
-    "title": "Four killed at Kyiv mall in third straight daytime raid",
-    "url": "https://www.dailyadvertiser.com.au/story/9403028/four-killed-at-kyiv-mall-in-third-straight-daytime-raid/",
-    "source": "dailyadvertiser.com.au",
-    "theme": "press",
-    "date": "2026-12-04T02:30:00+00:00",
-    "countries": [
-     "LT"
-    ]
-   },
-   {
-    "title": "Four killed at Kyiv mall in third straight daytime raid",
-    "url": "https://www.theadvocate.com.au/story/9403028/four-killed-at-kyiv-mall-in-third-straight-daytime-raid/",
-    "source": "theadvocate.com.au",
-    "theme": "press",
-    "date": "2026-12-04T02:30:00+00:00",
-    "countries": [
-     "LT"
-    ]
-   },
-   {
-    "title": "Radio Station WHMI 93 . 5 FM Livingston County Michigan News , Weather , Traffic , Sports , School Updates , and the Best Classic Hit",
-    "url": "https://www.whmi.com/news/fox/russia-accuses-nato-allies-plotting-nuclear-war-phone-call-never-happened",
-    "source": "whmi.com",
-    "theme": "press",
-    "date": "2026-12-04T01:30:00+00:00",
-    "countries": [
-     "LT"
+     "LV"
     ]
    }
   ],
@@ -318,50 +417,6 @@
     "date": "2026-12-05T21:30:00+00:00",
     "countries": [
      "SI"
-    ]
-   }
-  ],
-  "HR": [
-   {
-    "title": "Foo Fighters Announce 2027 North American Tour Dates",
-    "url": "https://961theeagle.com/ixp/366/p/foo-fighters-2027-north-american-tour-dates/",
-    "source": "961theeagle.com",
-    "theme": "press",
-    "date": "2026-12-04T01:30:00+00:00",
-    "countries": [
-     "HR"
-    ]
-   },
-   {
-    "title": "Neuropathy : Evaluation of alpha lipoic acid",
-    "url": "https://www.blufftonicon.com/news/2026/12/03/neuropathy-evaluation-alpha-lipoic-acid",
-    "source": "blufftonicon.com",
-    "theme": "press",
-    "date": "2026-12-03T21:30:00+00:00",
-    "countries": [
-     "HR"
-    ]
-   }
-  ],
-  "RS": [
-   {
-    "title": "Serbian police arrest 2 Russian citizens tied to alleged $294M crypto laundering scheme",
-    "url": "http://www.sitkasentinel.com/stories/serbian-police-arrest-2-russian-citizens-tied-to-alleged-294m-crypto-laundering-scheme,190643",
-    "source": "sitkasentinel.com",
-    "theme": "press",
-    "date": "2026-12-03T22:30:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "As Rocky turns 50 , his blue - collar spirit in Philadelphia has never been stronger",
-    "url": "https://www.trentonian.com/2026/12/03/yo-adrian-rocky-turns-50-and-his-blue-collar-symbol-of-spirit-has-never-been-greater-in-philly/",
-    "source": "trentonian.com",
-    "theme": "press",
-    "date": "2026-12-03T21:30:00+00:00",
-    "countries": [
-     "RS"
     ]
    }
   ]
@@ -440,14 +495,12 @@
   "gdelt/SK: HTTPError",
   "gdelt/HU: HTTPError",
   "gdelt/RO: HTTPError",
-  "gdelt/GR: HTTPError",
   "gdelt/BG: HTTPError",
   "gdelt/NO: HTTPError",
   "gdelt/SE: HTTPError",
   "gdelt/DK: HTTPError",
   "gdelt/FI: HTTPError",
   "gdelt/EE: HTTPError",
-  "gdelt/LV: HTTPError",
-  "gdelt/world: HTTPError"
+  "gdelt/LT: HTTPError"
  ]
 }

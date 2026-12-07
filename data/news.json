@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:17:24+00:00",
+ "generated": "2026-12-07T21:56:37+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -10,70 +10,114 @@
    "countries": []
   },
   {
-   "title": "Daily News 04 / 12 / 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2701",
+   "title": "Getting authorised to report REMIT data: new guidance for inside information platforms and reporting mechanisms",
+   "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-07T21:56:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
+   "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-07T21:56:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "Is energy grids development keeping pace with Europe’s evolving needs?",
+   "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-07T21:56:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "Assessing EU electricity flexibility needs: a first look at ACER’s open-source model",
+   "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-07T21:56:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "EU electricity market integration progresses but significant benefits remain untapped",
+   "url": "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-07T21:56:37+00:00",
+   "countries": []
+  },
+  {
+   "title": "Daily News 07 / 12 / 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2711",
    "source": "Commission européenne",
    "theme": "grid",
-   "date": "2026-12-04T10:21:41+00:00",
+   "date": "2026-12-07T10:31:23+00:00",
    "countries": []
   },
   {
-   "title": "Commission disburses nearly €1.8 billion to Ukraine for drones, ammunition and air and anti-missile defence systems",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2699",
+   "title": "Commission adopts new EU Merger Guidelines",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2673",
    "source": "Commission européenne",
    "theme": "grid",
-   "date": "2026-12-04T09:19:31+00:00",
-   "countries": []
-  },
-  {
-   "title": "EU provides €94 million in humanitarian aid for South Sudan in 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2697",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-04T09:14:28+00:00",
-   "countries": []
-  },
-  {
-   "title": "Overwhelming majority of Europeans favour maintaining or increasing EU humanitarian aid",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2696",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-04T09:13:13+00:00",
-   "countries": []
-  },
-  {
-   "title": "From Preparedness to Resilience: ENTSO-E welcomes stronger EU Energy Security Framework",
-   "url": "https://www.entsoe.eu/news/2026/12/03/from-preparedness-to-resilience-entso-e-welcomes-stronger-eu-energy-security-framework/",
-   "source": "ENTSO-E",
-   "theme": "grid",
-   "date": "2026-12-02T23:00:00+00:00",
-   "countries": []
-  },
-  {
-   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-12-02T17:30:00+00:00",
-   "countries": []
-  },
-  {
-   "title": "Philip R. Lane: Interview with Die Zeit",
-   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-12-02T16:00:00+00:00",
+   "date": "2026-12-06T23:00:00+00:00",
    "countries": []
   }
  ],
  "countries": {
+  "BE": [
+   {
+    "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
+    "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-07T21:56:37+00:00",
+    "countries": [
+     "BE"
+    ]
+   }
+  ],
+  "FR": [
+   {
+    "title": "New REMIT reporting guidance and algorithmic trading feature in ACER’s latest REMIT Quarterly",
+    "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-07T21:56:37+00:00",
+    "countries": [
+     "FR"
+    ]
+   }
+  ],
   "DE": [
+   {
+    "title": "REMIT breach: E-Control fines managing director of balancing service provider for manipulating the electricity market",
+    "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-07T21:56:37+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Hydrogen from electricity is growing in the EU, but not fast enough",
+    "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-07T21:56:37+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
    {
     "title": "Termine für Amateurfunkprüfungen (Stand 2. Dezember 2026)",
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-07T08:17:24+00:00",
+    "date": "2026-12-07T21:56:37+00:00",
     "countries": [
      "DE"
     ]
@@ -83,7 +127,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-07T08:17:24+00:00",
+    "date": "2026-12-07T21:56:37+00:00",
     "countries": [
      "DE"
     ]
@@ -93,7 +137,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/GT01112026/artikel.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-07T08:17:24+00:00",
+    "date": "2026-12-07T21:56:37+00:00",
     "countries": [
      "DE"
     ]
@@ -103,7 +147,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-07T08:17:24+00:00",
+    "date": "2026-12-07T21:56:37+00:00",
     "countries": [
      "DE"
     ]
@@ -113,7 +157,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261126_Strategiepapier.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-07T08:17:24+00:00",
+    "date": "2026-12-07T21:56:37+00:00",
     "countries": [
      "DE"
     ]
@@ -123,33 +167,47 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261123_DWD.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-07T08:17:24+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - Oktober 2026",
-    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-07T08:17:24+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Die Bundesnetzagentur vergibt erstes Label für Datenvermittlungsdienste nach dem Data Governance Act (DGA)",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261116_DataAct.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-07T08:17:24+00:00",
+    "date": "2026-12-07T21:56:37+00:00",
     "countries": [
      "DE"
     ]
    }
   ],
+  "SK": [
+   {
+    "title": "ACER finds latest Slovak gas transmission tariff proposal not aligned with EU rules",
+    "url": "https://www.acer.europa.eu/news/acer-finds-latest-slovak-gas-transmission-tariff-proposal-not-aligned-eu-rules",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-07T21:56:37+00:00",
+    "countries": [
+     "SK"
+    ]
+   }
+  ],
+  "GR": [
+   {
+    "title": "Commission clears €490 million Greek State aid for Hellenic Post's universal postal service obligation",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2646",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-06T23:00:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   }
+  ],
   "GB": [
+   {
+    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-07T08:30:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
    {
     "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
     "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
@@ -181,49 +239,27 @@
     ]
    }
   ],
-  "NL": [
-   {
-    "title": "Pipeline feeding xAI Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes 3 . 4 - mile plume equals the emissions of 3 , 900 cars",
-    "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
-    "source": "tomshardware.com",
-    "theme": "press",
-    "date": "2026-12-05T12:30:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "UN frameworks vital for equal voice on military AI rules , says UNRCPD Dir . Deepayan Basu Ray ; praises India bias - disclosure rule",
-    "url": "http://www.russiaherald.com/news/279483210/un-frameworks-vital-for-equal-voice-on-military-ai-rules-says-unrcpd-dir-deepayan-basu-ray-praises-india-bias-disclosure-rule",
-    "source": "russiaherald.com",
-    "theme": "press",
-    "date": "2026-12-04T11:00:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "India Promising Role in Global Semiconductor Supply Chains : Insights from Dutch Envoy Marisa Gerards , ETTelecom",
-    "url": "https://telecom.economictimes.indiatimes.com/news/policy/very-promising-role-dutch-envoy-marisa-gerards-on-indias-growing-role-in-global-semiconductor-supply-chains/136446893",
-    "source": "telecom.economictimes.indiatimes.com",
-    "theme": "press",
-    "date": "2026-12-04T11:00:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "Wholesale power prices at 4 - year high in parts of Europe amid cold snap",
-    "url": "https://aa.com.tr/en/economy/wholesale-power-prices-at-4-year-high-in-parts-of-europe-amid-cold-snap/4147610",
-    "source": "aa.com.tr",
-    "theme": "press",
-    "date": "2026-12-04T11:00:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   }
-  ],
   "ES": [
+   {
+    "title": "President Adama Barrow secures controversial third term in Gambia election | World News",
+    "url": "https://www.2news.com/news/world/president-adama-barrow-secures-controversial-third-term-in-gambia-s-election/article_ae2f95ea-7b83-52fb-964a-cd330dd2f7af.html",
+    "source": "2news.com",
+    "theme": "press",
+    "date": "2026-12-07T11:45:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "POA : No help for accused officers",
+    "url": "https://trinidadexpress.com/news/local/poa-no-help-for-accused-officers/article_6deb05f6-669a-49ef-a9f7-4eb952727e1a.html",
+    "source": "trinidadexpress.com",
+    "theme": "press",
+    "date": "2026-12-07T11:45:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
    {
     "title": "Le Pen meets Meloni in Rome as Europe conservatives and far - right weigh their next moves",
     "url": "https://kdhnews.com/news/world/le-pen-meets-meloni-in-rome-as-europes-conservatives-and-far-right-weigh-their-next/article_1d627b64-7e7e-53d2-baa5-43e4e01fc041.html",
@@ -283,26 +319,6 @@
     "countries": [
      "ES"
     ]
-   },
-   {
-    "title": "The most lovable character – tributes paid to PJ Gallagher at public event",
-    "url": "https://www.herefordtimes.com/news/national/26792252.the-lovable-character---tributes-paid-pj-gallagher-public-event/",
-    "source": "herefordtimes.com",
-    "theme": "press",
-    "date": "2026-12-05T21:30:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "The most lovable character – tributes paid to PJ Gallagher at public event",
-    "url": "https://www.richmondandtwickenhamtimes.co.uk/news/national/26792252.the-lovable-character---tributes-paid-pj-gallagher-public-event/",
-    "source": "richmondandtwickenhamtimes.co.uk",
-    "theme": "press",
-    "date": "2026-12-05T21:30:00+00:00",
-    "countries": [
-     "ES"
-    ]
    }
   ],
   "PT": [
@@ -312,26 +328,6 @@
     "source": "rri.ro",
     "theme": "press",
     "date": "2026-12-05T12:30:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "Macquarie - Led Consortium to Acquire Telcabo",
-    "url": "https://www.miragenews.com/macquarie-led-consortium-to-acquire-telcabo-1788735/",
-    "source": "miragenews.com",
-    "theme": "press",
-    "date": "2026-12-04T11:00:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "What does right - wing victory in Spain mean for climate and energy ?",
-    "url": "https://www.resilience.org/stories/2026-12-04/what-does-right-wing-victory-in-spain-mean-for-climate-and-energy/",
-    "source": "resilience.org",
-    "theme": "press",
-    "date": "2026-12-04T11:00:00+00:00",
     "countries": [
      "PT"
     ]
@@ -387,39 +383,29 @@
     "countries": [
      "IT"
     ]
-   },
-   {
-    "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
-    "url": "https://www.dunmowbroadcast.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
-    "source": "dunmowbroadcast.co.uk",
-    "theme": "press",
-    "date": "2026-12-04T11:00:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
-    "url": "https://www.leaderlive.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
-    "source": "leaderlive.co.uk",
-    "theme": "press",
-    "date": "2026-12-04T11:00:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "Inflation to surge to 4 . 5 % next year but united kingdom growth forecasts improve – OECD",
-    "url": "https://www.somersetcountygazette.co.uk/news/national/26788511.inflation-surge-4-5-next-year-uk-growth-forecasts-improve---oecd/",
-    "source": "somersetcountygazette.co.uk",
-    "theme": "press",
-    "date": "2026-12-04T11:00:00+00:00",
-    "countries": [
-     "IT"
-    ]
    }
   ],
   "PL": [
+   {
+    "title": "The Indian Heights School : Education Beyond the Classroom",
+    "url": "http://www.calcuttanews.net/news/279488305/the-indian-heights-school-education-beyond-the-classroom",
+    "source": "calcuttanews.net",
+    "theme": "press",
+    "date": "2026-12-07T11:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "LGES battery production hit by cyberattack",
+    "url": "https://www.just-auto.com/news/lges-battery-production-hit-by-cyberattack/",
+    "source": "just-auto.com",
+    "theme": "press",
+    "date": "2026-12-07T11:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
    {
     "title": "The Republic of Ireland Qualify for the 2027 FIFA Women World Cup – The University Times",
     "url": "https://universitytimes.ie/2026/12/the-republic-of-ireland-qualify-for-the-2027-fifa-womens-world-cup/",
@@ -461,61 +447,7 @@
     ]
    }
   ],
-  "RO": [
-   {
-    "title": "Hungary plans to end Russian natural gas imports by November 2027",
-    "url": "https://www.azernews.az/region/268748.html",
-    "source": "azernews.az",
-    "theme": "press",
-    "date": "2026-12-05T21:30:00+00:00",
-    "countries": [
-     "RO"
-    ]
-   },
-   {
-    "title": "December 5 , 2026 - Radio Romania International",
-    "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-5-2026-id1091170.html",
-    "source": "rri.ro",
-    "theme": "press",
-    "date": "2026-12-05T12:30:00+00:00",
-    "countries": [
-     "RO"
-    ]
-   }
-  ],
-  "FI": [
-   {
-    "title": "Ironhawks still searching for consistency amid decent start to season",
-    "url": "https://www.mainlinemedianews.com/2026/12/06/ironhawks-still-searching-for-consistency-amid-decent-start-to-season/",
-    "source": "mainlinemedianews.com",
-    "theme": "press",
-    "date": "2026-12-06T16:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "UAE Business : Gitex Dubai summit to focus on AI race , infrastructure and global security",
-    "url": "https://www.gdnonline.com:443/Details/1415018",
-    "source": "gdnonline.com",
-    "theme": "press",
-    "date": "2026-12-06T16:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Finland confirms explosion on Russian warship near its maritime border",
-    "url": "https://www.helsinkitimes.com/world-int/29482-finland-confirms-explosion-on-russian-warship-near-its-maritime-border.html",
-    "source": "helsinkitimes.com",
-    "theme": "press",
-    "date": "2026-12-05T12:30:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   }
-  ],
-  "EE": [
+  "LV": [
    {
     "title": "David Pugliese : They called me a Russian spy",
     "url": "https://ottawacitizen.com/news/they-called-me-a-russian-spy/",
@@ -523,15 +455,16 @@
     "theme": "press",
     "date": "2026-12-05T12:30:00+00:00",
     "countries": [
-     "EE"
+     "LV"
     ]
    }
   ]
  },
  "feed_status": {
   "ACER": {
-   "ok": false,
-   "tried": "https://www.acer.europa.eu/rss.xml -> URLError"
+   "ok": true,
+   "url": "https://www.acer.europa.eu/rss.xml",
+   "items": 10
   },
   "ENTSOG": {
    "ok": true,
@@ -585,9 +518,9 @@
   }
  },
  "errors": [
-  "ACER: https://www.acer.europa.eu/rss.xml -> URLError",
   "gdelt/FR: HTTPError",
   "gdelt/DE: HTTPError",
+  "gdelt/NL: HTTPError",
   "gdelt/BE: HTTPError",
   "gdelt/GB: HTTPError",
   "gdelt/IE: HTTPError",
@@ -595,11 +528,15 @@
   "gdelt/AT: HTTPError",
   "gdelt/SK: HTTPError",
   "gdelt/HU: HTTPError",
+  "gdelt/RO: HTTPError",
   "gdelt/GR: HTTPError",
   "gdelt/BG: HTTPError",
   "gdelt/NO: HTTPError",
   "gdelt/SE: HTTPError",
   "gdelt/DK: HTTPError",
+  "gdelt/FI: HTTPError",
+  "gdelt/EE: HTTPError",
+  "gdelt/LT: HTTPError",
   "gdelt/SI: HTTPError",
   "gdelt/HR: HTTPError",
   "gdelt/RS: HTTPError",

@@ -1,48 +1,43 @@
-Journee visee : 2026-12-07
+Journee visee : 2026-12-08
 Butoir global : 420 secondes
 Token ENTSO-E : present (36 caracteres)
 Cle GIE       : presente (32 caracteres)
 Sonde ENTSO-E (France)...
-  OK -> {'value': 299.72, 'currency': 'EUR'}
+  OK -> {'value': 247.18, 'currency': 'EUR'}
 Sonde GIE AGSI+ (France)...
-  OK -> full = 58.29 au 2026-12-07
+  OK -> full = 57.13 au 2026-12-08
 Sonde GIE ALSI (terminaux GNL, France)...
-  OK -> sendOut = 482.2 GWh/j au 2026-12-07
+  OK -> sendOut = 356.0 GWh/j au 2026-12-08
 
 Requetes a lancer : 110
-   ... requetes 20/110 (381s restantes)
-   ... requetes 40/110 (376s restantes)
-   ... requetes 60/110 (201s restantes)
-   ... requetes 80/110 (0s restantes)
-   ... requetes 100/110 (0s restantes)
+   ... requetes 20/110 (364s restantes)
+   ... requetes 40/110 (361s restantes)
+   ... requetes 60/110 (212s restantes)
+   ... requetes 80/110 (5s restantes)
+   ... requetes 100/110 (5s restantes)
 
 --- Resultat ---
-  price     27 valeurs (8 du jour, 19 reportees)
-  load      26 valeurs (5 du jour, 21 reportees)
+  price     27 valeurs (11 du jour, 16 reportees)
+  load      26 valeurs (7 du jour, 19 reportees)
   storage   17 valeurs (17 du jour, 0 reportees)
   netwd     17 valeurs (17 du jour, 0 reportees)
   lng       12 valeurs (12 du jour, 0 reportees)
-  duree     420s
+  duree     414s
 
---- 51 erreurs ---
+--- 46 erreurs ---
   ! gas/GB: RuntimeError: aucun champ parmi [full] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume
   ! netwd/GB: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume
-  ! lng/GB: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {"name": "United Kingdom (Pre-Brexit)", "code": "GB", "url": "GB", "updatedAt": "2026-12-08 18:25:05", "gasDayStart": "2026-12-07", "gasDayEnd": "2026-12-08", "inventory": {"lng": "-", "gwh": "-"}, "sendOut": "-", "dtmi": {"lng": "-", "gwh": "-"}, "dtrs": "-", "contractedCapacity": "-", "availableCapacity": "-", "coveredCapacity": "-", "info": [], "status": "N"}
+  ! lng/GB: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {"name": "United Kingdom (Pre-Brexit)", "code": "GB", "url": "GB", "updatedAt": "2026-12-09 23:02:18", "gasDayStart": "2026-12-08", "gasDayEnd": "2026-12-09", "inventory": {"lng": "-", "gwh": "-"}, "sendOut": "-", "dtmi": {"lng": "-", "gwh": "-"}, "dtrs": "-", "contractedCapacity": "-", "availableCapacity": "-", "coveredCapacity": "-", "info": [], "status": "N"}
   ! gas/GR: RuntimeError: aucun champ parmi [full] — champs disponibles : code, dtmi, dtrs, gasDayStart, info, inventory, name, sendOut, status, url
   ! netwd/GR: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : code, dtmi, dtrs, gasDayStart, info, inventory, name, sendOut, status, url
-  ! lng/SE: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {"name": "SE", "code": "SE", "url": "SE", "gasDayStart": "2026-12-07", "inventory": "-", "sendOut": "-", "dtmi": "-", "dtrs": "-", "info": [], "status": "N"}
+  ! lng/SE: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {"name": "SE", "code": "SE", "url": "SE", "gasDayStart": "2026-12-08", "inventory": "-", "sendOut": "-", "dtmi": "-", "dtrs": "-", "info": [], "status": "N"}
   ! gas/RS: RuntimeError: aucun champ parmi [full] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume
   ! netwd/RS: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume
-  ! load/NL: RuntimeError: TimeoutError: The read operation timed out
-  ! price/GB: RuntimeError: No matching data found for Data item ENERGY_PRICES [12.1.D] (10YGB----------A, 10YGB----------A) and interval 2026-12-07T00:00:00Z/2026-12-08T00:00:00Z.
-  ! load/GB: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10YGB----------A) and interval 2026-12-07T00:00:00Z/2026-12-08T00:00:00Z.
-  ! load/IE: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10Y1001A1001A59C) and interval 2026-12-07T00:00:00Z/2026-12-08T00:00:00Z.
-  ! load/ES: RuntimeError: TimeoutError: The read operation timed out
-  ! price/PT: RuntimeError: TimeoutError: The read operation timed out
+  ! price/GB: RuntimeError: No matching data found for Data item ENERGY_PRICES [12.1.D] (10YGB----------A, 10YGB----------A) and interval 2026-12-08T00:00:00Z/2026-12-09T00:00:00Z.
+  ! load/GB: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10YGB----------A) and interval 2026-12-08T00:00:00Z/2026-12-09T00:00:00Z.
+  ! load/IE: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10Y1001A1001A59C) and interval 2026-12-08T00:00:00Z/2026-12-09T00:00:00Z.
   ! load/PT: RuntimeError: TimeoutError: The read operation timed out
-  ! price/IT: butoir atteint
-  ! load/IT: butoir atteint
-  ! price/PL: butoir atteint
+  ! load/IT: RuntimeError: TimeoutError: The read operation timed out
   ! load/PL: butoir atteint
   ! price/CZ: butoir atteint
   ! load/CZ: butoir atteint

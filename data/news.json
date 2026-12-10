@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:26:56+00:00",
+ "generated": "2026-12-10T03:04:40+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -10,70 +10,100 @@
    "countries": []
   },
   {
-   "title": "EIB and Commission announce €25 million in EU grants to build shelters and protect civilians in Ukraine",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2734",
+   "title": "Getting authorised to report REMIT data: new guidance for inside information platforms and reporting mechanisms",
+   "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-10T03:04:40+00:00",
+   "countries": []
+  },
+  {
+   "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
+   "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-10T03:04:40+00:00",
+   "countries": []
+  },
+  {
+   "title": "Is energy grids development keeping pace with Europe’s evolving needs?",
+   "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-10T03:04:40+00:00",
+   "countries": []
+  },
+  {
+   "title": "Assessing EU electricity flexibility needs: a first look at ACER’s open-source model",
+   "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-10T03:04:40+00:00",
+   "countries": []
+  },
+  {
+   "title": "EU electricity market integration progresses but significant benefits remain untapped",
+   "url": "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped",
+   "source": "ACER",
+   "theme": "grid",
+   "date": "2026-12-10T03:04:40+00:00",
+   "countries": []
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Fed — politique monétaire",
+   "theme": "policy",
+   "date": "2026-12-09T19:00:00+00:00",
+   "countries": []
+  },
+  {
+   "title": "Daily News 09 / 12 / 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
    "source": "Commission européenne",
    "theme": "grid",
-   "date": "2026-12-08T11:09:43+00:00",
-   "countries": []
-  },
-  {
-   "title": "Philip R. Lane: Interview with Le Monde",
-   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-12-08T07:30:00+00:00",
-   "countries": []
-  },
-  {
-   "title": "From Preparedness to Resilience: ENTSO-E welcomes stronger EU Energy Security Framework",
-   "url": "https://www.entsoe.eu/news/2026/12/03/from-preparedness-to-resilience-entso-e-welcomes-stronger-eu-energy-security-framework/",
-   "source": "ENTSO-E",
-   "theme": "grid",
-   "date": "2026-12-02T23:00:00+00:00",
-   "countries": []
-  },
-  {
-   "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-   "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-12-02T17:30:00+00:00",
-   "countries": []
-  },
-  {
-   "title": "Philip R. Lane: Interview with Die Zeit",
-   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-12-02T16:00:00+00:00",
-   "countries": []
-  },
-  {
-   "title": "ECB publishes new digital euro progress report",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-12-02T09:00:00+00:00",
-   "countries": []
-  },
-  {
-   "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-   "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-12-02T08:40:00+00:00",
+   "date": "2026-12-09T13:26:01+00:00",
    "countries": []
   }
  ],
  "countries": {
   "DE": [
    {
+    "title": "ACER to consult on amendments to the electricity day-ahead capacity calculation methodology for Central Europe",
+    "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-10T03:04:40+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "REMIT breach: E-Control fines managing director of balancing service provider for manipulating the electricity market",
+    "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-10T03:04:40+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Hydrogen from electricity is growing in the EU, but not fast enough",
+    "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-10T03:04:40+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
     "title": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-09T11:26:56+00:00",
+    "date": "2026-12-10T03:04:40+00:00",
     "countries": [
      "DE"
     ]
@@ -83,7 +113,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-09T11:26:56+00:00",
+    "date": "2026-12-10T03:04:40+00:00",
     "countries": [
      "DE"
     ]
@@ -93,7 +123,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-09T11:26:56+00:00",
+    "date": "2026-12-10T03:04:40+00:00",
     "countries": [
      "DE"
     ]
@@ -103,7 +133,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/GT01112026/artikel.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-09T11:26:56+00:00",
+    "date": "2026-12-10T03:04:40+00:00",
     "countries": [
      "DE"
     ]
@@ -113,132 +143,43 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-09T11:26:56+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Strategiepapier Resilienz der Telekommunikationsnetze: Bundesnetzagentur veröffentlicht Fortschreibung",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261126_Strategiepapier.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-09T11:26:56+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Aktueller Ausblick des Deutschen Wetterdienstes auf den Winter 2026/2027 in Deutschland",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261123_DWD.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-09T11:26:56+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - Oktober 2026",
-    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-09T11:26:56+00:00",
+    "date": "2026-12-10T03:04:40+00:00",
     "countries": [
      "DE"
     ]
    }
   ],
-  "IT": [
+  "BE": [
    {
-    "title": "Commissioner Roswall's speech at the event ‘Beyond Conventional Supply: Alternative Water Sources as a Climate Resilience Strategy'",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2778",
-    "source": "Commission européenne",
+    "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
+    "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
+    "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-09T10:04:52+00:00",
+    "date": "2026-12-10T03:04:40+00:00",
     "countries": [
-     "DE",
-     "IT"
+     "BE"
     ]
-   },
+   }
+  ],
+  "FR": [
    {
-    "title": "Statement by Executive Vice-President Virkkunen and Commissioner McGrath ahead of International Anti-Corruption Day",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2742",
-    "source": "Commission européenne",
+    "title": "New REMIT reporting guidance and algorithmic trading feature in ACER’s latest REMIT Quarterly",
+    "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
+    "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-08T12:39:11+00:00",
+    "date": "2026-12-10T03:04:40+00:00",
     "countries": [
-     "IT"
+     "FR"
     ]
    }
   ],
   "GB": [
    {
-    "title": "Reform united kingdom plans to scrap renewable energy subsidies could cause bills to rise by up to £400 a year",
-    "url": "https://www.aol.co.uk/articles/reform-uk-plans-scrap-renewable-060003000.html",
-    "source": "aol.co.uk",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Road works to cause delays across the BCP area this week",
-    "url": "https://www.bournemouthecho.co.uk/news/26797573.road-works-cause-delays-across-bcp-area-week/",
-    "source": "bournemouthecho.co.uk",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "SIBS 2026 surpasses target , records RM9 . 96 billion in potential transactions",
-    "url": "https://www.malaysiakini.com/announcement/916129-sibs-2026-surpasses-target-records-rm996-billion-in-potential-transactions",
-    "source": "malaysiakini.com",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "£35 million package announced for young entrepreneurs",
-    "url": "https://www.dorsetecho.co.uk/news/26800002.35-million-package-announced-young-entrepreneurs/",
-    "source": "dorsetecho.co.uk",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "One job for every £13m : analysis raises questions over local benefits of datacentre investment",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-    "source": "theguardian.com",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Weymouth blood biker delivers aid and supplies to Ukraine",
-    "url": "https://www.dorsetecho.co.uk/news/26797331.weymouth-blood-biker-delivers-aid-supplies-ukraine/",
-    "source": "dorsetecho.co.uk",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Government floats aggressive fuel efficiency targets for cars after 2030",
-    "url": "https://www.abc.net.au/news/2026-12-09/government-floats-fuel-efficiency-targets-for-cars-after-2030/107479388",
-    "source": "abc.net.au",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
+    "title": "First meeting of the Systemic Resilience Council",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-09T15:00:00+00:00",
     "countries": [
      "GB"
     ]
@@ -252,17 +193,57 @@
     "countries": [
      "GB"
     ]
+   },
+   {
+    "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-04T12:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+    "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-01T13:17:16+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Bank of England statement: Bank Sepah International Plc",
+    "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-11-30T09:30:00+00:00",
+    "countries": [
+     "GB"
+    ]
    }
   ],
-  "FR": [
+  "EE": [
    {
-    "title": "Britain cant have a healthy debate about Europe in a miasma of Brexit lies | Rafael Behr",
-    "url": "https://www.theguardian.com/commentisfree/2026/dec/09/britain-debate-europe-miasma-brexit-lies",
-    "source": "theguardian.com",
+    "title": "Russia escalates global tensions by deepening ties with American adversaries , Zelenskyy says",
+    "url": "https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says/",
+    "source": "defensenews.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "EE"
+    ]
+   },
+   {
+    "title": "Ukraine Invasion Day 1 , 749 :",
+    "url": "https://www.dailykos.com/stories/2026/12/8/800139215/community/1749/",
+    "source": "dailykos.com",
     "theme": "press",
     "date": "2026-12-09T06:30:00+00:00",
     "countries": [
-     "FR"
+     "EE"
     ]
    },
    {
@@ -272,321 +253,16 @@
     "theme": "press",
     "date": "2026-12-09T06:30:00+00:00",
     "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Whirring , flapping fans at Indiana museum evoke summer memories and a bygone era",
-    "url": "https://www.hindustantimes.com/lifestyle/art-culture/whirring-flapping-fans-at-indiana-museum-evoke-summer-memories-and-a-bygone-era-101796792588571.html",
-    "source": "hindustantimes.com",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Cannes mayor surge in polls reshapes France 2027 presidential race",
-    "url": "https://www.aol.co.uk/articles/cannes-mayors-surge-polls-reshapes-162506000.html",
-    "source": "aol.co.uk",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "2027 Golden Globe Awards : See the Full List of Nominees",
-    "url": "https://hot969boston.com/2026/12/08/2027-golden-globe-awards-see-the-full-list-of-nominees/",
-    "source": "hot969boston.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Meet me at Atreju : What Meloni rapprochement with Le Pen means for Europe – European Council on Foreign Relations",
-    "url": "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/",
-    "source": "ecfr.eu",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Far - right politician wins election as premier of eastern German state - Jowhar News Leader",
-    "url": "https://jowhar.com/far-right-politician-wins-election-as-premier-of-eastern-german-state/",
-    "source": "jowhar.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations",
-    "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
-    "source": "ecfr.eu",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   }
-  ],
-  "NL": [
-   {
-    "title": "Collapse of vital Atlantic current is existential threat , says Iceland climate minister | Oceans",
-    "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
-    "source": "theguardian.com",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "Collapse of vital Atlantic current is existential threat , says Iceland climate minister",
-    "url": "https://www.aol.co.uk/articles/collapse-vital-atlantic-current-existential-060002000.html",
-    "source": "aol.co.uk",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "The US AI advantage relies on hard power , not better tech",
-    "url": "https://www.taipeitimes.com/News/editorials/archives/2026/12/09/2003869128",
-    "source": "taipeitimes.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "Court can decide if six month leave for Asante Akim North MP was excessive Yendi MP",
-    "url": "https://ghanaiantimes.com.gh/court-can-decide-if-six-months-leave-for-asante-akim-north-mp-was-excessive-yendi-mp/",
-    "source": "ghanaiantimes.com.gh",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   },
-   {
-    "title": "A hydrogen pipeline leak and fire close parts of Rotterdam port and halt trains",
-    "url": "http://www.rockymounttelegram.com/news/world/a-hydrogen-pipeline-leak-and-fire-close-parts-of-rotterdam-port-and-halt-trains/article_c1f00ea5-3afd-5507-9c61-4588f349a001.html",
-    "source": "rockymounttelegram.com",
-    "theme": "press",
-    "date": "2026-12-07T11:45:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   }
-  ],
-  "BE": [
-   {
-    "title": "Huge expectation : Indo - Canadians enthusiastic about PM Modi Canada visit",
-    "url": "http://www.iraqsun.com/news/279492290/huge-expectation-indo-canadians-enthusiastic-about-pm-modi-canada-visit",
-    "source": "iraqsun.com",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "Indian Diaspora Gears Up for PM Modi Historic Visit to Canada with 40 , 000 Expected at Rogers Centre",
-    "url": "https://openthemagazine.com/world/40000-people-at-rogers-centre-indian-diaspora-excited-for-pm-modis-canada-visit",
-    "source": "openthemagazine.com",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   },
-   {
-    "title": "Press Release",
-    "url": "https://www.mining.com/press-release/?id=6b1812780582c09af64ccdbd",
-    "source": "mining.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "BE"
-    ]
-   }
-  ],
-  "IE": [
-   {
-    "title": "Press Release",
-    "url": "https://www.mining.com/press-release/?id=6b1820b30582c09af64ccdc2",
-    "source": "mining.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Gladiator Cyclone says she was a threat to the system as she speaks out on exit",
-    "url": "https://www.aol.co.uk/articles/gladiators-cyclone-says-she-threat-165151000.html",
-    "source": "aol.co.uk",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Appeal for greater accountability as Mayo women continue to bear burden of domestic abuse",
-    "url": "https://www.con-telegraph.ie/2026/12/06/appeal-for-greater-accountability-as-mayo-women-continue-to-bear-burden-of-domestic-abuse/",
-    "source": "con-telegraph.ie",
-    "theme": "press",
-    "date": "2026-12-06T16:00:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   }
-  ],
-  "CH": [
-   {
-    "title": "Who are the greatest drummers of all time ? Here are some of our picks . What are yours ?",
-    "url": "https://www.mainlinemedianews.com/2026/12/06/who-are-the-greatest-drummers-of-all-time-here-are-some-of-our-picks-what-are-yours/",
-    "source": "mainlinemedianews.com",
-    "theme": "press",
-    "date": "2026-12-06T16:00:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   }
-  ],
-  "AT": [
-   {
-    "title": "Amnesty more focused on Israel than human rights , former staffer tells Post",
-    "url": "http://www.jpost.com/international/article-917295",
-    "source": "jpost.com",
-    "theme": "press",
-    "date": "2026-12-06T16:00:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   }
-  ],
-  "RO": [
-   {
-    "title": "India reaffirms commitment to friendly ties with Romania on its National Day",
-    "url": "https://ianslive.in/india-reaffirms-commitment-to-friendly-ties-with-romania-on-its-national-day--20261208215643",
-    "source": "ianslive.in",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "RO"
-    ]
-   }
-  ],
-  "GR": [
-   {
-    "title": "CSIS Analysis Tracks Declining Public Support for U . S . Data Centers",
-    "url": "https://newsroomamerica.com/a/DSgNgLiU3LKXrCb2eU8aCdKifH2/csis_and_redpoint_advisors_used_sentiment_analysis_of_social_and_traditional_media_from_november_2024_to_mid_2026_to_track_falling_public_support_for_u_s_data_centers.html",
-    "source": "newsroomamerica.com",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "GR"
-    ]
-   },
-   {
-    "title": "Greece , Bahrain Establish 20 - Nation Group of Friend for Red Sea Safety",
-    "url": "https://www.breitbart.com/national-security/2026/12/07/greece-and-bahrain-establish-20-nation-group-of-friends-for-red-sea-safety/",
-    "source": "breitbart.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "GR"
-    ]
-   },
-   {
-    "title": "Arab News | Greece to start talks on extending its EEZ with Egypt in coming months Greek foreign minister",
-    "url": "https://www.arabnews.com/world/greece-to-start-talks-on-extending-its-eez-with-egypt-in-coming-months-greek-foreign-minister-3015694",
-    "source": "arabnews.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "GR"
-    ]
-   },
-   {
-    "title": "Carla Bruni on Her Provençal Vineyard , Holiday Gifts and Skincare",
-    "url": "https://observer.com/2026/12/carla-bruni-provencal-vineyard-winemaking-gifts/",
-    "source": "observer.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "GR"
-    ]
-   },
-   {
-    "title": "The Indian Heights School : Education Beyond the Classroom",
-    "url": "http://www.calcuttanews.net/news/279488305/the-indian-heights-school-education-beyond-the-classroom",
-    "source": "calcuttanews.net",
-    "theme": "press",
-    "date": "2026-12-07T11:45:00+00:00",
-    "countries": [
-     "GR"
-    ]
-   }
-  ],
-  "NO": [
-   {
-    "title": "Green groups move to take Equinor to court in Norway over climate impact",
-    "url": "https://www.933thedrive.com/2026/12/09/green-groups-move-to-take-equinor-to-court-in-norway-over-climate-impact/",
-    "source": "933thedrive.com",
-    "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
-    "countries": [
-     "NO"
-    ]
-   },
-   {
-    "title": "Here are the latest news and big news to follow",
-    "url": "https://www.thehindu.com/newsletter/the-morning-brew/here-are-the-latest-news-and-big-news-to-follow/article71792770.ece",
-    "source": "thehindu.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "NO"
-    ]
-   },
-   {
-    "title": "Canada takes centre stage in EU critical minerals list",
-    "url": "https://www.mining.com/canada-takes-centre-stage-in-eus-critical-minerals-list/",
-    "source": "mining.com",
-    "theme": "press",
-    "date": "2026-12-08T17:15:00+00:00",
-    "countries": [
-     "NO"
-    ]
-   },
-   {
-    "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
-    "url": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
-    "source": "reason.com",
-    "theme": "press",
-    "date": "2026-12-06T16:00:00+00:00",
-    "countries": [
-     "NO"
+     "EE"
     ]
    }
   ]
  },
  "feed_status": {
   "ACER": {
-   "ok": false,
-   "tried": "https://www.acer.europa.eu/rss.xml -> URLError"
+   "ok": true,
+   "url": "https://www.acer.europa.eu/rss.xml",
+   "items": 10
   },
   "ENTSOG": {
    "ok": true,
@@ -640,19 +316,32 @@
   }
  },
  "errors": [
-  "ACER: https://www.acer.europa.eu/rss.xml -> URLError",
+  "gdelt/FR: HTTPError",
+  "gdelt/DE: HTTPError",
+  "gdelt/NL: HTTPError",
+  "gdelt/BE: HTTPError",
+  "gdelt/GB: HTTPError",
+  "gdelt/IE: HTTPError",
+  "gdelt/CH: HTTPError",
+  "gdelt/AT: HTTPError",
   "gdelt/ES: HTTPError",
   "gdelt/PT: HTTPError",
   "gdelt/IT: HTTPError",
   "gdelt/PL: HTTPError",
-  "gdelt/SK: HTTPError",
-  "gdelt/HU: HTTPError",
+  "gdelt/CZ: HTTPError",
+  "gdelt/HU: TimeoutError",
+  "gdelt/RO: HTTPError",
+  "gdelt/GR: HTTPError",
+  "gdelt/BG: HTTPError",
+  "gdelt/NO: HTTPError",
   "gdelt/SE: HTTPError",
   "gdelt/DK: HTTPError",
   "gdelt/FI: HTTPError",
-  "gdelt/EE: HTTPError",
   "gdelt/LV: HTTPError",
+  "gdelt/LT: HTTPError",
+  "gdelt/SI: HTTPError",
   "gdelt/HR: HTTPError",
+  "gdelt/RS: HTTPError",
   "gdelt/world: HTTPError"
  ]
 }

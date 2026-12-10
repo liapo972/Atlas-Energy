@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T03:04:40+00:00",
+ "generated": "2026-12-10T19:43:21+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-10T03:04:40+00:00",
+   "date": "2026-12-10T19:43:21+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-10T03:04:40+00:00",
+   "date": "2026-12-10T19:43:21+00:00",
    "countries": []
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-10T03:04:40+00:00",
+   "date": "2026-12-10T19:43:21+00:00",
    "countries": []
   },
   {
@@ -38,42 +38,53 @@
    "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-10T03:04:40+00:00",
+   "date": "2026-12-10T19:43:21+00:00",
    "countries": []
   },
   {
-   "title": "EU electricity market integration progresses but significant benefits remain untapped",
-   "url": "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-10T03:04:40+00:00",
-   "countries": []
-  },
-  {
-   "title": "Federal Reserve issues FOMC statement",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "source": "Fed — politique monétaire",
-   "theme": "policy",
-   "date": "2026-12-09T19:00:00+00:00",
-   "countries": []
-  },
-  {
-   "title": "Daily News 09 / 12 / 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2789",
+   "title": "Daily News 10 / 12 / 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2800",
    "source": "Commission européenne",
    "theme": "grid",
-   "date": "2026-12-09T13:26:01+00:00",
+   "date": "2026-12-10T10:37:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "source": "BCE",
+   "theme": "policy",
+   "date": "2026-12-10T07:00:00+00:00",
+   "countries": []
+  },
+  {
+   "title": "Landmark agreement on military mobility boosts EU defence readiness *",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-09T23:00:00+00:00",
    "countries": []
   }
  ],
  "countries": {
   "DE": [
    {
+    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
+    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-10T19:43:21+00:00",
+    "countries": [
+     "DE",
+     "SI"
+    ]
+   },
+   {
     "title": "ACER to consult on amendments to the electricity day-ahead capacity calculation methodology for Central Europe",
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
+    "date": "2026-12-10T19:43:21+00:00",
     "countries": [
      "DE"
     ]
@@ -83,7 +94,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
+    "date": "2026-12-10T19:43:21+00:00",
     "countries": [
      "DE"
     ]
@@ -93,7 +104,27 @@
     "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
+    "date": "2026-12-10T19:43:21+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-10T19:43:21+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-10T19:43:21+00:00",
     "countries": [
      "DE"
     ]
@@ -103,7 +134,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
+    "date": "2026-12-10T19:43:21+00:00",
     "countries": [
      "DE"
     ]
@@ -113,39 +144,22 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
+    "date": "2026-12-10T19:43:21+00:00",
     "countries": [
      "DE"
     ]
-   },
+   }
+  ],
+  "SI": [
    {
-    "title": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
-    "source": "Bundesnetzagentur",
+    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
+    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
+    "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
+    "date": "2026-12-10T19:43:21+00:00",
     "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Wind an Land: Gebotstermin 1. November 2026",
-    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/GT01112026/artikel.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
-    "countries": [
-     "DE"
+     "DE",
+     "SI"
     ]
    }
   ],
@@ -155,7 +169,7 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
+    "date": "2026-12-10T19:43:21+00:00",
     "countries": [
      "BE"
     ]
@@ -167,7 +181,7 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T03:04:40+00:00",
+    "date": "2026-12-10T19:43:21+00:00",
     "countries": [
      "FR"
     ]
@@ -213,19 +227,203 @@
     "countries": [
      "GB"
     ]
+   }
+  ],
+  "ES": [
+   {
+    "title": "Who Will Stock the Toothpaste ? - Dissent Magazine",
+    "url": "https://dissentmagazine.org/article/blueprint-market-socialism-review/",
+    "source": "dissentmagazine.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
    },
    {
-    "title": "Bank of England statement: Bank Sepah International Plc",
-    "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-11-30T09:30:00+00:00",
+    "title": "Closest rocky exoplanets might have life - protecting magnetic fields",
+    "url": "https://earthsky.org/space/closest-rocky-exoplanets-magnetic-fields-proxima-centauri/",
+    "source": "earthsky.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
     "countries": [
-     "GB"
+     "ES"
+    ]
+   },
+   {
+    "title": "Ink : Danny Boyle Takes Us Inside His Disguised Horror Film About Rupert Murdoch",
+    "url": "https://www.thedailybeast.com/obsessed/ink-danny-boyle-takes-us-inside-his-disguised-horror-film-about-rupert-murdoch",
+    "source": "thedailybeast.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "How a 600 - year - old clue led to a secret underground world beneath one of Europe biggest cities",
+    "url": "https://krdo.com/entertainment/cnn-style/2026/12/10/how-a-600-year-old-clue-led-to-a-secret-underground-world-beneath-one-of-europes-biggest-cities/",
+    "source": "krdo.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "EU postpones long - term budget talks until January",
+    "url": "https://economictimes.indiatimes.com/news/international/world-news/eu-postpones-long-term-budget-talks-until-january/articleshow/136625788.cms",
+    "source": "economictimes.indiatimes.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Belabored : Emma Tenayuca and the Fight for Labor Justice in Texas",
+    "url": "https://dissentmagazine.org/online_articles/belabored-emma-tenayuca-labor-texas/",
+    "source": "dissentmagazine.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Why Does the Cuban Regime Persist ? Analyzing the Impact of Youth Exodus",
+    "url": "https://www.cubaheadlines.com/articles/347744",
+    "source": "cubaheadlines.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "15 favourite holiday destinations picked by travel writers | Central Western Daily",
+    "url": "https://www.centralwesterndaily.com.au/story/9406164/15-favourite-holiday-destinations-picked-by-travel-writers/",
+    "source": "centralwesterndaily.com.au",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "ES"
     ]
    }
   ],
-  "EE": [
+  "IT": [
+   {
+    "title": "Who Is Nicky Hilton Husband ? All About Billionaire James Rothschild",
+    "url": "https://www.eonline.com/ca/news/1438722/who-is-nicky-hiltons-husband-all-about-billionaire-james-rothschild",
+    "source": "eonline.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Why couples around the world invite The Legend of Zelda into their weddings",
+    "url": "https://krdo.com/entertainment/cnn-style/2026/12/10/why-couples-around-the-world-invite-the-legend-of-zelda-into-their-weddings/",
+    "source": "krdo.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Recycling : New TOMRA Care service packages help recyclers maximize uptime and plan service costs",
+    "url": "https://waste-management-world.com/business/new-tomra-care-service-packages-help-recyclers-maximize-uptime-and-plan-service-costs/",
+    "source": "waste-management-world.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "1 , 000 friends are too few : In Bali , Prabowo pitches a new Indonesia to the world",
+    "url": "https://www.euronews.com/2026/12/10/1000-friends-are-too-few-in-bali-prabowo-pitches-a-new-indonesia-to-the-world",
+    "source": "euronews.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "15 favourite holiday destinations picked by travel writers | The Daily Advertiser",
+    "url": "https://www.dailyadvertiser.com.au/story/9406164/15-favourite-holiday-destinations-picked-by-travel-writers/",
+    "source": "dailyadvertiser.com.au",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "15 favourite holiday destinations picked by travel writers | The Canberra Times",
+    "url": "https://www.canberratimes.com.au/story/9406164/15-favourite-holiday-destinations-picked-by-travel-writers/",
+    "source": "canberratimes.com.au",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "With Water From Lourdes , Parishioners Embrace Faith in Astoria",
+    "url": "https://thetablet.org/lourdes-st-joseph-church-dedicates-grotto-queens/",
+    "source": "thetablet.org",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   }
+  ],
+  "PL": [
+   {
+    "title": "Check Point Research finds Africa Most Attacked Region in November 2026 as AI - Driven Extortion ...",
+    "url": "http://www.businessghana.com/site/news/technology/361192/Check-Point-Research-finds-Africa-Most-Attacked-Region-in-November-2026-as-AI-Driven-Extortion-...",
+    "source": "businessghana.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Pakistan and Poland agree to explore energy and critical minerals cooperation",
+    "url": "https://www.pakistantimes.com/pakistan-poland-energy-critical-minerals-cooperation-18290/",
+    "source": "pakistantimes.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Inside the secret concrete bunkers built to hide Hitler mobile command train",
+    "url": "https://kesq.com/entertainment/cnn-style/2026/12/09/inside-the-secret-concrete-bunkers-built-to-hide-hitlers-mobile-command-train/",
+    "source": "kesq.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Rubio Warns Ukraine War May Drag On , Defends Trumps Russia Strategy",
+    "url": "http://www.heraldglobe.com/news/279493936/rubio-warns-ukraine-war-may-drag-on-defends-trumps-russia-strategy",
+    "source": "heraldglobe.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
    {
     "title": "Russia escalates global tensions by deepening ties with American adversaries , Zelenskyy says",
     "url": "https://www.defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says/",
@@ -233,27 +431,99 @@
     "theme": "press",
     "date": "2026-12-09T23:45:00+00:00",
     "countries": [
-     "EE"
+     "PL"
     ]
    },
    {
-    "title": "Ukraine Invasion Day 1 , 749 :",
-    "url": "https://www.dailykos.com/stories/2026/12/8/800139215/community/1749/",
-    "source": "dailykos.com",
+    "title": "Far right to lead German state in first since Nazis",
+    "url": "https://www.canberratimes.com.au/story/9405727/far-right-to-lead-german-state-in-first-since-nazis/",
+    "source": "canberratimes.com.au",
     "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
+    "date": "2026-12-08T17:15:00+00:00",
     "countries": [
-     "EE"
+     "PL"
     ]
    },
    {
-    "title": "Kenya has learned many lessons on nuclear energy from 60 countries",
-    "url": "https://www.standardmedia.co.ke/opinion/article/2001563877/kenya-has-learned-many-lessons-on-nuclear-energy-from-60-countries",
-    "source": "standardmedia.co.ke",
+    "title": "Far - right politician wins election as premier of eastern German state - Jowhar News Leader",
+    "url": "https://jowhar.com/far-right-politician-wins-election-as-premier-of-eastern-german-state/",
+    "source": "jowhar.com",
     "theme": "press",
-    "date": "2026-12-09T06:30:00+00:00",
+    "date": "2026-12-08T17:15:00+00:00",
     "countries": [
-     "EE"
+     "PL"
+    ]
+   },
+   {
+    "title": "The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations",
+    "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
+    "source": "ecfr.eu",
+    "theme": "press",
+    "date": "2026-12-08T17:15:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   }
+  ],
+  "RO": [
+   {
+    "title": "Romania : AJ Brand Seeks To Buy 50 % In I . A . O Business Solution , Developer (…)",
+    "url": "https://www.romaniapress.com/news=198679",
+    "source": "romaniapress.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "Ginette Kolinka dies at 101 after surviving Auschwitz",
+    "url": "https://www.inquisitr.com/ginette-kolinka-auschwitz-survivor-dies/",
+    "source": "inquisitr.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "Romania : French Group SYCLEF Acquires Romanian Industrial Refrigeration (…)",
+    "url": "https://www.romaniapress.com/news=198677",
+    "source": "romaniapress.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "Bulgaria Proceeds with Salvage Plan After Tanker Owners Failed to Respond",
+    "url": "https://maritime-executive.com/article/bulgaria-proceeds-with-salvage-plan-after-tankers-owners-failed-to-respond",
+    "source": "maritime-executive.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "India reaffirms commitment to friendly ties with Romania on its National Day",
+    "url": "https://ianslive.in/india-reaffirms-commitment-to-friendly-ties-with-romania-on-its-national-day--20261208215643",
+    "source": "ianslive.in",
+    "theme": "press",
+    "date": "2026-12-08T17:15:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "2027 Golden Globe Awards : See the Full List of Nominees",
+    "url": "https://hot969boston.com/2026/12/08/2027-golden-globe-awards-see-the-full-list-of-nominees/",
+    "source": "hot969boston.com",
+    "theme": "press",
+    "date": "2026-12-08T17:15:00+00:00",
+    "countries": [
+     "RO"
     ]
    }
   ]
@@ -324,19 +594,15 @@
   "gdelt/IE: HTTPError",
   "gdelt/CH: HTTPError",
   "gdelt/AT: HTTPError",
-  "gdelt/ES: HTTPError",
   "gdelt/PT: HTTPError",
-  "gdelt/IT: HTTPError",
-  "gdelt/PL: HTTPError",
   "gdelt/CZ: HTTPError",
-  "gdelt/HU: TimeoutError",
-  "gdelt/RO: HTTPError",
+  "gdelt/SK: HTTPError",
   "gdelt/GR: HTTPError",
-  "gdelt/BG: HTTPError",
   "gdelt/NO: HTTPError",
   "gdelt/SE: HTTPError",
   "gdelt/DK: HTTPError",
   "gdelt/FI: HTTPError",
+  "gdelt/EE: HTTPError",
   "gdelt/LV: HTTPError",
   "gdelt/LT: HTTPError",
   "gdelt/SI: HTTPError",

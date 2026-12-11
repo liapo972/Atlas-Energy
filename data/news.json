@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:43:21+00:00",
+ "generated": "2026-12-11T10:16:15+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-10T19:43:21+00:00",
+   "date": "2026-12-11T10:16:15+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-10T19:43:21+00:00",
+   "date": "2026-12-11T10:16:15+00:00",
    "countries": []
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-10T19:43:21+00:00",
+   "date": "2026-12-11T10:16:15+00:00",
    "countries": []
   },
   {
@@ -38,32 +38,148 @@
    "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-10T19:43:21+00:00",
+   "date": "2026-12-11T10:16:15+00:00",
    "countries": []
   },
   {
-   "title": "Daily News 10 / 12 / 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2800",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-10T10:37:24+00:00",
-   "countries": []
+   "title": "November Inflation Holds at 3 . 7 % as Cheaper Gas Pulls Prices Down",
+   "url": "https://www.aol.com/articles/november-inflation-holds-3-7-135407000.html",
+   "source": "aol.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
   },
   {
-   "title": "Frank Elderson: Interview with Milano Finanza",
-   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "source": "BCE",
-   "theme": "policy",
-   "date": "2026-12-10T07:00:00+00:00",
-   "countries": []
+   "title": "LCI to build Broadwing Energy plant in Illinois",
+   "url": "https://www.power-technology.com/news/lci-to-build-broadwing-energy/",
+   "source": "power-technology.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
   },
   {
-   "title": "Landmark agreement on military mobility boosts EU defence readiness *",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2726",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-09T23:00:00+00:00",
-   "countries": []
+   "title": "Daily Gold Trading Report - Thursday , December 10 , 2026",
+   "url": "https://www.investorideas.com/news/2026/mining/12101-daily-gold-trading-report-thursday-december-10-2026.asp",
+   "source": "investorideas.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "AI Office , Central Bank of UAE announce winners of first generative AI commemorative coin design challenge",
+   "url": "http://www.mainemirror.com/news/279495293/ai-office-central-bank-of-uae-announce-winners-of-first-generative-ai-commemorative-coin-design-challenge",
+   "source": "mainemirror.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Two Bermuda banks raise lending rates after Fed hike",
+   "url": "https://www.royalgazette.com/banking/business/article/20261210/two-island-banks-raise-lending-rates-after-fed-hike/",
+   "source": "royalgazette.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Bangladesh may face low gas pressure for 12 hours on Friday , Petrobangla warns",
+   "url": "https://bdnews24.com/bangladesh/knzh36gixd",
+   "source": "bdnews24.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+   "url": "http://www.mainemirror.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+   "source": "mainemirror.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Links 12 / 10 / 2026 | naked capitalism",
+   "url": "https://www.nakedcapitalism.com/2026/12/links-12-10-2026.html",
+   "source": "nakedcapitalism.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Trump open to working with Democrats in the new year to cap credit card interest rates at 10 %",
+   "url": "https://www.fox4news.com/news/trump-open-working-democrats-new-year-cap-credit-card-interest-rates-10",
+   "source": "fox4news.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Nifty , Sensex close nearly 1 % down as hawkish US Fed outlook weighs on investor sentiment",
+   "url": "http://www.arabherald.com/news/279495321/nifty-sensex-close-nearly-1-down-as-hawkish-us-fed-outlook-weighs-on-investor-sentiment",
+   "source": "arabherald.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Gold price prediction : Gold price today : Gold rate crashes after US Fed decision , Silver falls too . What to expect for bullion throughout December ?",
+   "url": "https://economictimes.indiatimes.com/world/business/gold-price-today-gold-rate-crashes-after-us-fed-decision-silver-falls-too-what-to-expect-for-bullion-throughout-december/articleshow/136626294.cms",
+   "source": "economictimes.indiatimes.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Marco Rubio Critiques Cuba Economic Model and Ongoing Marxist Leadership",
+   "url": "https://www.cubaheadlines.com/articles/347767",
+   "source": "cubaheadlines.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Gold may remain rangebound in 2027 ; market stress could trigger 20 % rally : WGC",
+   "url": "http://www.mainemirror.com/news/279495299/gold-may-remain-rangebound-in-2027-market-stress-could-trigger-20-rally-wgc",
+   "source": "mainemirror.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Shamrocks appeal on Allianz motion to Ulster Council upheld",
+   "url": "https://www.anglocelt.ie/2026/12/10/shamrocks-appeal-on-allianz-motion-to-ulster-council-upheld/",
+   "source": "anglocelt.ie",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Wisconsin leaders speak about BAAJA passage",
+   "url": "https://www.swnews4u.com/local/public-safety/wisconsin-leaders-speak-about-baaja-passage/",
+   "source": "swnews4u.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Inflation stays high at 3 . 7 % in November even as gas prices fall",
+   "url": "https://radio.wpsu.org/2026-12-10/inflation-stays-high-at-3-7-in-november-even-as-gas-prices-fall",
+   "source": "radio.wpsu.org",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Swiss Central Bank Holds Key Rate At Zero",
+   "url": "https://www.rttnews.com/story.aspx?Id=3722161",
+   "source": "rttnews.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "Sales of Existing Single - Family Homes & Condos Collapsed , Supply Spikes Phenomenally , Median Price Declines YoY",
+   "url": "https://www.nakedcapitalism.com/2026/12/sales-of-existing-single-family-homes-condos-collapsed-supply-spikes-phenomenally-median-price-declines-yoy.html",
+   "source": "nakedcapitalism.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "CPI inflation report November 2026 :",
+   "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+   "source": "cnbc.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
+  },
+  {
+   "title": "RBI Seeks Public Input on Draft NBFC Shareholding Norms Ahead of December 31 Deadline",
+   "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-tightens-screws-on-nbfc-investors-new-proposal-seeks-stricter-checks-on-who-can-buy-stakes-or-take-control-of-lenders/articleshow/136626586.cms",
+   "source": "economictimes.indiatimes.com",
+   "theme": "press",
+   "date": "2026-12-10T15:00:00+00:00"
   }
  ],
  "countries": {
@@ -73,7 +189,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "DE",
      "SI"
@@ -84,7 +200,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "DE"
     ]
@@ -94,7 +210,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "DE"
     ]
@@ -104,7 +220,17 @@
     "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "DE"
     ]
@@ -114,7 +240,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "DE"
     ]
@@ -124,7 +250,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "DE"
     ]
@@ -134,17 +260,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Termine für Amateurfunkprüfungen (Stand 2. Dezember 2026)",
-    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "DE"
     ]
@@ -156,9 +272,19 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "DE",
+     "SI"
+    ]
+   },
+   {
+    "title": "Weymouth blood biker delivers aid and supplies to Ukraine",
+    "url": "https://www.dorsetecho.co.uk/news/26797331.weymouth-blood-biker-delivers-aid-supplies-ukraine/",
+    "source": "dorsetecho.co.uk",
+    "theme": "press",
+    "date": "2026-12-09T06:30:00+00:00",
+    "countries": [
      "SI"
     ]
    }
@@ -169,7 +295,7 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "BE"
     ]
@@ -181,13 +307,23 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-10T19:43:21+00:00",
+    "date": "2026-12-11T10:16:15+00:00",
     "countries": [
      "FR"
     ]
    }
   ],
   "GB": [
+   {
+    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-11T10:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
    {
     "title": "First meeting of the Systemic Resilience Council",
     "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
@@ -308,6 +444,38 @@
     "date": "2026-12-09T23:45:00+00:00",
     "countries": [
      "ES"
+    ]
+   }
+  ],
+  "PT": [
+   {
+    "title": "Mozambique Court Denies Scholar Expert Role",
+    "url": "https://www.riotimesonline.com/mozambique-mondlane-trial-court-denies-feijo-expert-role/",
+    "source": "riotimesonline.com",
+    "theme": "press",
+    "date": "2026-12-09T06:30:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   },
+   {
+    "title": "The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations",
+    "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
+    "source": "ecfr.eu",
+    "theme": "press",
+    "date": "2026-12-08T17:15:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   },
+   {
+    "title": "CorPower Ocean upgrades dry - test facilities for wave energy technology",
+    "url": "https://www.energyglobal.com/other-renewables/08122026/corpower-ocean-upgrades-dry-test-facilities-for-wave-energy-technology/",
+    "source": "energyglobal.com",
+    "theme": "press",
+    "date": "2026-12-08T17:15:00+00:00",
+    "countries": [
+     "PT"
     ]
    }
   ],
@@ -455,9 +623,9 @@
     ]
    },
    {
-    "title": "The jungle playbook : How the EU can adapt to survive – European Council on Foreign Relations",
-    "url": "https://ecfr.eu/publication/the-jungle-playbook-how-the-eu-can-adapt-to-survive/",
-    "source": "ecfr.eu",
+    "title": "Russia is targeting London global finance hub , experts say , and it could impact ordinary American citizens",
+    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+    "source": "cbsnews.com",
     "theme": "press",
     "date": "2026-12-08T17:15:00+00:00",
     "countries": [
@@ -524,6 +692,230 @@
     "date": "2026-12-08T17:15:00+00:00",
     "countries": [
      "RO"
+    ]
+   }
+  ],
+  "GR": [
+   {
+    "title": "Rubio says US pressure on Iran will continue",
+    "url": "http://www.newzealandstar.com/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
+    "source": "newzealandstar.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   },
+   {
+    "title": "Rubio says US pressure on Iran will continue",
+    "url": "http://www.russiaherald.com/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
+    "source": "russiaherald.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   },
+   {
+    "title": "Rubio says US pressure on Iran will continue",
+    "url": "http://www.myanmarnews.net/news/279493755/rubio-says-us-pressure-on-iran-will-continue-for-foreseeable-future",
+    "source": "myanmarnews.net",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   },
+   {
+    "title": "CSIS Analysis Tracks Declining Public Support for U . S . Data Centers",
+    "url": "https://newsroomamerica.com/a/DSgNgLiU3LKXrCb2eU8aCdKifH2/csis_and_redpoint_advisors_used_sentiment_analysis_of_social_and_traditional_media_from_november_2024_to_mid_2026_to_track_falling_public_support_for_u_s_data_centers.html",
+    "source": "newsroomamerica.com",
+    "theme": "press",
+    "date": "2026-12-09T06:30:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   },
+   {
+    "title": "Carla Bruni on Her Provençal Vineyard , Holiday Gifts and Skincare",
+    "url": "https://observer.com/2026/12/carla-bruni-provencal-vineyard-winemaking-gifts/",
+    "source": "observer.com",
+    "theme": "press",
+    "date": "2026-12-08T17:15:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   }
+  ],
+  "NO": [
+   {
+    "title": "Norway Inflation Eases To 3 . 3 % In November",
+    "url": "https://www.rttnews.com/story.aspx?Id=3722140",
+    "source": "rttnews.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Award ceremony speech - NobelPrize . org",
+    "url": "https://www.nobelprize.org/prizes/peace/2026/ceremony-speech/",
+    "source": "nobelprize.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Major central banks keep hiking rates , but next year could see some cuts",
+    "url": "https://www.aol.com/articles/major-central-banks-keep-hiking-135534000.html",
+    "source": "aol.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Using Waste Heat to Turn Fish By - Products Into Valuable Marine Oil",
+    "url": "https://maritime-executive.com/editorials/using-waste-heat-to-turn-fish-by-products-into-valuable-marine-oil",
+    "source": "maritime-executive.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Anita Anand unveils Canada new North Star foreign policy ; seeks to deepen ties with India",
+    "url": "http://www.heraldglobe.com/news/279493748/anita-anand-unveils-canada-new-north-star-foreign-policy-seeks-to-deepen-ties-with-india",
+    "source": "heraldglobe.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Missouri lawsuit claims a fertilizer industry cartel is driving up farm and food costs",
+    "url": "https://www.wsls.com/business/2026/12/09/missouri-lawsuit-claims-a-fertilizer-industry-cartel-is-driving-up-farm-and-food-costs/",
+    "source": "wsls.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   }
+  ],
+  "SE": [
+   {
+    "title": "Jimmy Snuggerud tallies twice as Blues end Avalanche winning streak",
+    "url": "https://www.1075thegame.com/2026/12/08/jimmy-snuggerud-tallies-twice-as-blues-end-avalanches-winning-streak/",
+    "source": "1075thegame.com",
+    "theme": "press",
+    "date": "2026-12-09T06:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "How a Victory over the Right Was Turned into a Defeat in Sweden",
+    "url": "https://internationalviewpoint.org/How-a-Victory-over-the-Right-Was-Turned-into-a-Defeat-in-Sweden",
+    "source": "internationalviewpoint.org",
+    "theme": "press",
+    "date": "2026-12-08T17:15:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   }
+  ],
+  "DK": [
+   {
+    "title": "Rotterdam Film Festival to Open With Candy Kings",
+    "url": "https://variety.com/2026/film/global/rotterdam-film-festival-candy-kings-rita-and-wil-1236971217/",
+    "source": "variety.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   },
+   {
+    "title": "Meet me at Atreju : What Meloni rapprochement with Le Pen means for Europe – European Council on Foreign Relations",
+    "url": "https://ecfr.eu/article/meet-me-at-atreju-what-melonis-rapprochement-with-le-pen-means-for-europe/",
+    "source": "ecfr.eu",
+    "theme": "press",
+    "date": "2026-12-08T17:15:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   }
+  ],
+  "FI": [
+   {
+    "title": "Tosi Adds Passive Discovery to Help Critical Infrastructure Teams Know Their OT",
+    "url": "https://www.prnewswire.com/news-releases/tosi-adds-passive-discovery-to-help-critical-infrastructure-teams-know-their-ot-302962600.html",
+    "source": "prnewswire.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "FI"
+    ]
+   },
+   {
+    "title": "SDP proposes mandatory data centre licences and fee to curb electricity price spikes",
+    "url": "https://www.helsinkitimes.com/finland/finland-news/politics/29592-sdp-proposes-mandatory-data-centre-licences-and-fee-to-curb-electricity-price-spikes.html",
+    "source": "helsinkitimes.com",
+    "theme": "press",
+    "date": "2026-12-09T15:15:00+00:00",
+    "countries": [
+     "FI"
+    ]
+   },
+   {
+    "title": "Ukraine Invasion Day 1 , 749 :",
+    "url": "https://www.dailykos.com/stories/2026/12/8/800139215/community/1749/",
+    "source": "dailykos.com",
+    "theme": "press",
+    "date": "2026-12-09T06:30:00+00:00",
+    "countries": [
+     "FI"
+    ]
+   }
+  ],
+  "LT": [
+   {
+    "title": "Kenya has learned many lessons on nuclear energy from 60 countries",
+    "url": "https://www.standardmedia.co.ke/opinion/article/2001563877/kenya-has-learned-many-lessons-on-nuclear-energy-from-60-countries",
+    "source": "standardmedia.co.ke",
+    "theme": "press",
+    "date": "2026-12-09T06:30:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   }
+  ],
+  "RS": [
+   {
+    "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
+    "url": "http://www.myanmarnews.net/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
+    "source": "myanmarnews.net",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "IFC leads US$125 million growth equity round in Metito Utilities to expand water and wastewater infrastructure across emerging market",
+    "url": "http://www.newzealandstar.com/news/279493784/ifc-leads-us125-million-growth-equity-round-in-metito-utilities-to-expand-water-and-wastewater-infrastructure-across-emerging-market",
+    "source": "newzealandstar.com",
+    "theme": "press",
+    "date": "2026-12-09T23:45:00+00:00",
+    "countries": [
+     "RS"
     ]
    }
   ]
@@ -594,20 +986,7 @@
   "gdelt/IE: HTTPError",
   "gdelt/CH: HTTPError",
   "gdelt/AT: HTTPError",
-  "gdelt/PT: HTTPError",
-  "gdelt/CZ: HTTPError",
-  "gdelt/SK: HTTPError",
-  "gdelt/GR: HTTPError",
-  "gdelt/NO: HTTPError",
-  "gdelt/SE: HTTPError",
-  "gdelt/DK: HTTPError",
-  "gdelt/FI: HTTPError",
   "gdelt/EE: HTTPError",
-  "gdelt/LV: HTTPError",
-  "gdelt/LT: HTTPError",
-  "gdelt/SI: HTTPError",
-  "gdelt/HR: HTTPError",
-  "gdelt/RS: HTTPError",
-  "gdelt/world: HTTPError"
+  "gdelt/LV: HTTPError"
  ]
 }

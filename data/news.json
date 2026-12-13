@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:09:17+00:00",
+ "generated": "2026-12-13T13:29:39+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -7,38 +7,6 @@
    "source": "ENTSO-E",
    "theme": "grid",
    "date": "2027-05-24T12:00:33+00:00",
-   "countries": []
-  },
-  {
-   "title": "Getting authorised to report REMIT data: new guidance for inside information platforms and reporting mechanisms",
-   "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-13T00:09:17+00:00",
-   "countries": []
-  },
-  {
-   "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
-   "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-13T00:09:17+00:00",
-   "countries": []
-  },
-  {
-   "title": "Is energy grids development keeping pace with Europe’s evolving needs?",
-   "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-13T00:09:17+00:00",
-   "countries": []
-  },
-  {
-   "title": "Assessing EU electricity flexibility needs: a first look at ACER’s open-source model",
-   "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-13T00:09:17+00:00",
    "countries": []
   },
   {
@@ -64,57 +32,48 @@
    "theme": "grid",
    "date": "2026-12-11T09:20:42+00:00",
    "countries": []
+  },
+  {
+   "title": "Daily News 10 / 12 / 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2800",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-10T10:37:24+00:00",
+   "countries": []
+  },
+  {
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "source": "BCE",
+   "theme": "policy",
+   "date": "2026-12-10T07:00:00+00:00",
+   "countries": []
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "source": "Fed — politique monétaire",
+   "theme": "policy",
+   "date": "2026-12-09T19:00:00+00:00",
+   "countries": []
+  },
+  {
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "source": "BCE",
+   "theme": "policy",
+   "date": "2026-12-08T07:30:00+00:00",
+   "countries": []
   }
  ],
  "countries": {
   "DE": [
    {
-    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
-    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
-    "countries": [
-     "DE",
-     "SI"
-    ]
-   },
-   {
-    "title": "ACER to consult on amendments to the electricity day-ahead capacity calculation methodology for Central Europe",
-    "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "REMIT breach: E-Control fines managing director of balancing service provider for manipulating the electricity market",
-    "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Hydrogen from electricity is growing in the EU, but not fast enough",
-    "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
     "title": "Ladeinfrastruktur in Zahlen (Stand: 1. November 2026)",
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/_DL/Ladesaeuleninfrastruktur.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
+    "date": "2026-12-13T13:29:39+00:00",
     "countries": [
      "DE"
     ]
@@ -124,7 +83,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
+    "date": "2026-12-13T13:29:39+00:00",
     "countries": [
      "DE"
     ]
@@ -134,7 +93,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/artikel.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
+    "date": "2026-12-13T13:29:39+00:00",
     "countries": [
      "DE"
     ]
@@ -144,130 +103,53 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
+    "date": "2026-12-13T13:29:39+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-13T13:29:39+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-13T13:29:39+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Termine für Amateurfunkprüfungen (Stand 2. Dezember 2026)",
+    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-13T13:29:39+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-13T13:29:39+00:00",
     "countries": [
      "DE"
     ]
    }
   ],
-  "SI": [
-   {
-    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
-    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
-    "countries": [
-     "DE",
-     "SI"
-    ]
-   }
-  ],
-  "BE": [
-   {
-    "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
-    "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
-    "countries": [
-     "BE"
-    ]
-   }
-  ],
-  "FR": [
-   {
-    "title": "New REMIT reporting guidance and algorithmic trading feature in ACER’s latest REMIT Quarterly",
-    "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-13T00:09:17+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
-    "url": "https://radio.wpsu.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
-    "source": "radio.wpsu.org",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
-    "url": "https://www.wxxinews.org/npr-news/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
-    "source": "wxxinews.org",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
-    "url": "https://www.northernpublicradio.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
-    "source": "northernpublicradio.org",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
-    "url": "https://www.wglt.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
-    "source": "wglt.org",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Who Is Nicky Hilton Husband ? All About Billionaire James Rothschild",
-    "url": "https://www.eonline.com/ca/news/1438722/who-is-nicky-hiltons-husband-all-about-billionaire-james-rothschild",
-    "source": "eonline.com",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Cloudflare Will Pull 1 . 1 . 1 . 1 From Belgium Rather Than Block Pirate Sites * TorrentFreak",
-    "url": "https://torrentfreak.com/cloudflare-will-pull-1-1-1-1-from-belgium-rather-than-block-pirate-sites/",
-    "source": "torrentfreak.com",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Ginette Kolinka , France most prominent remaining survivor of Auschwitz , dies at 101",
-    "url": "https://www.texarkanagazette.com/news/2026/dec/10/ginette-kolinka-frances-most-prominent-remaining/",
-    "source": "texarkanagazette.com",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   }
-  ],
   "PT": [
-   {
-    "title": "Mike Yardley : Heritage treats to savour in Macau",
-    "url": "https://www.newstalkzb.co.nz/lifestyle/travel/mike-yardley-heritage-treats-to-savour-in-macau/",
-    "source": "newstalkzb.co.nz",
-    "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
    {
     "title": "Commission welcomes political agreement on European Business Wallets",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
@@ -281,127 +163,43 @@
   ],
   "GB": [
    {
-    "title": "Use of bee - killing pesticides in united kingdom being approved in secret , campaigners say | Pesticides",
-    "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
-    "source": "theguardian.com",
-    "theme": "press",
-    "date": "2026-12-12T08:30:00+00:00",
+    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-11T10:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "UK drivers could face £1 , 000 fine over hazard lights gesture",
-    "url": "https://www.echo-news.co.uk/news/26812528.uk-drivers-face-1-000-fine-hazard-lights-gesture/",
-    "source": "echo-news.co.uk",
-    "theme": "press",
-    "date": "2026-12-12T08:30:00+00:00",
+    "title": "First meeting of the Systemic Resilience Council",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-09T15:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Bryant told to urgently review decision against pulling of Stormont Brake",
-    "url": "https://www.bordertelegraph.com/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
-    "source": "bordertelegraph.com",
-    "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
+    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-07T08:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Bryant told to urgently review decision against pulling of Stormont Brake",
-    "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
-    "source": "darlingtonandstocktontimes.co.uk",
-    "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
+    "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-04T12:00:00+00:00",
     "countries": [
      "GB"
-    ]
-   },
-   {
-    "title": "First look at Slow Horses star Olivia Cooke captivating Gothic horror",
-    "url": "https://www.digitalspy.com/movies/a74679440/first-look-slow-horses-olivia-cooke-brides/",
-    "source": "digitalspy.com",
-    "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Free Land Registry access plan sparks privacy fears",
-    "url": "https://www.fwi.co.uk/business/business-management/free-land-registry-access-plan-sparks-privacy-fears",
-    "source": "fwi.co.uk",
-    "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Bryant told to urgently review decision against pulling of Stormont Brake",
-    "url": "https://www.hexham-courant.co.uk/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
-    "source": "hexham-courant.co.uk",
-    "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Bryant told to urgently review decision against pulling of Stormont Brake",
-    "url": "https://www.maldonandburnhamstandard.co.uk/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
-    "source": "maldonandburnhamstandard.co.uk",
-    "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   }
-  ],
-  "NL": [
-   {
-    "title": "Qatar and Netherlands strengthen strategic partnership during Dutch royal state visit",
-    "url": "https://www.qatar-tribune.com/article/269310/latest-news/qatar-and-netherlands-strengthen-strategic-partnership-during-dutch-royal-state-visit",
-    "source": "qatar-tribune.com",
-    "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
-    "countries": [
-     "NL"
-    ]
-   }
-  ],
-  "IE": [
-   {
-    "title": "CCPC launches consultation to tackle rising energy bills for households and businesses",
-    "url": "https://www.anglocelt.ie/2026/12/10/ccpc-launches-consultation-to-tackle-rising-energy-bills-for-households-and-businesses/",
-    "source": "anglocelt.ie",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Energy Customers Could Face Loyalty Penalty Warning on Bills Under New Proposals",
-    "url": "https://www.nova.ie/energy-customers-could-face-loyalty-penalty-warning-on-bills-under-new-proposals/",
-    "source": "nova.ie",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Inde Navarrette and Jessica Lange on Obsession and Breakout Roles",
-    "url": "https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/",
-    "source": "variety.com",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "IE"
     ]
    }
   ],
@@ -417,6 +215,26 @@
     ]
    },
    {
+    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+    "url": "https://radio.wpsu.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+    "source": "radio.wpsu.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+    "url": "https://www.wxxinews.org/npr-news/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+    "source": "wxxinews.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
     "title": "Robots engage in real - world contest in east China",
     "url": "http://www.chinanationalnews.com/news/279495107/robots-engage-in-real-world-contest-in-east-china",
     "source": "chinanationalnews.com",
@@ -425,9 +243,59 @@
     "countries": [
      "CH"
     ]
+   },
+   {
+    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+    "url": "https://www.northernpublicradio.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+    "source": "northernpublicradio.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+    "url": "https://www.wglt.org/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+    "source": "wglt.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Putin boasts about Russia position in Ukraine , nuclear arsenal in year - end news conference",
+    "url": "https://www.kenw.org/npr-news/2026-12-10/putin-boasts-about-russias-position-in-ukraine-nuclear-arsenal-in-year-end-news-conference",
+    "source": "kenw.org",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
    }
   ],
   "AT": [
+   {
+    "title": "Political Change In Central Europe Revives The Visegrád - 4 - Analysis",
+    "url": "https://www.eurasiareview.com/13122026-political-change-in-central-europe-revives-the-visegrad-4-analysis/",
+    "source": "eurasiareview.com",
+    "theme": "press",
+    "date": "2026-12-13T03:00:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   },
+   {
+    "title": "Who Is Nicky Hilton Husband ? All About Billionaire James Rothschild",
+    "url": "https://www.eonline.com/ca/news/1438722/who-is-nicky-hiltons-husband-all-about-billionaire-james-rothschild",
+    "source": "eonline.com",
+    "theme": "press",
+    "date": "2026-12-10T15:00:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   },
    {
     "title": "New telescope images reveal chains of gas knots wider than Neptune orbit in the remains of a stellar explosion from 1181",
     "url": "https://www.ecoportal.net/en/supernova-remnant-gas-knots-discovery/49361/",
@@ -439,88 +307,57 @@
     ]
    }
   ],
-  "ES": [
+  "NO": [
    {
-    "title": "Closest rocky exoplanets might have life - protecting magnetic fields",
-    "url": "https://earthsky.org/space/closest-rocky-exoplanets-magnetic-fields-proxima-centauri/",
-    "source": "earthsky.org",
+    "title": "Norway Inflation Eases To 3 . 3 % In November",
+    "url": "https://www.rttnews.com/story.aspx?Id=3722140",
+    "source": "rttnews.com",
     "theme": "press",
     "date": "2026-12-10T15:00:00+00:00",
     "countries": [
-     "ES"
+     "NO"
     ]
    },
    {
-    "title": "Ink : Danny Boyle Takes Us Inside His Disguised Horror Film About Rupert Murdoch",
-    "url": "https://www.thedailybeast.com/obsessed/ink-danny-boyle-takes-us-inside-his-disguised-horror-film-about-rupert-murdoch",
-    "source": "thedailybeast.com",
+    "title": "Award ceremony speech - NobelPrize . org",
+    "url": "https://www.nobelprize.org/prizes/peace/2026/ceremony-speech/",
+    "source": "nobelprize.org",
     "theme": "press",
     "date": "2026-12-10T15:00:00+00:00",
     "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "EU postpones long - term budget talks until January",
-    "url": "https://economictimes.indiatimes.com/news/international/world-news/eu-postpones-long-term-budget-talks-until-january/articleshow/136625788.cms",
-    "source": "economictimes.indiatimes.com",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Belabored : Emma Tenayuca and the Fight for Labor Justice in Texas",
-    "url": "https://dissentmagazine.org/online_articles/belabored-emma-tenayuca-labor-texas/",
-    "source": "dissentmagazine.org",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Why Does the Cuban Regime Persist ? Analyzing the Impact of Youth Exodus",
-    "url": "https://www.cubaheadlines.com/articles/347744",
-    "source": "cubaheadlines.com",
-    "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
-    "countries": [
-     "ES"
+     "NO"
     ]
    }
   ],
-  "PL": [
+  "SE": [
    {
-    "title": "12 Days of Christmas in Williams Lake for Ukraine",
-    "url": "https://clearwatertimes.com/2026/12/11/12-days-of-christmas-in-williams-lake-for-ukraine/",
-    "source": "clearwatertimes.com",
+    "title": "Will 2027 Be the year of the global Euro ?",
+    "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
+    "source": "interest.co.nz",
     "theme": "press",
-    "date": "2026-12-12T01:30:00+00:00",
+    "date": "2026-12-13T03:00:00+00:00",
     "countries": [
-     "PL"
+     "SE"
     ]
    }
   ],
-  "FI": [
+  "HR": [
    {
-    "title": "Tosi Adds Passive Discovery to Help Critical Infrastructure Teams Know Their OT",
-    "url": "https://www.prnewswire.com/news-releases/tosi-adds-passive-discovery-to-help-critical-infrastructure-teams-know-their-ot-302962600.html",
-    "source": "prnewswire.com",
+    "title": "Kim Jong - Un In Beijing : Strengthening The Communist Alliance And Poking America In The Eye - Analysis",
+    "url": "https://www.eurasiareview.com/13122026-kim-jong-un-in-beijing-strengthening-the-communist-alliance-and-poking-america-in-the-eye-analysis/",
+    "source": "eurasiareview.com",
     "theme": "press",
-    "date": "2026-12-10T15:00:00+00:00",
+    "date": "2026-12-13T03:00:00+00:00",
     "countries": [
-     "FI"
+     "HR"
     ]
    }
   ]
  },
  "feed_status": {
   "ACER": {
-   "ok": true,
-   "url": "https://www.acer.europa.eu/rss.xml",
-   "items": 10
+   "ok": false,
+   "tried": "https://www.acer.europa.eu/rss.xml -> URLError"
   },
   "ENTSOG": {
    "ok": true,
@@ -574,14 +411,28 @@
   }
  },
  "errors": [
-  "gdelt/IT: TimeoutError",
-  "gdelt/CZ: TimeoutError",
-  "gdelt/HU: HTTPError",
-  "gdelt/RO: HTTPError",
+  "ACER: https://www.acer.europa.eu/rss.xml -> URLError",
+  "gdelt/FR: HTTPError",
+  "gdelt/DE: HTTPError",
+  "gdelt/NL: HTTPError",
+  "gdelt/BE: HTTPError",
+  "gdelt/GB: HTTPError",
+  "gdelt/IE: HTTPError",
+  "gdelt/ES: HTTPError",
+  "gdelt/PT: HTTPError",
+  "gdelt/IT: URLError",
+  "gdelt/PL: HTTPError",
+  "gdelt/CZ: HTTPError",
+  "gdelt/SK: HTTPError",
+  "gdelt/RO: URLError",
   "gdelt/GR: HTTPError",
-  "gdelt/NO: HTTPError",
   "gdelt/DK: HTTPError",
-  "gdelt/RS: HTTPError",
+  "gdelt/FI: HTTPError",
+  "gdelt/EE: URLError",
+  "gdelt/LV: URLError",
+  "gdelt/LT: URLError",
+  "gdelt/SI: HTTPError",
+  "gdelt/RS: URLError",
   "gdelt/world: HTTPError"
  ]
 }

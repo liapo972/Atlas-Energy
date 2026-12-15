@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T06:27:41+00:00",
+ "generated": "2026-12-15T05:11:21+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-14T06:27:41+00:00",
+   "date": "2026-12-15T05:11:21+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-14T06:27:41+00:00",
+   "date": "2026-12-15T05:11:21+00:00",
    "countries": []
   },
   {
@@ -30,50 +30,175 @@
    "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-14T06:27:41+00:00",
+   "date": "2026-12-15T05:11:21+00:00",
    "countries": []
   },
   {
-   "title": "Assessing EU electricity flexibility needs: a first look at ACER’s open-source model",
-   "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-14T06:27:41+00:00",
-   "countries": []
+   "title": "Gold muted as rate hike bets weigh ; US inflation report in focus",
+   "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-muted-rate-hike-bets-weigh-us-inflation-report-focus",
+   "source": "businesstimes.com.sg",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
   },
   {
-   "title": "Daily News 11 / 12 / 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2814",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-11T10:38:53+00:00",
-   "countries": []
+   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+   "url": "https://bakersfieldnow.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+   "source": "bakersfieldnow.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
   },
   {
-   "title": "NextGenerationEU Green Bonds continue to support sustainable investments across Europe",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2810",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-11T09:52:35+00:00",
-   "countries": []
+   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+   "url": "https://cbs6albany.com/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+   "source": "cbs6albany.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
   },
   {
-   "title": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-11T09:20:42+00:00",
-   "countries": []
+   "title": "Nessel looks back at civil cases some successful , some not during 8 years in office",
+   "url": "https://www.wmuk.org/2026-12-14/nessel-looks-back-at-civil-cases-some-successful-some-not-during-8-years-in-office",
+   "source": "wmuk.org",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "S & P 500 drops 1 . 2 % after an early gain evaporates",
+   "url": "https://www.ironmountaindailynews.com/news/business/2026/12/sp-500-drops-1-2-after-an-early-gain-evaporates/",
+   "source": "ironmountaindailynews.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "First major redesign of euro banknotes revealed",
+   "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
+   "source": "bbc.co.uk",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "Stocks to Watch : L & T , Apollo Hospital , Happiest Minds , Fedbank , Ultratech",
+   "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-lt-apollo-hospital-happiest-minds-fedbank-ultratech/article71816368.ece",
+   "source": "thehindubusinessline.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "Fed Musalem Expects Further Rate Hikes Through Spring to Curb Inflation",
+   "url": "https://www.actionforex.com/live-comments/664164-feds-musalem-expects-further-rate-hikes-through-spring-to-curb-inflation/",
+   "source": "actionforex.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "White House says Justice Department is not actively investigating Fed Gov Lisa Cook",
+   "url": "https://wgxa.tv/news/nation-world/white-house-doj-not-actively-investigating-fed-gov-lisa-cook-reserve-kevin-hassett",
+   "source": "wgxa.tv",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "New euro banknotes to feature birds and rivers in major revamp",
+   "url": "https://www.winnipegsun.com/news/world/new-euro-banknotes-to-feature-birds-and-rivers-in-major-revamp/article_d07e7995-1184-5586-8237-a8248f0361d5.html",
+   "source": "winnipegsun.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "Australia Westpac Consumer Sentiment Rebounds 6 . 7 % as Rate Fears Ease but Job Concerns Mount",
+   "url": "https://www.actionforex.com/live-comments/664166-australia-westpac-consumer-sentiment-rebounds-6-7-as-rate-fears-ease-but-job-concerns-mount/",
+   "source": "actionforex.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "CPF Basic Healthcare Sum to rise to S$83 , 000 for those under 65 from Jan 1 , 2027",
+   "url": "https://www.businesstimes.com.sg/singapore/cpf-basic-healthcare-sum-rise-s83000-those-under-65-jan-1-2027",
+   "source": "businesstimes.com.sg",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+   "url": "https://www.klcc.org/npr-politics/2026-12-14/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+   "source": "klcc.org",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "Coal terminal failure threaten electricity generation - Newspaper",
+   "url": "https://www.dawn.com/news/2051346/coal-terminal-failures-threaten-electricity-generation",
+   "source": "dawn.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "BBB warns personal loan scams have increased 500 % in 3 years",
+   "url": "https://www.ktvo.com/news/local/bbb-warns-personal-loan-scams-have-increased-500-in-3-years/article_f7e7351b-671d-45a4-890e-808269566998.html",
+   "source": "ktvo.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "RBI may hold rates until April 2027 as inflation pressures begin to ease : SBI Research",
+   "url": "https://timesofoman.com/article/180385-rbi-may-hold-rates-until-april-2027-as-inflation-pressures-begin-to-ease-sbi-research",
+   "source": "timesofoman.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "S . Korea import prices fall for 2nd month in November on lower global oil costs - Xinhua",
+   "url": "https://english.news.cn/20261215/4ac852f76da142ee88555020e15ccd9d/c.html",
+   "source": "english.news.cn",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "Reserve Bank of Australia gold sale : Why the central bank sold half its reserves and what it means for the economy",
+   "url": "https://www.afr.com/markets/commodities/rba-sells-7-2b-worth-of-gold-for-the-first-time-in-three-decades-20261215-p61mje",
+   "source": "afr.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "Asian stocks near three - week low amid AI worries",
+   "url": "https://www.dailyliberal.com.au/story/9409603/asian-stocks-near-three-week-low-amid-ai-worries/",
+   "source": "dailyliberal.com.au",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "Economists raise Singapore full - year 2026 growth forecast , lower inflation projections after Q3 data",
+   "url": "https://www.businesstimes.com.sg/singapore/economists-raise-singapore-full-year-2026-growth-forecast-lower-inflation-projections-after-q3-data",
+   "source": "businesstimes.com.sg",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
+  },
+  {
+   "title": "Study recommends increase in Danville utility rates",
+   "url": "https://www.wdbj7.com/2026/12/15/study-recommends-increase-danville-utility-rates/",
+   "source": "wdbj7.com",
+   "theme": "press",
+   "date": "2026-12-15T04:30:00+00:00"
   }
  ],
  "countries": {
   "DE": [
    {
+    "title": "ACER amends the harmonised allocation rules and requirements for the single allocation platform",
+    "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-15T05:11:21+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
     "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "DE",
      "SI"
@@ -84,7 +209,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "DE"
     ]
@@ -94,7 +219,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "DE"
     ]
@@ -104,7 +229,7 @@
     "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "DE"
     ]
@@ -114,7 +239,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/_DL/Ladesaeuleninfrastruktur.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "DE"
     ]
@@ -124,7 +249,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "DE"
     ]
@@ -134,17 +259,7 @@
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/artikel.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "DE"
     ]
@@ -156,7 +271,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "DE",
      "SI"
@@ -169,7 +284,57 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Nabhdrishti Aerospace raises INR 77 crore pre - Series A to scale indigenous jet engine manufacturing",
+    "url": "http://www.neworleanssun.com/news/279502988/nabhdrishti-aerospace-raises-inr-77-crore-pre-series-a-to-scale-indigenous-jet-engine-manufacturing",
+    "source": "neworleanssun.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Nigerian Palm Oil Firm Profits Diverge",
+    "url": "https://www.riotimesonline.com/nigeria-palm-oil-presco-okomu-profits-diverge/",
+    "source": "riotimesonline.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Nabhdrishti Aerospace raises INR 77 crore pre - Series A to scale indigenous jet engine manufacturing",
+    "url": "http://www.israelherald.com/news/279502988/nabhdrishti-aerospace-raises-inr-77-crore-pre-series-a-to-scale-indigenous-jet-engine-manufacturing",
+    "source": "israelherald.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Nuclear agreement still pending as Belgian government collapses",
+    "url": "https://www.world-nuclear-news.org/articles/nuclear-agreement-still-pending-as-belgian-government-collapses",
+    "source": "world-nuclear-news.org",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Nabhdrishti Aerospace raises INR 77 crore pre - Series A to scale indigenous jet engine manufacturing",
+    "url": "http://www.iranherald.com/news/279502988/nabhdrishti-aerospace-raises-inr-77-crore-pre-series-a-to-scale-indigenous-jet-engine-manufacturing",
+    "source": "iranherald.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
     "countries": [
      "BE"
     ]
@@ -181,77 +346,191 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-14T06:27:41+00:00",
+    "date": "2026-12-15T05:11:21+00:00",
     "countries": [
      "FR"
     ]
    }
   ],
-  "PT": [
-   {
-    "title": "Commission welcomes political agreement on European Business Wallets",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2812",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-11T10:28:20+00:00",
-    "countries": [
-     "PT"
-    ]
-   }
-  ],
   "GB": [
    {
-    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-11T10:00:00+00:00",
+    "title": "The former Condé Nast editor who swapped jet - setting for the united kingdom marvels",
+    "url": "https://www.thetimes.com/life-style/luxury/article/melinda-stevens-conde-nast-loupe-times-luxury-77wk6jl8w",
+    "source": "thetimes.com",
+    "theme": "press",
+    "date": "2026-12-15T04:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "First meeting of the Systemic Resilience Council",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-09T15:00:00+00:00",
+    "title": "Putin road to victory runs through the Mar - a - Lago G20",
+    "url": "https://www.businesstimes.com.sg/opinion-features/putins-road-victory-runs-through-mar-lago-g20",
+    "source": "businesstimes.com.sg",
+    "theme": "press",
+    "date": "2026-12-15T04:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-07T08:30:00+00:00",
+    "title": "World leaders pose for traditional G20 family photo at Mar - a - Lago",
+    "url": "https://timesofoman.com/article/180382-world-leaders-pose-for-traditional-g20-family-photo-at-mar-a-lago",
+    "source": "timesofoman.com",
+    "theme": "press",
+    "date": "2026-12-15T04:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-04T12:00:00+00:00",
+    "title": "Antonio Guterres laments global conflict in United Nations farewell speech",
+    "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
+    "source": "bbc.co.uk",
+    "theme": "press",
+    "date": "2026-12-15T04:30:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "G20 summit opens with leaders split on AI governance , trade and Ukraine",
+    "url": "https://www.timesleader.com/news/1771544/g20-summit-opens-with-leaders-split-on-ai-governance-trade-and-ukraine",
+    "source": "timesleader.com",
+    "theme": "press",
+    "date": "2026-12-15T03:30:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "India in strong position to leverage global markets : USISPF President Mukesh Aghi enthusiastic of India - US trade deal",
+    "url": "https://news.webindia123.com/news/Articles/Business/20261214/4532734.html",
+    "source": "news.webindia123.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Departing UN chief to AP : Deepening division of major powers is the greatest obstacle to peace",
+    "url": "https://www.news4jax.com/news/world/2026/12/14/departing-un-chief-to-ap-deepening-division-of-major-powers-is-the-greatest-obstacle-to-peace/",
+    "source": "news4jax.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Burnham to unreservedly condemn invasion of Ukraine in meeting with Putin | Wilts and Gloucestershire Standard",
+    "url": "https://www.wiltsglosstandard.co.uk/news/national/26816563.burnham-unreservedly-condemn-invasion-ukraine-meeting-putin/",
+    "source": "wiltsglosstandard.co.uk",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
     "countries": [
      "GB"
     ]
    }
   ],
-  "SE": [
+  "NL": [
    {
-    "title": "Johnson & Johnson announces IMAAVY ( nipocalimab - aahu ) achieved and maintained hemoglobin improvements with a 60 % steroid reduction through nearly one year in warm autoimmune hemolytic anemia",
-    "url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia-302964928.html",
-    "source": "prnewswire.com",
+    "title": "For 120 runners , a spin through an IKEA store in London becomes a real marathon",
+    "url": "https://wbco.com/news/030030-for-120-runners-a-spin-through-an-ikea-store-in-london-becomes-a-real-marathon/",
+    "source": "wbco.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "For 120 runners , spin through IKEA in London becomes a real marathon",
+    "url": "https://www.nydailynews.com/2026/12/14/london-ikea-marathon/",
+    "source": "nydailynews.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "For 120 runners , a spin through an IKEA store in London becomes a real marathon",
+    "url": "https://www.wbaltv.com/article/marathon-uk-ikea-london/74687428",
+    "source": "wbaltv.com",
     "theme": "press",
     "date": "2026-12-13T16:45:00+00:00",
     "countries": [
-     "SE"
+     "NL"
     ]
    },
+   {
+    "title": "For 120 runners , a spin through an IKEA store in London becomes a real marathon",
+    "url": "https://www.wyff4.com/article/marathon-uk-ikea-london/74687428",
+    "source": "wyff4.com",
+    "theme": "press",
+    "date": "2026-12-13T16:45:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "For 120 runners , a spin through an IKEA store in London becomes a real marathon",
+    "url": "https://www.ketv.com/article/marathon-uk-ikea-london/74687428",
+    "source": "ketv.com",
+    "theme": "press",
+    "date": "2026-12-13T16:45:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   }
+  ],
+  "IE": [
+   {
+    "title": "VC funding deals : PulpoSemi , QuamCore , Kibo Ventures",
+    "url": "https://infotechlead.com/tech/vc-funding-deals-pulposemi-quamcore-kibo-ventures-100276",
+    "source": "infotechlead.com",
+    "theme": "press",
+    "date": "2026-12-15T04:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "75 best books and notable novels and nonfiction of 2026",
+    "url": "https://www.oneidadispatch.com/2026/12/14/75-best-books-and-notable-novels-and-nonfiction-of-2026/",
+    "source": "oneidadispatch.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Joan Collins undergoes staggering transformation as Wallis Simpson in My Duchess first look",
+    "url": "https://www.hellomagazine.com/film/940840/joan-collins-transforms-wallis-simpson-my-duchess-trailer/",
+    "source": "hellomagazine.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   }
+  ],
+  "AT": [
+   {
+    "title": "Political Change In Central Europe Revives The Visegrád - 4 - Analysis",
+    "url": "https://www.eurasiareview.com/13122026-political-change-in-central-europe-revives-the-visegrad-4-analysis/",
+    "source": "eurasiareview.com",
+    "theme": "press",
+    "date": "2026-12-13T03:00:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   }
+  ],
+  "PT": [
    {
     "title": "Race for Next UN Secretary - General and Battle for its Future",
     "url": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
@@ -259,17 +538,91 @@
     "theme": "press",
     "date": "2026-12-13T16:45:00+00:00",
     "countries": [
-     "SE"
+     "PT"
+    ]
+   }
+  ],
+  "IT": [
+   {
+    "title": "World News : Ukraine war dominates G20 summit",
+    "url": "https://www.gdnonline.com:443/Details/1415941/Ukraine-war-dominates-G20-summit",
+    "source": "gdnonline.com",
+    "theme": "press",
+    "date": "2026-12-15T03:30:00+00:00",
+    "countries": [
+     "IT"
     ]
    },
    {
-    "title": "Will 2027 Be the year of the global Euro ?",
-    "url": "https://www.interest.co.nz/currencies/141511/barry-eichengreen-says-while-donald-trump-has-opened-door-rival-us-dollar-europe",
-    "source": "interest.co.nz",
+    "title": "Johnson & Johnson announces IMAAVY ( nipocalimab - aahu ) achieved and maintained hemoglobin improvements with a 60 % steroid reduction through nearly one year in warm autoimmune hemolytic anemia",
+    "url": "https://www.prnewswire.com/news-releases/johnson--johnson-announces-imaavy-nipocalimab-aahu-achieved-and-maintained-hemoglobin-improvements-with-a-60-steroid-reduction-through-nearly-one-year-in-warm-autoimmune-hemolytic-anemia-302964928.html",
+    "source": "prnewswire.com",
+    "theme": "press",
+    "date": "2026-12-13T16:45:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Japan PM Takaichi heads to US for G20 Summit ; scheduled to meet PM Modi on sidelines",
+    "url": "http://www.orlandoecho.com/news/279501202/japan-pm-takaichi-heads-to-us-for-g20-summit-scheduled-to-meet-pm-modi-on-sidelines",
+    "source": "orlandoecho.com",
+    "theme": "press",
+    "date": "2026-12-13T16:45:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Belgian Prime Minister De Wever Resigns over Budget Deadlock",
+    "url": "https://www.breitbart.com/politics/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/",
+    "source": "breitbart.com",
     "theme": "press",
     "date": "2026-12-13T03:00:00+00:00",
     "countries": [
-     "SE"
+     "IT"
+    ]
+   }
+  ],
+  "PL": [
+   {
+    "title": "FBI shuts down $400 million ransomware operation",
+    "url": "https://www.fox13now.com/science-and-tech/data-privacy-and-cybersecurity/fbi-shuts-down-400-million-akira-ransomware-operation",
+    "source": "fox13now.com",
+    "theme": "press",
+    "date": "2026-12-15T04:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Orlen Lietuva pledges EUR 150m solidarity payment",
+    "url": "https://www.delfi.lt/en/politics/orlen-lietuva-to-pay-at-least-eur-150mn-as-solidarity-contribution-pm-120348071",
+    "source": "delfi.lt",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "British hacking claims fit a pattern",
+    "url": "http://www.theuknews.com/news/279502930/british-hacking-claims-fit-a-pattern-kremlin",
+    "source": "theuknews.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "British leader says Russia was behind a cyberattack on the united kingdom energy sector in June",
+    "url": "http://www.goskagit.com/news/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/article_ae991a8a-b143-5429-ad21-7698a0a6e194.html",
+    "source": "goskagit.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "PL"
     ]
    }
   ]
@@ -333,26 +686,20 @@
  },
  "errors": [
   "gdelt/FR: HTTPError",
-  "gdelt/DE: HTTPError",
-  "gdelt/NL: HTTPError",
-  "gdelt/BE: HTTPError",
-  "gdelt/GB: HTTPError",
-  "gdelt/IE: HTTPError",
-  "gdelt/CH: HTTPError",
-  "gdelt/AT: HTTPError",
   "gdelt/ES: HTTPError",
-  "gdelt/PT: HTTPError",
-  "gdelt/IT: HTTPError",
-  "gdelt/PL: HTTPError",
-  "gdelt/CZ: HTTPError",
   "gdelt/SK: HTTPError",
   "gdelt/HU: HTTPError",
   "gdelt/RO: HTTPError",
+  "gdelt/GR: HTTPError",
+  "gdelt/BG: HTTPError",
+  "gdelt/NO: HTTPError",
+  "gdelt/SE: HTTPError",
+  "gdelt/DK: HTTPError",
   "gdelt/FI: HTTPError",
-  "gdelt/EE: HTTPError",
   "gdelt/LV: HTTPError",
+  "gdelt/LT: HTTPError",
+  "gdelt/SI: HTTPError",
   "gdelt/HR: HTTPError",
-  "gdelt/RS: HTTPError",
-  "gdelt/world: HTTPError"
+  "gdelt/RS: HTTPError"
  ]
 }

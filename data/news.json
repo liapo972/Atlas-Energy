@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:44:54+00:00",
+ "generated": "2026-12-16T15:25:11+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-16T03:44:54+00:00",
+   "date": "2026-12-16T15:25:11+00:00",
    "countries": []
   },
   {
@@ -22,31 +22,31 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-16T03:44:54+00:00",
+   "date": "2026-12-16T15:25:11+00:00",
    "countries": []
   },
   {
-   "title": "Is energy grids development keeping pace with Europe’s evolving needs?",
-   "url": "https://www.acer.europa.eu/news/energy-grids-development-keeping-pace-europes-evolving-needs",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-16T03:44:54+00:00",
-   "countries": []
-  },
-  {
-   "title": "Daily News 15 / 12 / 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2836",
+   "title": "Daily News 16 / 12 / 2026",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2853",
    "source": "Commission européenne",
    "theme": "grid",
-   "date": "2026-12-15T12:58:06+00:00",
+   "date": "2026-12-16T11:05:11+00:00",
    "countries": []
   },
   {
-   "title": "Circular Economy Act: from resource dependence to European independence",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2771",
+   "title": "Commission publishes guidelines on trusted flaggers under Digital Services Act",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2849",
    "source": "Commission européenne",
    "theme": "grid",
-   "date": "2026-12-14T23:00:00+00:00",
+   "date": "2026-12-16T08:59:54+00:00",
+   "countries": []
+  },
+  {
+   "title": "EU and India sign landmark Free Trade Agreement",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-15T23:00:00+00:00",
    "countries": []
   },
   {
@@ -69,11 +69,21 @@
  "countries": {
   "DE": [
    {
+    "title": "ACER amends the methodology for EU electricity market coupling algorithms",
+    "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2026-12-16T15:25:11+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
     "title": "ACER amends the harmonised allocation rules and requirements for the single allocation platform",
     "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "DE"
     ]
@@ -83,7 +93,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "DE",
      "SI"
@@ -94,7 +104,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "DE"
     ]
@@ -104,7 +114,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "DE"
     ]
@@ -114,37 +124,27 @@
     "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "DE"
     ]
    },
    {
-    "title": "Statistik zur Stromerzeugungsleistung ausgewählter erneuerbarer Energieträger - November 2026",
-    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.html",
+    "title": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "DE"
     ]
    },
    {
-    "title": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261215_V17_A.html",
+    "title": "Weichenstellung für digitale Datenplattform im Strommarkt",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_MABIS.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Ladeinfrastruktur in Zahlen (Stand: 1. November 2026)",
-    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/E-Mobilitaet/_DL/Ladesaeuleninfrastruktur.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "DE"
     ]
@@ -156,7 +156,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "DE",
      "SI"
@@ -169,7 +169,17 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "Rwanda : Kagame Questions Selective Blame Over DR Congo Minerals",
+    "url": "https://allafrica.com/stories/202612160134.html",
+    "source": "allafrica.com",
+    "theme": "press",
+    "date": "2026-12-16T05:30:00+00:00",
     "countries": [
      "BE"
     ]
@@ -241,44 +251,59 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-16T03:44:54+00:00",
+    "date": "2026-12-16T15:25:11+00:00",
     "countries": [
      "FR"
     ]
-   }
-  ],
-  "PT": [
+   },
    {
-    "title": "Commission proposes Quality Jobs Act to strengthen workers' rights and give businesses clearer rules",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2807",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-14T23:00:00+00:00",
-    "countries": [
-     "DE",
-     "PT"
-    ]
-   }
-  ],
-  "GB": [
-   {
-    "title": "Saudi Arabia intercepts Houthi missile and drones headed for Riyadh , and other Mideast news",
-    "url": "https://www.nvdaily.com/associated_press_national/saudi-arabia-intercepts-houthi-missile-and-drones-headed-for-riyadh-and-other-mideast-news/article_aa3baff8-0608-5294-a4dc-2fcf8e3b4793.html",
-    "source": "nvdaily.com",
+    "title": "Bureau Veritas Acquires a Leading Technical Due Diligence and Advisory Platform Strengthening the Renewables Stronghold",
+    "url": "https://financialpost.com/press-releases/business-wire/bureau-veritas-acquires-a-leading-technical-due-diligence-and-advisory-platform-strengthening-the-renewables-stronghold/",
+    "source": "financialpost.com",
     "theme": "press",
-    "date": "2026-12-15T15:30:00+00:00",
+    "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "GB"
+     "FR"
     ]
    },
    {
-    "title": "The former Condé Nast editor who swapped jet - setting for the united kingdom marvels",
-    "url": "https://www.thetimes.com/life-style/luxury/article/melinda-stevens-conde-nast-loupe-times-luxury-77wk6jl8w",
-    "source": "thetimes.com",
+    "title": "Boiling Over in Ukraine",
+    "url": "https://www.theamericanconservative.com/boiling-over-in-ukraine/",
+    "source": "theamericanconservative.com",
     "theme": "press",
-    "date": "2026-12-15T04:30:00+00:00",
+    "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "GB"
+     "FR"
+    ]
+   },
+   {
+    "title": "Birkenhead artist Mark Leckey to represent united kingdom at Venice Biennale",
+    "url": "https://www.wirralglobe.co.uk/news/26820009.birkenhead-artist-mark-leckey-represent-uk-venice-biennale/",
+    "source": "wirralglobe.co.uk",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "World Watch | The Shillong Times",
+    "url": "https://theshillongtimes.com/2026/12/16/world-watch-967/",
+    "source": "theshillongtimes.com",
+    "theme": "press",
+    "date": "2026-12-16T05:30:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Turbine Control System Market worth $18 . 23 billion by 2031",
+    "url": "https://www.prnewswire.com/news-releases/turbine-control-system-market-worth-18-23-billion-by-2031--marketsandmarkets-302967615.html",
+    "source": "prnewswire.com",
+    "theme": "press",
+    "date": "2026-12-15T15:30:00+00:00",
+    "countries": [
+     "FR"
     ]
    },
    {
@@ -288,17 +313,42 @@
     "theme": "press",
     "date": "2026-12-15T04:30:00+00:00",
     "countries": [
-     "GB"
+     "FR"
     ]
    },
    {
-    "title": "World leaders pose for traditional G20 family photo at Mar - a - Lago",
-    "url": "https://timesofoman.com/article/180382-world-leaders-pose-for-traditional-g20-family-photo-at-mar-a-lago",
-    "source": "timesofoman.com",
+    "title": "Firing squad , botches , clemency : Will 2026 erode support for executions ?",
+    "url": "https://www.aol.com/articles/firing-squad-botches-clemency-2026-021923000.html",
+    "source": "aol.com",
     "theme": "press",
-    "date": "2026-12-15T04:30:00+00:00",
+    "date": "2026-12-15T03:30:00+00:00",
     "countries": [
-     "GB"
+     "FR"
+    ]
+   }
+  ],
+  "CH": [
+   {
+    "title": "European Commission welcomes Switzerland's vote to rejoin Erasmus+ programme in 2027",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-16T10:25:46+00:00",
+    "countries": [
+     "CH"
+    ]
+   }
+  ],
+  "PT": [
+   {
+    "title": "Commission decides to refer Portugal to the Court of Justice of the European Union for failing to transpose the Directive on reducing reporting requirements for businesses",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2691",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-15T23:00:00+00:00",
+    "countries": [
+     "DE",
+     "PT"
     ]
    },
    {
@@ -308,41 +358,96 @@
     "theme": "press",
     "date": "2026-12-15T04:30:00+00:00",
     "countries": [
-     "GB"
+     "PT"
     ]
    },
    {
-    "title": "G20 summit opens with leaders split on AI governance , trade and Ukraine",
-    "url": "https://www.timesleader.com/news/1771544/g20-summit-opens-with-leaders-split-on-ai-governance-trade-and-ukraine",
-    "source": "timesleader.com",
+    "title": "Race for Next UN Secretary - General and Battle for its Future",
+    "url": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
+    "source": "thenewsnigeria.com.ng",
     "theme": "press",
-    "date": "2026-12-15T03:30:00+00:00",
+    "date": "2026-12-13T16:45:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   }
+  ],
+  "ES": [
+   {
+    "title": "Commission decides to refer Spain to the Court of Justice of the European Union for breach of the public procurement rules in relation to two motorway concessions",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-15T23:00:00+00:00",
+    "countries": [
+     "DE",
+     "ES"
+    ]
+   }
+  ],
+  "GB": [
+   {
+    "title": "Index-linked Treasury Stock",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-16T14:30:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "India in strong position to leverage global markets : USISPF President Mukesh Aghi enthusiastic of India - US trade deal",
-    "url": "https://news.webindia123.com/news/Articles/Business/20261214/4532734.html",
-    "source": "news.webindia123.com",
-    "theme": "press",
-    "date": "2026-12-14T17:45:00+00:00",
+    "title": "Announcement of the publication of the Governor's interview transcript",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-16T10:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Departing UN chief to AP : Deepening division of major powers is the greatest obstacle to peace",
-    "url": "https://www.news4jax.com/news/world/2026/12/14/departing-un-chief-to-ap-deepening-division-of-major-powers-is-the-greatest-obstacle-to-peace/",
-    "source": "news4jax.com",
-    "theme": "press",
-    "date": "2026-12-14T17:45:00+00:00",
+    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-11T10:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "First meeting of the Systemic Resilience Council",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-09T15:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-07T08:30:00+00:00",
     "countries": [
      "GB"
     ]
    }
   ],
   "NL": [
+   {
+    "title": "Alive Capital S . A .: Omnia Capital B . V . plans €180 million energy investments in Romania in 2027",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398484-alive-capital-s-a-omnia-capital-b-v-plans-euro-180-million-energy-investments-in-romania-in-2027-399.htm",
+    "source": "finanznachrichten.de",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
    {
     "title": "For 120 runners , a spin through an IKEA store in London becomes a real marathon",
     "url": "https://wbco.com/news/030030-for-120-runners-a-spin-through-an-ikea-store-in-london-becomes-a-real-marathon/",
@@ -396,33 +501,125 @@
   ],
   "IE": [
    {
-    "title": "VC funding deals : PulpoSemi , QuamCore , Kibo Ventures",
-    "url": "https://infotechlead.com/tech/vc-funding-deals-pulposemi-quamcore-kibo-ventures-100276",
-    "source": "infotechlead.com",
+    "title": "Copenhagen Airport ordered to address working conditions for security staff",
+    "url": "https://cphpost.dk/2026-12-16/news/round-up/copenhagen-airport-ordered-to-address-working-conditions-for-security-staff/",
+    "source": "cphpost.dk",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Preliminary tax assessment for 2027 records more than three million logins in two weeks",
+    "url": "https://cphpost.dk/2026-12-16/news/round-up/preliminary-tax-assessment-for-2027-records-more-than-three-million-logins-in-two-weeks/",
+    "source": "cphpost.dk",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "New Mexico and Nevada Tungsten Targets Line Up 27 Proposed Drill Holes for 2027",
+    "url": "https://financialpost.com/press-releases/globe-newswire/new-mexico-and-nevada-tungsten-targets-line-up-27-proposed-drill-holes-for-2027/",
+    "source": "financialpost.com",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Aula introduces shortcuts to counseling services for children and young people",
+    "url": "https://cphpost.dk/2026-12-16/news/round-up/aula-introduces-shortcuts-to-counseling-services-for-children-and-young-people/",
+    "source": "cphpost.dk",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Danish drama Kvinde ukendt shortlisted for an Oscar",
+    "url": "https://cphpost.dk/2026-12-16/news/round-up/danish-drama-kvinde-ukendt-shortlisted-for-an-oscar/",
+    "source": "cphpost.dk",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "NatWest reports fourth month of Yorkshire business growth",
+    "url": "https://www.gazetteherald.co.uk/news/26818631.natwest-reports-fourth-month-yorkshire-business-growth/",
+    "source": "gazetteherald.co.uk",
+    "theme": "press",
+    "date": "2026-12-16T05:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "NatWest reports fourth month of Yorkshire business growth",
+    "url": "https://www.yorkpress.co.uk/news/26818631.natwest-reports-fourth-month-yorkshire-business-growth/",
+    "source": "yorkpress.co.uk",
+    "theme": "press",
+    "date": "2026-12-16T05:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "The former Condé Nast editor who swapped jet - setting for the united kingdom marvels",
+    "url": "https://www.thetimes.com/life-style/luxury/article/melinda-stevens-conde-nast-loupe-times-luxury-77wk6jl8w",
+    "source": "thetimes.com",
     "theme": "press",
     "date": "2026-12-15T04:30:00+00:00",
     "countries": [
      "IE"
     ]
-   },
+   }
+  ],
+  "IT": [
    {
-    "title": "75 best books and notable novels and nonfiction of 2026",
-    "url": "https://www.oneidadispatch.com/2026/12/14/75-best-books-and-notable-novels-and-nonfiction-of-2026/",
-    "source": "oneidadispatch.com",
+    "title": "Mattarella : Borders cannot be redrawn with weapons , the future of Europe is at stake . Let the EU not just be a garrison , let it act",
+    "url": "https://www.odnako.org/mattarella-borders-cannot-be-redrawn-with-weapons-the-future-of-europe-is-at-stake-let-the-eu-not-just-be-a-garrison-let-it-act/",
+    "source": "odnako.org",
     "theme": "press",
-    "date": "2026-12-14T17:45:00+00:00",
+    "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "IE"
+     "IT"
     ]
    },
    {
-    "title": "Joan Collins undergoes staggering transformation as Wallis Simpson in My Duchess first look",
-    "url": "https://www.hellomagazine.com/film/940840/joan-collins-transforms-wallis-simpson-my-duchess-trailer/",
-    "source": "hellomagazine.com",
+    "title": "Draghi : the EU must act to stop the decline , the world has changed",
+    "url": "https://www.odnako.org/draghi-the-eu-must-act-to-stop-the-decline-the-world-has-changed/",
+    "source": "odnako.org",
     "theme": "press",
-    "date": "2026-12-14T17:45:00+00:00",
+    "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "IE"
+     "IT"
+    ]
+   },
+   {
+    "title": "India cherishes longstanding friendship with Mexico : PM Modi after meeting Mexican Prez Sheinbaum",
+    "url": "http://www.mexicostar.com/news/279506603/india-cherishes-longstanding-friendship-with-mexico-pm-modi-after-meeting-mexican-prez-sheinbaum",
+    "source": "mexicostar.com",
+    "theme": "press",
+    "date": "2026-12-16T05:30:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "India cherishes longstanding friendship with Mexico : PM Modi after meeting Mexican Prez Sheinbaum",
+    "url": "http://www.floridastatesman.com/news/279506603/india-cherishes-longstanding-friendship-with-mexico-pm-modi-after-meeting-mexican-prez-sheinbaum",
+    "source": "floridastatesman.com",
+    "theme": "press",
+    "date": "2026-12-16T05:30:00+00:00",
+    "countries": [
+     "IT"
     ]
    }
   ],
@@ -456,63 +653,71 @@
     "countries": [
      "PL"
     ]
-   },
+   }
+  ],
+  "RO": [
    {
-    "title": "British hacking claims fit a pattern",
-    "url": "http://www.theuknews.com/news/279502930/british-hacking-claims-fit-a-pattern-kremlin",
-    "source": "theuknews.com",
+    "title": "Romania : Romania new train timetable brings 7 % fare hikes , shorter (…)",
+    "url": "https://www.romaniapress.com/news=198792",
+    "source": "romaniapress.com",
     "theme": "press",
     "date": "2026-12-14T17:45:00+00:00",
     "countries": [
-     "PL"
+     "RO"
     ]
    },
    {
-    "title": "British leader says Russia was behind a cyberattack on the united kingdom energy sector in June",
-    "url": "http://www.goskagit.com/news/world/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/article_ae991a8a-b143-5429-ad21-7698a0a6e194.html",
-    "source": "goskagit.com",
+    "title": "Romania : Limitless Agency joins Underdogs Group , a MadTech group bridging (…)",
+    "url": "https://www.romaniapress.com/news=198762",
+    "source": "romaniapress.com",
     "theme": "press",
     "date": "2026-12-14T17:45:00+00:00",
     "countries": [
-     "PL"
-    ]
-   }
-  ],
-  "HU": [
-   {
-    "title": "India , Hungary discuss expanding bilateral ties , new areas of cooperation at 12th FOC",
-    "url": "http://www.cambodiantimes.com/news/279504115/india-hungary-discuss-expanding-bilateral-ties-new-areas-of-cooperation-at-12th-foc",
-    "source": "cambodiantimes.com",
-    "theme": "press",
-    "date": "2026-12-15T04:30:00+00:00",
-    "countries": [
-     "HU"
-    ]
-   }
-  ],
-  "GR": [
-   {
-    "title": "Sabotage or no , the explosion in Serbia is all about Russia",
-    "url": "https://www.hindustantimes.com/world-news/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia-101797303639485.html",
-    "source": "hindustantimes.com",
-    "theme": "press",
-    "date": "2026-12-15T03:30:00+00:00",
-    "countries": [
-     "GR"
+     "RO"
     ]
    },
    {
-    "title": "Security Council , 10295th Meeting ( AM ) Ukraine",
-    "url": "http://www.theuknews.com/news/279503240/security-council-10295th-meeting-am-ukraine",
-    "source": "theuknews.com",
+    "title": "Romania : Venice Commission recommends that Romania revise controversial (…)",
+    "url": "https://www.romaniapress.com/news=198764",
+    "source": "romaniapress.com",
     "theme": "press",
     "date": "2026-12-14T17:45:00+00:00",
     "countries": [
-     "GR"
+     "RO"
+    ]
+   },
+   {
+    "title": "Romania : Dan at the Caracal military base alongside the Portuguese (…)",
+    "url": "https://www.romaniapress.com/news=198788",
+    "source": "romaniapress.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "Romania : Statistical Office Provisional Data : Romania Net Investments (…)",
+    "url": "https://www.romaniapress.com/news=198793",
+    "source": "romaniapress.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "Romania : Romanian airports serve 4 . 4 % more passengers y / y in Q3",
+    "url": "https://www.romaniapress.com/news=198765",
+    "source": "romaniapress.com",
+    "theme": "press",
+    "date": "2026-12-14T17:45:00+00:00",
+    "countries": [
+     "RO"
     ]
    }
   ],
-  "FI": [
+  "NO": [
    {
     "title": "Trump will press G20 leaders for more energy production , make AI pitch",
     "url": "https://www.troyrecord.com/2026/12/15/trump-g20-summit-ai/",
@@ -520,37 +725,29 @@
     "theme": "press",
     "date": "2026-12-15T15:30:00+00:00",
     "countries": [
-     "FI"
+     "NO"
     ]
    },
    {
-    "title": "The Latest : World leaders begin first session of G20 summit",
-    "url": "http://www.goskagit.com/news/nation/the-latest-world-leaders-begin-first-session-of-g20-summit/article_9c71fa7f-0b57-58bd-83d9-a4fa8b67817c.html",
-    "source": "goskagit.com",
+    "title": "Ulstein Power & Control To Power Three Hybrid Service",
+    "url": "https://www.marinelink.com/news/ulstein-power-control-power-three-hybrid-545045",
+    "source": "marinelink.com",
     "theme": "press",
     "date": "2026-12-14T17:45:00+00:00",
     "countries": [
-     "FI"
+     "NO"
     ]
-   },
+   }
+  ],
+  "EE": [
    {
-    "title": "The Latest : World leaders begin first session of G20 summit",
-    "url": "https://www.news4jax.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/",
-    "source": "news4jax.com",
+    "title": "British hacking claims fit a pattern",
+    "url": "http://www.theuknews.com/news/279502930/british-hacking-claims-fit-a-pattern-kremlin",
+    "source": "theuknews.com",
     "theme": "press",
     "date": "2026-12-14T17:45:00+00:00",
     "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "The Latest : World leaders begin first session of G20 summit",
-    "url": "https://www.wsls.com/news/politics/2026/12/14/the-latest-trump-will-host-g20-leaders-at-his-resorts-with-some-notable-names-left-off-guest-list/",
-    "source": "wsls.com",
-    "theme": "press",
-    "date": "2026-12-14T17:45:00+00:00",
-    "countries": [
-     "FI"
+     "EE"
     ]
    }
   ]
@@ -613,19 +810,18 @@
   }
  },
  "errors": [
-  "gdelt/FR: HTTPError",
+  "gdelt/GB: HTTPError",
   "gdelt/ES: HTTPError",
-  "gdelt/PT: HTTPError",
-  "gdelt/IT: HTTPError",
   "gdelt/CZ: HTTPError",
-  "gdelt/RO: HTTPError",
+  "gdelt/SK: HTTPError",
+  "gdelt/HU: HTTPError",
+  "gdelt/GR: HTTPError",
   "gdelt/BG: HTTPError",
-  "gdelt/NO: HTTPError",
   "gdelt/SE: HTTPError",
   "gdelt/DK: HTTPError",
-  "gdelt/EE: HTTPError",
+  "gdelt/FI: HTTPError",
   "gdelt/LV: HTTPError",
-  "gdelt/SI: HTTPError",
+  "gdelt/RS: HTTPError",
   "gdelt/world: HTTPError"
  ]
 }

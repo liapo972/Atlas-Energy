@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:05:59+00:00",
+ "generated": "2026-12-17T20:34:21+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-17T15:05:59+00:00",
+   "date": "2026-12-17T20:34:21+00:00",
    "countries": []
   },
   {
@@ -22,11 +22,19 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-17T15:05:59+00:00",
+   "date": "2026-12-17T20:34:21+00:00",
    "countries": []
   },
   {
-   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "title": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-17T14:35:50+00:00",
+   "countries": []
+  },
+  {
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
    "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
    "source": "BCE",
    "theme": "policy",
@@ -56,14 +64,6 @@
    "theme": "grid",
    "date": "2026-12-17T09:51:00+00:00",
    "countries": []
-  },
-  {
-   "title": "Factsheet - Standard Eurobarometer Autumn 2026 Infographic",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2871",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-17T09:49:36+00:00",
-   "countries": []
   }
  ],
  "countries": {
@@ -73,7 +73,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE"
     ]
@@ -83,7 +83,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE"
     ]
@@ -93,7 +93,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE",
      "SI"
@@ -104,7 +104,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE"
     ]
@@ -114,7 +114,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE"
     ]
@@ -124,7 +124,7 @@
     "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE"
     ]
@@ -134,7 +134,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261217_V48.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE"
     ]
@@ -144,7 +144,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE"
     ]
@@ -156,7 +156,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "DE",
      "SI"
@@ -169,7 +169,57 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "stefano boeri transforms brussels office building into vertical forest",
+    "url": "https://www.designboom.com/architecture/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest/",
+    "source": "designboom.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "EU values India Black Sea role , urges New Delhi push to end Ukraine war",
+    "url": "https://www.thehindu.com/news/international/eu-values-indias-black-sea-role-urges-new-delhis-push-to-end-ukraine-war/article71826425.ece",
+    "source": "thehindu.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "A Swiss at the top of the Council of Europe",
+    "url": "https://www.swissinfo.ch/eng/swiss-democracy/a-swiss-at-the-top-of-the-council-of-europe/81366532",
+    "source": "swissinfo.ch",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "India , Belgium announce eight key outcomes , elevate ties to Strategic Partnership during PM Modi visit",
+    "url": "https://news.webindia123.com/news/Articles/World/20261217/4533820.html",
+    "source": "news.webindia123.com",
+    "theme": "press",
+    "date": "2026-12-16T21:15:00+00:00",
+    "countries": [
+     "BE"
+    ]
+   },
+   {
+    "title": "India , Belgium announce eight key outcomes , elevate ties to",
+    "url": "http://www.bignewsnetwork.com/news/279508338/india-belgium-announce-eight-key-outcomes-elevate-ties-to-strategic-partnership-during-pm-modi-visit",
+    "source": "bignewsnetwork.com",
+    "theme": "press",
+    "date": "2026-12-16T21:15:00+00:00",
     "countries": [
      "BE"
     ]
@@ -181,9 +231,103 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-17T15:05:59+00:00",
+    "date": "2026-12-17T20:34:21+00:00",
     "countries": [
      "FR"
+    ]
+   },
+   {
+    "title": "Panda twins leave France for China",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/panda-twins-leave-france-for-china",
+    "source": "thestar.com.my",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Energy , geopolitics , and the transatlantic divergence",
+    "url": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence/",
+    "source": "wattsupwiththat.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
+    "url": "http://www.nigeriasun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
+    "source": "nigeriasun.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
+    "url": "http://www.argentinastar.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
+    "source": "argentinastar.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "Imee Marcos votes to acquit Sara Duterte in impeachment trial : Evidence insufficient",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/17/imee-marcos-votes-to-acquit-sara-duterte-in-impeachment-trial-evidence-insufficient",
+    "source": "thestar.com.my",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "An Incredibly Attractive Environment : How Trump Policies Have Changed the Manufacturing Landscape",
+    "url": "https://townhall.com/columnists/henrypayne/2026/12/17/an-incredibly-attractive-environment-how-trump-policies-have-changed-the-manufacturing-landscape-n2688165",
+    "source": "townhall.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "title": "ExxonMobil , Partners Reach Final Investment Decision on $13 . 85 Billion Papua LNG Project Update",
+    "url": "https://www.morningstar.com/news/dow-jones/202612171710/exxonmobil-partners-reach-final-investment-decision-on-1385-billion-papua-lng-project-update",
+    "source": "morningstar.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "FR"
+    ]
+   }
+  ],
+  "IT": [
+   {
+    "title": "Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-17T16:50:01+00:00",
+    "countries": [
+     "IT"
+    ]
+   }
+  ],
+  "RS": [
+   {
+    "title": "Statement by President von der Leyen with Serbian Acting President Aleksandar Čupić",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2876",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-17T14:28:23+00:00",
+    "countries": [
+     "RS"
     ]
    }
   ],
@@ -229,55 +373,147 @@
     ]
    },
    {
-    "title": "Index-linked Treasury Stock",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-16T14:30:00+00:00",
+    "title": "UK ready to build long - term energy partnerships with Türkiye , British consul general says",
+    "url": "https://www.hurriyetdailynews.com/uk-ready-to-build-long-term-energy-partnerships-with-turkiye-british-consul-general-says-230673",
+    "source": "hurriyetdailynews.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "Announcement of the publication of the Governor's interview transcript",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-16T10:00:00+00:00",
+    "title": "Robins flock to gardens in December if you stop leaving 1 food out",
+    "url": "https://www.express.co.uk/life-style/garden/2274447/what-to-avoid-feeding-robins-in-winter",
+    "source": "express.co.uk",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-11T10:00:00+00:00",
+    "title": "Could you get £150 off your energy bill this winter ?",
+    "url": "https://metro.co.uk/2026/12/17/get-150-off-energy-bill-this-winter-29830045/",
+    "source": "metro.co.uk",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
     "countries": [
      "GB"
     ]
    },
    {
-    "title": "First meeting of the Systemic Resilience Council",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-09T15:00:00+00:00",
+    "title": "How other European countries fund their own BBC - with one asking for just £11 | united kingdom | News",
+    "url": "https://www.express.co.uk/news/uk/2274939/european-countries-fund-own-bbc",
+    "source": "express.co.uk",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
     "countries": [
      "GB"
     ]
    }
   ],
-  "SE": [
+  "NL": [
    {
-    "title": "Renewable energy news : Centrus Energy , Huawei , Guangzhou Baiyun , Vaja , Strovtag , Nordic Solar",
-    "url": "https://greentechlead.com/energy-news/renewable-energy-news-centrus-energy-huawei-guangzhou-baiyun-vaja-strovtag-nordic-solar-57105",
-    "source": "greentechlead.com",
+    "title": "PM Modi hails",
+    "url": "http://www.nigeriasun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
+    "source": "nigeriasun.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "Inner Ear : The Best Central and Eastern European Music of 2026",
+    "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
+    "source": "thequietus.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "PM Modi hails",
+    "url": "http://www.taiwansun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
+    "source": "taiwansun.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "PM Modi hails",
+    "url": "http://www.londonmercury.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
+    "source": "londonmercury.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "PM Modi hails",
+    "url": "http://www.brazilsun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
+    "source": "brazilsun.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "Liverpool and Man United plot move to sign Thom van Bergen",
+    "url": "https://www.caughtoffside.com/2026/12/16/liverpool-and-man-united-scout-prolific-22-year-old-forward-ahead-of-2027-transfer-battle/",
+    "source": "caughtoffside.com",
+    "theme": "press",
+    "date": "2026-12-16T21:15:00+00:00",
+    "countries": [
+     "NL"
+    ]
+   },
+   {
+    "title": "Alive Capital S . A .: Omnia Capital B . V . plans €180 million energy investments in Romania in 2027",
+    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398484-alive-capital-s-a-omnia-capital-b-v-plans-euro-180-million-energy-investments-in-romania-in-2027-399.htm",
+    "source": "finanznachrichten.de",
     "theme": "press",
     "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "SE"
+     "NL"
+    ]
+   }
+  ],
+  "IE": [
+   {
+    "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
+    "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
+    "source": "nbcbayarea.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "Met Office says 2026 will be the united kingdom hottest year on record",
+    "url": "https://www.aol.co.uk/articles/met-office-says-2026-uk-084738000.html",
+    "source": "aol.co.uk",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   },
+   {
+    "title": "ICE Resumes Forced Transfers of Iranian Asylum Seekers - The American Prospect",
+    "url": "https://prospect.org/2026/12/16/ice-resumes-forced-transfers-of-iranian-asylum-seekers/",
+    "source": "prospect.org",
+    "theme": "press",
+    "date": "2026-12-16T21:15:00+00:00",
+    "countries": [
+     "IE"
     ]
    },
    {
@@ -287,7 +523,7 @@
     "theme": "press",
     "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "SE"
+     "IE"
     ]
    },
    {
@@ -297,7 +533,7 @@
     "theme": "press",
     "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "SE"
+     "IE"
     ]
    },
    {
@@ -307,7 +543,153 @@
     "theme": "press",
     "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "SE"
+     "IE"
+    ]
+   },
+   {
+    "title": "New Mexico and Nevada Tungsten Targets Line Up 27 Proposed Drill Holes for 2027",
+    "url": "https://financialpost.com/press-releases/globe-newswire/new-mexico-and-nevada-tungsten-targets-line-up-27-proposed-drill-holes-for-2027/",
+    "source": "financialpost.com",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "IE"
+    ]
+   }
+  ],
+  "CH": [
+   {
+    "title": "Switzerland can boost trade with China without becoming dependent",
+    "url": "https://www.swissinfo.ch/eng/trade-policy/switzerland-can-boost-trade-with-china-without-becoming-dependent/92468622",
+    "source": "swissinfo.ch",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Landis+Gyr Provides Update on Strategic Roadmap",
+    "url": "https://www.prnewswire.com/news-releases/landisgyr-provides-update-on-strategic-roadmap-302970595.html",
+    "source": "prnewswire.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Landis+Gyr Provides Update on Strategic Roadmap",
+    "url": "https://www.prnewswire.com/news-releases/landisgyr-provides-update-on-strategic-roadmap-302970602.html",
+    "source": "prnewswire.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Turbine Control System Market worth $18 . 23 billion by 2031",
+    "url": "https://www.prnewswire.com/news-releases/turbine-control-system-market-worth-18-23-billion-by-2031--marketsandmarkets-302967615.html",
+    "source": "prnewswire.com",
+    "theme": "press",
+    "date": "2026-12-15T15:30:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   }
+  ],
+  "ES": [
+   {
+    "title": "In The Mailbox : 12 . 15 . 26 ( Evening Edition ) : The Other McCain",
+    "url": "https://theothermccain.com/2026/12/16/in-the-mailbox-12-15-26-evening-edition/",
+    "source": "theothermccain.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence",
+    "url": "https://www.theobserver.ca/press-releases/globe-newswire/xoople-and-multiverse-computing-announce-strategic-partnership-to-advance-ai-powered-earth-intelligence/",
+    "source": "theobserver.ca",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence",
+    "url": "https://www.intelligencer.ca/press-releases/globe-newswire/xoople-and-multiverse-computing-announce-strategic-partnership-to-advance-ai-powered-earth-intelligence/",
+    "source": "intelligencer.ca",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Projected salary values prove Timberwolves have crushed the margins",
+    "url": "https://dunkingwithwolves.com/projected-salary-values-prove-timberwolves-have-crushed-the-margins",
+    "source": "dunkingwithwolves.com",
+    "theme": "press",
+    "date": "2026-12-16T21:15:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Extortion | Inside Trump plan to sell off Cuba oil , land",
+    "url": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
+    "source": "spokesman.com",
+    "theme": "press",
+    "date": "2026-12-16T05:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Pentecost University Agape Campus graduates 59 students at 2026 congregation – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/16/pentecost-university-agape-campus-graduates-59-students-at-2026-congregation-23/",
+    "source": "ghanamma.com",
+    "theme": "press",
+    "date": "2026-12-16T05:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "I Drove the GM EV1 in 1997 . This New Mercedes Proves How Far EVs Have Come .",
+    "url": "https://www.motortrend.com/features/evs-have-changed-a-lot-in-30-years-opinion",
+    "source": "motortrend.com",
+    "theme": "press",
+    "date": "2026-12-15T15:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   }
+  ],
+  "HU": [
+   {
+    "title": "Serbia Government Delayed After Election Upset | Global Finance Magazine",
+    "url": "https://gfmag.com/economics-policy-regulation/sebias-election-winners-slow-to-form-government/",
+    "source": "gfmag.com",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "HU"
+    ]
+   },
+   {
+    "title": "Boiling Over in Ukraine",
+    "url": "https://www.theamericanconservative.com/boiling-over-in-ukraine/",
+    "source": "theamericanconservative.com",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "HU"
     ]
    },
    {
@@ -317,37 +699,29 @@
     "theme": "press",
     "date": "2026-12-16T07:30:00+00:00",
     "countries": [
-     "SE"
+     "HU"
     ]
    },
    {
-    "title": "District Metals Corp .: District Completes Phase I Drill Program at Viken Property in Sweden , Continuing to Intersect Thick Intervals of Alum Shale",
-    "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70398386-district-metals-corp-district-completes-phase-i-drill-program-at-viken-property-in-sweden-continuing-to-intersect-thick-intervals-of-alum-shale-296.htm",
-    "source": "finanznachrichten.de",
+    "title": "India , Hungary discuss expanding bilateral ties , new areas of cooperation at 12th FOC",
+    "url": "http://www.cambodiantimes.com/news/279504115/india-hungary-discuss-expanding-bilateral-ties-new-areas-of-cooperation-at-12th-foc",
+    "source": "cambodiantimes.com",
     "theme": "press",
-    "date": "2026-12-16T07:30:00+00:00",
+    "date": "2026-12-15T04:30:00+00:00",
     "countries": [
-     "SE"
+     "HU"
     ]
-   },
+   }
+  ],
+  "RO": [
    {
-    "title": "Stephen Bayley on the psychology of Grand Theft Auto success",
-    "url": "https://www.carmagazine.co.uk/features/opinion/stephen-bayley/grand-theft-auto-psychology/",
-    "source": "carmagazine.co.uk",
+    "title": "FBI shuts down $400 million ransomware operation",
+    "url": "https://www.fox13now.com/science-and-tech/data-privacy-and-cybersecurity/fbi-shuts-down-400-million-akira-ransomware-operation",
+    "source": "fox13now.com",
     "theme": "press",
-    "date": "2026-12-15T11:45:00+00:00",
+    "date": "2026-12-15T04:30:00+00:00",
     "countries": [
-     "SE"
-    ]
-   },
-   {
-    "title": "Sabotage or no , the explosion in Serbia is all about Russia",
-    "url": "https://www.hindustantimes.com/world-news/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia-101797303639485.html",
-    "source": "hindustantimes.com",
-    "theme": "press",
-    "date": "2026-12-15T03:30:00+00:00",
-    "countries": [
-     "SE"
+     "RO"
     ]
    }
   ],
@@ -361,16 +735,6 @@
     "countries": [
      "DK"
     ]
-   },
-   {
-    "title": "Security Council , 10295th Meeting ( AM ) Ukraine",
-    "url": "http://www.theuknews.com/news/279503240/security-council-10295th-meeting-am-ukraine",
-    "source": "theuknews.com",
-    "theme": "press",
-    "date": "2026-12-14T17:45:00+00:00",
-    "countries": [
-     "DK"
-    ]
    }
   ],
   "FI": [
@@ -378,36 +742,6 @@
     "title": "Sauna bathing has positive effects on lipid metabolism",
     "url": "https://www.theobserver.ca/press-releases/globe-newswire/sauna-bathing-has-positive-effects-on-lipid-metabolism/",
     "source": "theobserver.ca",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
-    "url": "http://www.nigeriasun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
-    "source": "nigeriasun.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
-    "url": "http://www.argentinastar.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
-    "source": "argentinastar.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
-    "url": "http://www.brazilsun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
-    "source": "brazilsun.com",
     "theme": "press",
     "date": "2026-12-17T10:00:00+00:00",
     "countries": [
@@ -442,38 +776,6 @@
     "date": "2026-12-15T15:30:00+00:00",
     "countries": [
      "FI"
-    ]
-   },
-   {
-    "title": "The Latest : World leaders begin first session of G20 summit",
-    "url": "http://www.goskagit.com/news/nation/the-latest-world-leaders-begin-first-session-of-g20-summit/article_9c71fa7f-0b57-58bd-83d9-a4fa8b67817c.html",
-    "source": "goskagit.com",
-    "theme": "press",
-    "date": "2026-12-14T17:45:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   }
-  ],
-  "EE": [
-   {
-    "title": "Boiling Over in Ukraine",
-    "url": "https://www.theamericanconservative.com/boiling-over-in-ukraine/",
-    "source": "theamericanconservative.com",
-    "theme": "press",
-    "date": "2026-12-16T07:30:00+00:00",
-    "countries": [
-     "EE"
-    ]
-   },
-   {
-    "title": "British hacking claims fit a pattern",
-    "url": "http://www.theuknews.com/news/279502930/british-hacking-claims-fit-a-pattern-kremlin",
-    "source": "theuknews.com",
-    "theme": "press",
-    "date": "2026-12-14T17:45:00+00:00",
-    "countries": [
-     "EE"
     ]
    }
   ]
@@ -536,28 +838,16 @@
   }
  },
  "errors": [
-  "gdelt/FR: HTTPError",
-  "gdelt/DE: HTTPError",
-  "gdelt/NL: HTTPError",
-  "gdelt/BE: HTTPError",
-  "gdelt/GB: HTTPError",
-  "gdelt/IE: HTTPError",
-  "gdelt/CH: HTTPError",
-  "gdelt/AT: HTTPError",
-  "gdelt/ES: HTTPError",
   "gdelt/PT: HTTPError",
   "gdelt/IT: HTTPError",
   "gdelt/PL: HTTPError",
   "gdelt/CZ: HTTPError",
   "gdelt/SK: HTTPError",
-  "gdelt/HU: HTTPError",
-  "gdelt/RO: HTTPError",
-  "gdelt/GR: URLError",
-  "gdelt/BG: URLError",
-  "gdelt/NO: URLError",
-  "gdelt/LT: URLError",
-  "gdelt/SI: URLError",
-  "gdelt/HR: URLError",
+  "gdelt/GR: HTTPError",
+  "gdelt/BG: HTTPError",
+  "gdelt/NO: HTTPError",
+  "gdelt/SE: HTTPError",
+  "gdelt/LT: HTTPError",
   "gdelt/RS: HTTPError",
   "gdelt/world: HTTPError"
  ]

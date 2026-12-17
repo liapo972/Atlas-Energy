@@ -14,31 +14,19 @@ Requetes GDELT pays : 28
 
 --- Resultat ---
   fil monde   : 8 titres
-  pays servis : 9 / 28
-  duree       : 132s
+  pays servis : 15 / 28
+  duree       : 113s
 
---- 24 avertissements ---
-  ! gdelt/FR: HTTPError
-  ! gdelt/DE: HTTPError
-  ! gdelt/NL: HTTPError
-  ! gdelt/BE: HTTPError
-  ! gdelt/GB: HTTPError
-  ! gdelt/IE: HTTPError
-  ! gdelt/CH: HTTPError
-  ! gdelt/AT: HTTPError
-  ! gdelt/ES: HTTPError
+--- 12 avertissements ---
   ! gdelt/PT: HTTPError
   ! gdelt/IT: HTTPError
   ! gdelt/PL: HTTPError
   ! gdelt/CZ: HTTPError
   ! gdelt/SK: HTTPError
-  ! gdelt/HU: HTTPError
-  ! gdelt/RO: HTTPError
-  ! gdelt/GR: URLError
-  ! gdelt/BG: URLError
-  ! gdelt/NO: URLError
-  ! gdelt/LT: URLError
-  ! gdelt/SI: URLError
-  ! gdelt/HR: URLError
+  ! gdelt/GR: HTTPError
+  ! gdelt/BG: HTTPError
+  ! gdelt/NO: HTTPError
+  ! gdelt/SE: HTTPError
+  ! gdelt/LT: HTTPError
   ! gdelt/RS: HTTPError
   ! gdelt/world: HTTPError

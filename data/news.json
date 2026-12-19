@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T20:32:12+00:00",
+ "generated": "2026-12-19T05:15:33+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-18T20:32:12+00:00",
+   "date": "2026-12-19T05:15:33+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-18T20:32:12+00:00",
+   "date": "2026-12-19T05:15:33+00:00",
    "countries": []
   },
   {
@@ -83,7 +83,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE",
      "HU"
@@ -94,7 +94,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE"
     ]
@@ -104,7 +104,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE"
     ]
@@ -114,7 +114,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE",
      "SI"
@@ -125,7 +125,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE"
     ]
@@ -135,7 +135,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE"
     ]
@@ -145,7 +145,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_DSC_ebay.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE"
     ]
@@ -157,9 +157,19 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE",
+     "HU"
+    ]
+   },
+   {
+    "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
+    "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
+    "source": "dailykos.com",
+    "theme": "press",
+    "date": "2026-12-19T01:00:00+00:00",
+    "countries": [
      "HU"
     ]
    },
@@ -190,7 +200,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "DE",
      "SI"
@@ -203,7 +213,7 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "BE"
     ]
@@ -215,7 +225,7 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-18T20:32:12+00:00",
+    "date": "2026-12-19T05:15:33+00:00",
     "countries": [
      "FR"
     ]
@@ -305,11 +315,31 @@
   ],
   "IT": [
    {
+    "title": "World News : Call for safe passage of commercial ships",
+    "url": "https://www.gdnonline.com:443/Details/1416263",
+    "source": "gdnonline.com",
+    "theme": "press",
+    "date": "2026-12-19T01:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
     "title": "Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
     "source": "Commission européenne",
     "theme": "grid",
     "date": "2026-12-17T16:50:01+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "In The Mailbox : 12 . 15 . 26 ( Evening Edition ) : The Other McCain",
+    "url": "https://theothermccain.com/2026/12/16/in-the-mailbox-12-15-26-evening-edition/",
+    "source": "theothermccain.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
     "countries": [
      "IT"
     ]
@@ -335,6 +365,16 @@
     ]
    },
    {
+    "title": "Cognizant and Vodafone Business Announce Strategic Partnership to Drive united kingdom Enterprise Transformation",
+    "url": "https://www.prnewswire.com/news-releases/cognizant-and-vodafone-business-announce-strategic-partnership-to-drive-uk-enterprise-transformation-302969599.html",
+    "source": "prnewswire.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
     "title": "PM Modi hails",
     "url": "http://www.taiwansun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
     "source": "taiwansun.com",
@@ -353,36 +393,6 @@
     "countries": [
      "IT"
     ]
-   },
-   {
-    "title": "PM Modi hails",
-    "url": "http://www.brazilsun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
-    "source": "brazilsun.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "President Aliyev uses Miami G20 platform to outline Azerbaijan global energy ambitions",
-    "url": "https://www.azernews.az/analysis/269317.html",
-    "source": "azernews.az",
-    "theme": "press",
-    "date": "2026-12-16T07:30:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "Copenhagen Airport ordered to address working conditions for security staff",
-    "url": "https://cphpost.dk/2026-12-16/news/round-up/copenhagen-airport-ordered-to-address-working-conditions-for-security-staff/",
-    "source": "cphpost.dk",
-    "theme": "press",
-    "date": "2026-12-16T07:30:00+00:00",
-    "countries": [
-     "IT"
-    ]
    }
   ],
   "RS": [
@@ -397,95 +407,43 @@
     ]
    }
   ],
-  "ES": [
-   {
-    "title": "In The Mailbox : 12 . 15 . 26 ( Evening Edition ) : The Other McCain",
-    "url": "https://theothermccain.com/2026/12/16/in-the-mailbox-12-15-26-evening-edition/",
-    "source": "theothermccain.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Israel new government reverses some Netanyahu policies – NBC Bay Area",
-    "url": "https://www.nbcbayarea.com/news/national-international/israels-new-government-reverses-some-netanyahu-policies/4192410/",
-    "source": "nbcbayarea.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Cognizant and Vodafone Business Announce Strategic Partnership to Drive united kingdom Enterprise Transformation",
-    "url": "https://www.prnewswire.com/news-releases/cognizant-and-vodafone-business-announce-strategic-partnership-to-drive-uk-enterprise-transformation-302969599.html",
-    "source": "prnewswire.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence",
-    "url": "https://www.theobserver.ca/press-releases/globe-newswire/xoople-and-multiverse-computing-announce-strategic-partnership-to-advance-ai-powered-earth-intelligence/",
-    "source": "theobserver.ca",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Xoople and Multiverse Computing Announce Strategic Partnership to Advance AI Powered Earth Intelligence",
-    "url": "https://www.intelligencer.ca/press-releases/globe-newswire/xoople-and-multiverse-computing-announce-strategic-partnership-to-advance-ai-powered-earth-intelligence/",
-    "source": "intelligencer.ca",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Projected salary values prove Timberwolves have crushed the margins",
-    "url": "https://dunkingwithwolves.com/projected-salary-values-prove-timberwolves-have-crushed-the-margins",
-    "source": "dunkingwithwolves.com",
-    "theme": "press",
-    "date": "2026-12-16T21:15:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Extortion | Inside Trump plan to sell off Cuba oil , land",
-    "url": "https://www.spokesman.com/stories/2026/dec/14/extortion-inside-trumps-plan-to-sell-off-cubas-oil/",
-    "source": "spokesman.com",
-    "theme": "press",
-    "date": "2026-12-16T05:30:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Pentecost University Agape Campus graduates 59 students at 2026 congregation – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/16/pentecost-university-agape-campus-graduates-59-students-at-2026-congregation-23/",
-    "source": "ghanamma.com",
-    "theme": "press",
-    "date": "2026-12-16T05:30:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   }
-  ],
   "PL": [
+   {
+    "title": "TRAFO Center for Contemporarty Art in Szczecin presents Katarzyna G ? rna : You No Longer Have to Turn Off the Light",
+    "url": "https://artdaily.com/news/204212/TRAFO-Center-for-Contemporarty-Art-in-Szczecin-presents-Katarzyna-G-rna--You-No-Longer-Have-to-Turn-Off-the-Light",
+    "source": "artdaily.com",
+    "theme": "press",
+    "date": "2026-12-19T01:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Reina Sofía unveils 2027 programme featuring Marlene Dumas , Anne Truitt and Pacita Abad",
+    "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
+    "source": "artdaily.com",
+    "theme": "press",
+    "date": "2026-12-19T01:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
    {
     "title": "Inner Ear : The Best Central and Eastern European Music of 2026",
     "url": "https://thequietus.com/tq-charts/columns-of-the-year/inner-ear-the-best-central-and-eastern-european-music-of-2026/",
     "source": "thequietus.com",
     "theme": "press",
     "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Preliminary tax assessment for 2027 records more than three million logins in two weeks",
+    "url": "https://cphpost.dk/2026-12-16/news/round-up/preliminary-tax-assessment-for-2027-records-more-than-three-million-logins-in-two-weeks/",
+    "source": "cphpost.dk",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
     "countries": [
      "PL"
     ]
@@ -521,6 +479,28 @@
     ]
    }
   ],
+  "GR": [
+   {
+    "title": "Energy , geopolitics , and the transatlantic divergence",
+    "url": "https://wattsupwiththat.com/2026/12/16/energy-geopolitics-and-the-transatlantic-divergence/",
+    "source": "wattsupwiththat.com",
+    "theme": "press",
+    "date": "2026-12-17T10:00:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   },
+   {
+    "title": "End of the road for advance tax payments after 70 years : Relief of up to €1 . 1 billion a year until 2034 for 1 . 2 million professionals and businesses",
+    "url": "https://sofokleous10.gr/2026/12/16/end-of-the-road-for-advance-tax-payments-after-70-years-relief-of-up-to-e1-1-billion-a-year-until-2034-for-1-2-million-professionals-and-businesses/",
+    "source": "sofokleous10.gr",
+    "theme": "press",
+    "date": "2026-12-16T07:30:00+00:00",
+    "countries": [
+     "GR"
+    ]
+   }
+  ],
   "NO": [
    {
     "title": "Norway Central Bank Holds Key Interest Rate , Keeps Options Open for Further Hikes",
@@ -544,6 +524,16 @@
    }
   ],
   "SE": [
+   {
+    "title": "LISTEN : No Tear Rain Keeps Falling ( From My Eyes ) Channels 60s and 70s Power Pop and Glam Rock",
+    "url": "https://glidemagazine.com/334031/listen-no-tears-rain-keeps-falling-from-my-eyes-channels-60s-and-70s-power-pop-and-glam-rock/",
+    "source": "glidemagazine.com",
+    "theme": "press",
+    "date": "2026-12-19T01:00:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
    {
     "title": "Renewable energy news : Centrus Energy , Huawei , Guangzhou Baiyun , Vaja , Strovtag , Nordic Solar",
     "url": "https://greentechlead.com/energy-news/renewable-energy-news-centrus-energy-huawei-guangzhou-baiyun-vaja-strovtag-nordic-solar-57105",
@@ -574,68 +564,6 @@
     "date": "2026-12-16T05:30:00+00:00",
     "countries": [
      "DK"
-    ]
-   }
-  ],
-  "FI": [
-   {
-    "title": "Sauna bathing has positive effects on lipid metabolism",
-    "url": "https://www.theobserver.ca/press-releases/globe-newswire/sauna-bathing-has-positive-effects-on-lipid-metabolism/",
-    "source": "theobserver.ca",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
-    "url": "http://www.nigeriasun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
-    "source": "nigeriasun.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
-    "url": "http://www.argentinastar.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
-    "source": "argentinastar.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
-    "url": "http://www.brazilsun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
-    "source": "brazilsun.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
-    "url": "http://www.londonmercury.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
-    "source": "londonmercury.com",
-    "theme": "press",
-    "date": "2026-12-17T10:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "India sees focus on tech , energy in U . S . ties after concluding trade deal talks",
-    "url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
-    "source": "thehindu.com",
-    "theme": "press",
-    "date": "2026-12-16T05:30:00+00:00",
-    "countries": [
-     "FI"
     ]
    }
   ]
@@ -706,11 +634,10 @@
   "gdelt/IE: HTTPError",
   "gdelt/CH: HTTPError",
   "gdelt/AT: HTTPError",
-  "gdelt/GR: HTTPError",
-  "gdelt/BG: HTTPError",
+  "gdelt/ES: HTTPError",
+  "gdelt/SK: HTTPError",
+  "gdelt/FI: HTTPError",
   "gdelt/EE: HTTPError",
-  "gdelt/LV: HTTPError",
-  "gdelt/LT: HTTPError",
   "gdelt/HR: HTTPError",
   "gdelt/RS: HTTPError",
   "gdelt/world: HTTPError"

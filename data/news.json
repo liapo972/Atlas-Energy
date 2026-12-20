@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T20:06:17+00:00",
+ "generated": "2026-12-20T23:35:33+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-20T20:06:17+00:00",
+   "date": "2026-12-20T23:35:33+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-20T20:06:17+00:00",
+   "date": "2026-12-20T23:35:33+00:00",
    "countries": []
   },
   {
@@ -83,7 +83,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE",
      "HU"
@@ -94,7 +94,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE"
     ]
@@ -104,7 +104,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE"
     ]
@@ -114,7 +114,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE",
      "SI"
@@ -125,7 +125,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE"
     ]
@@ -135,7 +135,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-e-control-fines-managing-director-balancing-service-provider-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE"
     ]
@@ -145,7 +145,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_DSC_ebay.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE"
     ]
@@ -157,9 +157,19 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE",
+     "HU"
+    ]
+   },
+   {
+    "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
+    "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
+    "source": "dailykos.com",
+    "theme": "press",
+    "date": "2026-12-19T01:00:00+00:00",
+    "countries": [
      "HU"
     ]
    }
@@ -170,7 +180,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "DE",
      "SI"
@@ -183,7 +193,7 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "BE"
     ]
@@ -195,143 +205,23 @@
     "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-20T20:06:17+00:00",
+    "date": "2026-12-20T23:35:33+00:00",
     "countries": [
      "FR"
     ]
    },
    {
-    "title": "JK Tyre big ₹6 , 000 crore bet : Production capacity to rise 25 % as EV and export plans take shape",
-    "url": "https://www.livemint.com/companies/news/jk-tyres-big-rs-6-000-crore-bet-production-capacity-to-rise-25-per-cent-as-ev-and-export-plans-take-shape-11797780456562.html",
-    "source": "livemint.com",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-    "url": "http://www.dailyadvance.com/news/national/jordan-executes-9-including-3-convicted-in-church-attack-and-other-mideast-news/article_27472910-801d-5663-aa28-a26172755fb4.html",
-    "source": "dailyadvance.com",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Jordan executes 9 , including 3 convicted in church attack , and other Mideast news",
-    "url": "https://www.wral.com/news/ap/0efe5-jordan-executes-3-convicted-in-church-attack-and-other-mideast-news/",
-    "source": "wral.com",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Drum - Tidbit - Post Courier",
-    "url": "https://www.postcourier.com.pg/drum21-12-26/",
-    "source": "postcourier.com.pg",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
-    "url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
-    "source": "niagarafallsreview.ca",
-    "theme": "press",
-    "date": "2026-12-20T12:15:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "French singer William Sheller , who blended pop and classical music , dies at 80 – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/19/french-singer-william-sheller-who-blended-pop-and-classical-music-dies-at-80-23/",
-    "source": "ghanamma.com",
-    "theme": "press",
-    "date": "2026-12-19T08:30:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Dulwich Picture Gallery will present the first united kingdom museum exhibition dedicated to Jacqueline Marval",
-    "url": "https://artdaily.com/news/204221/Dulwich-Picture-Gallery-will-present-the-first-UK-museum-exhibition-dedicated-to-Jacqueline-Marval",
-    "source": "artdaily.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
+    "title": "Plans décennaux de développement du réseau de NaTran 2026-2035",
+    "url": "https://www.natrangroupe.com/medias/actualites/plans-decennaux-developpement-du-reseau-natran-2026-2035",
+    "source": "GRTgaz",
+    "theme": "grid",
+    "date": "2026-12-14T09:25:50+00:00",
     "countries": [
      "FR"
     ]
    }
   ],
   "GB": [
-   {
-    "title": "UK bank holiday change as extra day added with Boxing Day moved",
-    "url": "https://www.birminghammail.co.uk/news/uk-news/uk-bank-holiday-change-extra-35076389",
-    "source": "birminghammail.co.uk",
-    "theme": "press",
-    "date": "2026-12-19T08:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Aussies urged not to panic buy amid cyber crisis",
-    "url": "https://www.odt.co.nz/news/world/aussies-urged-not-to-panic-buy-amid-cyber-crisis-uqy2y70b",
-    "source": "odt.co.nz",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Pick up the phone says man whose Christmas call to Samaritans saved his life",
-    "url": "https://www.aol.co.uk/articles/pick-phone-says-man-whose-000100000.html",
-    "source": "aol.co.uk",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Ranulph Fiennes relatives all massively relieved by court ruling",
-    "url": "https://www.thewestmorlandgazette.co.uk/news/national/26831902.ranulph-fiennes-relatives-all-massively-relieved-court-ruling/",
-    "source": "thewestmorlandgazette.co.uk",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Argentina advances sovereignty bill over disputed islands , but critics warn of political crackdown",
-    "url": "http://www.theuknews.com/news/279512037/argentina-advances-sovereignty-bill-over-disputed-islands-but-critics-warn-of-political-crackdown",
-    "source": "theuknews.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "title": "Atlantic . Net CEO : 10 Tech Predictions That Will Shape AI , Cybersecurity and Infrastructure in 2027",
-    "url": "https://www.prnewswire.com/news-releases/atlanticnet-ceo-10-tech-predictions-that-will-shape-ai-cybersecurity-and-infrastructure-in-2027-302972104.html",
-    "source": "prnewswire.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   },
    {
     "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
@@ -351,19 +241,69 @@
     "countries": [
      "GB"
     ]
+   },
+   {
+    "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-17T15:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-17T12:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+    "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-17T12:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Monetary Policy Committee dates for 2028",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-17T12:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Index-linked Treasury Stock",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-16T14:30:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "title": "Announcement of the publication of the Governor's interview transcript",
+    "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-16T10:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
    }
   ],
   "IT": [
-   {
-    "title": "Autotorino reaches almost 3 billion in revenues and is looking for 167 people in Italy : which profiles are needed in 2027",
-    "url": "https://www.thevermilion.com/autotorino-reaches-almost-3-billion-in-revenues-and-is-looking-for-167-people-in-italy-which-profiles-are-needed-in-2027/article_24119/",
-    "source": "thevermilion.com",
-    "theme": "press",
-    "date": "2026-12-20T12:15:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
    {
     "title": "Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
@@ -375,133 +315,25 @@
     ]
    }
   ],
-  "IE": [
+  "NO": [
    {
-    "title": "First look at BBC Lynley series two , set in Norfolk",
-    "url": "https://www.edp24.co.uk/news/26833456.first-look-bbcs-lynley-series-two-set-norfolk/",
-    "source": "edp24.co.uk",
+    "title": "Drum - Tidbit - Post Courier",
+    "url": "https://www.postcourier.com.pg/drum21-12-26/",
+    "source": "postcourier.com.pg",
     "theme": "press",
     "date": "2026-12-20T17:45:00+00:00",
     "countries": [
-     "IE"
+     "NO"
     ]
    },
    {
-    "title": "Eamonn Holme girlfriend Katie Alexander heads out on coffee run as it revealed late TV star had secretly proposed and was planning on giving her the perfect ring",
-    "url": "https://www.dailymail.com/tvshowbiz/article-16383825/Eamonn-Holmes-girlfriend-Katie-Alexander-coffee-run-secretly-proposed-perfect-ring.html",
-    "source": "dailymail.com",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "From hedge school painting to 1798 : Kunstverein Aughrim unveils 2027 exhibitions",
-    "url": "https://artdaily.com/news/204217/From-hedge-school-painting-to-1798--Kunstverein-Aughrim-unveils-2027-exhibitions",
-    "source": "artdaily.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Ranulph Fiennes relatives all massively relieved by court ruling",
-    "url": "https://www.theargus.co.uk/news/national/26831902.ranulph-fiennes-relatives-all-massively-relieved-court-ruling/",
-    "source": "theargus.co.uk",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   }
-  ],
-  "CH": [
-   {
-    "title": "A look back at 26 years of Swissinfo reporting in Japanese",
-    "url": "https://www.swissinfo.ch/eng/various/a-look-back-at-26-years-of-swissinfos-reporting-in-japanese/92552505",
-    "source": "swissinfo.ch",
+    "title": "Non - U . S . exports soar as Canada works to diversify its global trade tries",
+    "url": "https://www.niagarafallsreview.ca/business/non-u-s-exports-soar-as-canada-works-to-diversify-its-global-trade-tries/article_002124d2-596e-5da4-86b3-cd93591f980e.html",
+    "source": "niagarafallsreview.ca",
     "theme": "press",
     "date": "2026-12-20T12:15:00+00:00",
     "countries": [
-     "CH"
-    ]
-   },
-   {
-    "title": "Hearts have free hit at Ibrox as future Blooms and short - termism saps Old Firm",
-    "url": "https://www.aol.co.uk/articles/hearts-free-hit-ibrox-future-080031000.html",
-    "source": "aol.co.uk",
-    "theme": "press",
-    "date": "2026-12-19T08:30:00+00:00",
-    "countries": [
-     "CH"
-    ]
-   }
-  ],
-  "AT": [
-   {
-    "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
-    "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
-    "source": "dailykos.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   },
-   {
-    "title": "EQS - Adhoc : Steyr Motors AG : Information on the ongoing public tender offer by SMOT Acquisition GmbH",
-    "url": "https://www.ots.at/presseaussendung/EQS_20261218_EQS0012/eqs-adhoc-steyr-motors-ag-information-on-the-ongoing-public-tender-offer-by-smot-acquisition-gmbh",
-    "source": "ots.at",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   }
-  ],
-  "ES": [
-   {
-    "title": "Senate Passes Massive Farm Bill in Year - End Rush",
-    "url": "https://www.thefiscaltimes.com:443/newsletter/20261218-Senate-Passes-Massive-Farm-Bill-Year-End-Rush",
-    "source": "thefiscaltimes.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   },
-   {
-    "title": "Reina Sofía unveils 2027 programme featuring Marlene Dumas , Anne Truitt and Pacita Abad",
-    "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
-    "source": "artdaily.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "ES"
-    ]
-   }
-  ],
-  "PL": [
-   {
-    "title": "Letters to the Editor - Tribune Chronicle",
-    "url": "https://www.tribtoday.com/opinion/letters-to-the-editor/2026/12/letters-to-the-editor-49/",
-    "source": "tribtoday.com",
-    "theme": "press",
-    "date": "2026-12-19T08:30:00+00:00",
-    "countries": [
-     "PL"
-    ]
-   },
-   {
-    "title": "TRAFO Center for Contemporarty Art in Szczecin presents Katarzyna G ? rna : You No Longer Have to Turn Off the Light",
-    "url": "https://artdaily.com/news/204212/TRAFO-Center-for-Contemporarty-Art-in-Szczecin-presents-Katarzyna-G-rna--You-No-Longer-Have-to-Turn-Off-the-Light",
-    "source": "artdaily.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "PL"
+     "NO"
     ]
    }
   ],
@@ -514,6 +346,18 @@
     "date": "2026-12-19T01:00:00+00:00",
     "countries": [
      "SE"
+    ]
+   }
+  ],
+  "FI": [
+   {
+    "title": "Reina Sofía unveils 2027 programme featuring Marlene Dumas , Anne Truitt and Pacita Abad",
+    "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
+    "source": "artdaily.com",
+    "theme": "press",
+    "date": "2026-12-19T01:00:00+00:00",
+    "countries": [
+     "FI"
     ]
    }
   ]
@@ -576,14 +420,22 @@
   }
  },
  "errors": [
+  "gdelt/FR: HTTPError",
+  "gdelt/DE: HTTPError",
+  "gdelt/NL: HTTPError",
+  "gdelt/BE: HTTPError",
+  "gdelt/GB: HTTPError",
+  "gdelt/IE: HTTPError",
+  "gdelt/CH: HTTPError",
+  "gdelt/AT: HTTPError",
+  "gdelt/ES: HTTPError",
+  "gdelt/PT: HTTPError",
+  "gdelt/IT: HTTPError",
+  "gdelt/PL: HTTPError",
   "gdelt/CZ: HTTPError",
   "gdelt/SK: HTTPError",
-  "gdelt/RO: HTTPError",
   "gdelt/GR: HTTPError",
-  "gdelt/NO: HTTPError",
   "gdelt/DK: HTTPError",
-  "gdelt/FI: HTTPError",
-  "gdelt/EE: HTTPError",
   "gdelt/LV: HTTPError",
   "gdelt/LT: HTTPError",
   "gdelt/SI: HTTPError",

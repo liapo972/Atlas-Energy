@@ -13,18 +13,25 @@ Flux RSS : 11 sources
 Requetes GDELT pays : 28
 
 --- Resultat ---
-  fil monde   : 25 titres
-  pays servis : 18 / 28
-  duree       : 144s
+  fil monde   : 8 titres
+  pays servis : 16 / 28
+  duree       : 118s
 
---- 10 avertissements ---
-  ! gdelt/CH: HTTPError
+--- 17 avertissements ---
   ! gdelt/AT: HTTPError
-  ! gdelt/RO: TimeoutError
+  ! gdelt/ES: HTTPError
+  ! gdelt/PT: HTTPError
+  ! gdelt/IT: HTTPError
+  ! gdelt/CZ: HTTPError
+  ! gdelt/SK: HTTPError
+  ! gdelt/HU: HTTPError
+  ! gdelt/GR: HTTPError
   ! gdelt/BG: HTTPError
   ! gdelt/NO: HTTPError
-  ! gdelt/EE: HTTPError
+  ! gdelt/SE: HTTPError
+  ! gdelt/FI: HTTPError
   ! gdelt/LT: HTTPError
   ! gdelt/SI: HTTPError
   ! gdelt/HR: HTTPError
   ! gdelt/RS: HTTPError
+  ! gdelt/world: URLError

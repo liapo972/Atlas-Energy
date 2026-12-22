@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:55:42+00:00",
+ "generated": "2026-12-22T02:09:41+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -7,30 +7,6 @@
    "source": "ENTSO-E",
    "theme": "grid",
    "date": "2027-05-24T12:00:33+00:00",
-   "countries": []
-  },
-  {
-   "title": "ACER monitoring finds progress in Regional Coordination Centres’ tasks but challenges remain",
-   "url": "https://www.acer.europa.eu/news/acer-monitoring-finds-progress-regional-coordination-centres-tasks-challenges-remain",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-21T17:55:42+00:00",
-   "countries": []
-  },
-  {
-   "title": "Getting authorised to report REMIT data: new guidance for inside information platforms and reporting mechanisms",
-   "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-21T17:55:42+00:00",
-   "countries": []
-  },
-  {
-   "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
-   "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-21T17:55:42+00:00",
    "countries": []
   },
   {
@@ -64,6 +40,30 @@
    "theme": "grid",
    "date": "2026-12-20T23:00:00+00:00",
    "countries": []
+  },
+  {
+   "title": "Joint Statement by HR/VP Kallas and Commissioners Suica and Lahbib on latest executions in Jordan",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-20T09:51:15+00:00",
+   "countries": []
+  },
+  {
+   "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-18T09:59:05+00:00",
+   "countries": []
+  },
+  {
+   "title": "ECB wage tracker at 2.7% in 2027",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+   "source": "BCE",
+   "theme": "policy",
+   "date": "2026-12-18T09:00:00+00:00",
+   "countries": []
   }
  ],
  "countries": {
@@ -79,63 +79,11 @@
     ]
    },
    {
-    "title": "REMIT breach: Hungarian regulator fines Sinergy for manipulating the electricity market",
-    "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
-    "countries": [
-     "DE",
-     "HU"
-    ]
-   },
-   {
-    "title": "ACER amends the methodology for EU electricity market coupling algorithms",
-    "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "ACER amends the harmonised allocation rules and requirements for the single allocation platform",
-    "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
-    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
-    "countries": [
-     "DE",
-     "SI"
-    ]
-   },
-   {
-    "title": "ACER to consult on amendments to the electricity day-ahead capacity calculation methodology for Central Europe",
-    "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
     "title": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_DSC.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
+    "date": "2026-12-22T02:09:41+00:00",
     "countries": [
      "DE"
     ]
@@ -145,73 +93,123 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_Eisenbahn.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
+    "date": "2026-12-22T02:09:41+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Termine für Amateurfunkprüfungen (Stand 21. Dezember 2026)",
+    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-22T02:09:41+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_DSC_ebay.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-22T02:09:41+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-22T02:09:41+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261217_V48.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-22T02:09:41+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-22T02:09:41+00:00",
     "countries": [
      "DE"
     ]
    }
   ],
-  "HU": [
+  "RS": [
    {
-    "title": "REMIT breach: Hungarian regulator fines Sinergy for manipulating the electricity market",
-    "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
+    "title": "Analysis : 7 Times Ukraine Shattered Putin Narrative in 2026",
+    "url": "https://www.kyivpost.com/analysis/93605",
+    "source": "kyivpost.com",
+    "theme": "press",
+    "date": "2026-12-22T01:15:00+00:00",
     "countries": [
-     "DE",
-     "HU"
-    ]
-   }
-  ],
-  "SI": [
-   {
-    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
-    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
-    "countries": [
-     "DE",
-     "SI"
-    ]
-   }
-  ],
-  "BE": [
-   {
-    "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
-    "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
-    "countries": [
-     "BE"
-    ]
-   }
-  ],
-  "FR": [
-   {
-    "title": "New REMIT reporting guidance and algorithmic trading feature in ACER’s latest REMIT Quarterly",
-    "url": "https://www.acer.europa.eu/news/new-remit-reporting-guidance-and-algorithmic-trading-feature-acers-latest-remit-quarterly",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-21T17:55:42+00:00",
-    "countries": [
-     "FR"
+     "RS"
     ]
    },
    {
-    "title": "Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-20T23:00:00+00:00",
+    "title": "Romania faces full spectrum of Russian hybrid warfare as drone attacks intensify",
+    "url": "https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/",
+    "source": "abc17news.com",
+    "theme": "press",
+    "date": "2026-12-21T23:15:00+00:00",
     "countries": [
-     "FR"
+     "RS"
     ]
-   }
-  ],
-  "RS": [
+   },
+   {
+    "title": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
+    "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+    "source": "foreignpolicy.com",
+    "theme": "press",
+    "date": "2026-12-21T23:15:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "Putin Novichok spook unit in frame for Serbia explosives factory blast that killed 17 and injured 1 , 700",
+    "url": "https://www.mirror.co.uk/news/world-news/russia-gru-moscow-ukraine-serbia-37998894",
+    "source": "mirror.co.uk",
+    "theme": "press",
+    "date": "2026-12-21T13:15:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+    "url": "https://www.2news.com/news/world/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people/article_992aad6b-d3bc-5843-996f-4356275ac4af.html",
+    "source": "2news.com",
+    "theme": "press",
+    "date": "2026-12-21T13:15:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+    "url": "https://www.clickorlando.com/news/world/2026/12/21/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people/",
+    "source": "clickorlando.com",
+    "theme": "press",
+    "date": "2026-12-21T13:15:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
    {
     "title": "President von der Leyen visits Serbia to express solidarity following the devastating explosion in Barič.",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890",
@@ -221,6 +219,18 @@
     "countries": [
      "DE",
      "RS"
+    ]
+   }
+  ],
+  "FR": [
+   {
+    "title": "Commission clears €3 billion French compensation for La Poste's three public service missions under State aid rules",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2881",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-20T23:00:00+00:00",
+    "countries": [
+     "FR"
     ]
    }
   ],
@@ -306,152 +316,33 @@
     ]
    }
   ],
-  "IE": [
+  "GR": [
    {
-    "title": "India and EU deepen research ties with Horizon Europe deal",
-    "url": "https://thepienews.com/india-and-eu-deepen-research-ties-with-horizon-europe-deal/",
-    "source": "thepienews.com",
+    "title": "Worthplaying | Tomb Raider : Legacy Of Atlanti Details Its The Narrative Layer And Catalyst Connection",
+    "url": "https://worthplaying.com/article/2026/12/21/news/151702-tomb-raider-legacy-of-atlantis-details-its-the-narrative-layer-and-catalyst-connection-trailer/",
+    "source": "worthplaying.com",
     "theme": "press",
-    "date": "2026-12-21T13:15:00+00:00",
+    "date": "2026-12-21T23:15:00+00:00",
     "countries": [
-     "IE"
+     "GR"
     ]
    },
    {
-    "title": "First look at BBC Lynley series two , set in Norfolk",
-    "url": "https://www.edp24.co.uk/news/26833456.first-look-bbcs-lynley-series-two-set-norfolk/",
-    "source": "edp24.co.uk",
+    "title": "The antifa terrorism threat the Trump administration describes does not exist",
+    "url": "https://www.mesabitribune.com/around_the_web/news/the-antifa-terrorism-threat-the-trump-administration-describes-does-not-exist/article_c9e31808-791d-5601-b4d1-c11cfec75048.html",
+    "source": "mesabitribune.com",
     "theme": "press",
     "date": "2026-12-20T17:45:00+00:00",
     "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Eamonn Holme girlfriend Katie Alexander heads out on coffee run as it revealed late TV star had secretly proposed and was planning on giving her the perfect ring",
-    "url": "https://www.dailymail.com/tvshowbiz/article-16383825/Eamonn-Holmes-girlfriend-Katie-Alexander-coffee-run-secretly-proposed-perfect-ring.html",
-    "source": "dailymail.com",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Ian Somerhalder desperate attempt to save his marriage to Nikki Reed : Insiders reveal brutal details of rough patch ... and the simmering tension with his ex",
-    "url": "https://www.dailymail.com/tvshowbiz/article-16360199/Ian-Somerhalder-Nikki-Reed-marriage-nina-dobrev.html",
-    "source": "dailymail.com",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "The New York Times hardcover bestseller list , week ended Dec . 5",
-    "url": "https://www.dailypress.com/2026/12/20/the-new-york-times-hardcover-bestseller-list-week-ended-dec-5/",
-    "source": "dailypress.com",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Drum - Tidbit - Post Courier",
-    "url": "https://www.postcourier.com.pg/drum21-12-26/",
-    "source": "postcourier.com.pg",
-    "theme": "press",
-    "date": "2026-12-20T17:45:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "Your essential guide to buying an electric car in 2027",
-    "url": "https://www.rte.ie/brainstorm/2026/1218/1602700-electric-cars-ireland-2027-prices-range-battery-size/",
-    "source": "rte.ie",
-    "theme": "press",
-    "date": "2026-12-20T12:15:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   },
-   {
-    "title": "UK bank holiday change as extra day added with Boxing Day moved",
-    "url": "https://www.birminghammail.co.uk/news/uk-news/uk-bank-holiday-change-extra-35076389",
-    "source": "birminghammail.co.uk",
-    "theme": "press",
-    "date": "2026-12-19T08:30:00+00:00",
-    "countries": [
-     "IE"
-    ]
-   }
-  ],
-  "AT": [
-   {
-    "title": "Evening Shade Resistance Rising Friday , December 18 , 2026",
-    "url": "https://www.dailykos.com/stories/2026/12/18/800141757/community/evening-shade-resistance-rising-friday-december-18-2026/",
-    "source": "dailykos.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   },
-   {
-    "title": "EQS - Adhoc : Steyr Motors AG : Information on the ongoing public tender offer by SMOT Acquisition GmbH",
-    "url": "https://www.ots.at/presseaussendung/EQS_20261218_EQS0012/eqs-adhoc-steyr-motors-ag-information-on-the-ongoing-public-tender-offer-by-smot-acquisition-gmbh",
-    "source": "ots.at",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "AT"
-    ]
-   }
-  ],
-  "RO": [
-   {
-    "title": "21 Indian seafarers safe after Iraq drone attack ; 19 safe after Red Sea tanker hit : Sonowal",
-    "url": "http://www.arabherald.com/news/279515808/21-indian-seafarers-safe-after-iraq-drone-attack-19-safe-after-red-sea-tanker-hit-sonowal",
-    "source": "arabherald.com",
-    "theme": "press",
-    "date": "2026-12-21T06:15:00+00:00",
-    "countries": [
-     "RO"
-    ]
-   }
-  ],
-  "SE": [
-   {
-    "title": "LISTEN : No Tear Rain Keeps Falling ( From My Eyes ) Channels 60s and 70s Power Pop and Glam Rock",
-    "url": "https://glidemagazine.com/334031/listen-no-tears-rain-keeps-falling-from-my-eyes-channels-60s-and-70s-power-pop-and-glam-rock/",
-    "source": "glidemagazine.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "SE"
-    ]
-   }
-  ],
-  "FI": [
-   {
-    "title": "Reina Sofía unveils 2027 programme featuring Marlene Dumas , Anne Truitt and Pacita Abad",
-    "url": "https://artdaily.com/news/204206/Reina-Sof-a-unveils-2027-programme-featuring-Marlene-Dumas--Anne-Truitt-and-Pacita-Abad",
-    "source": "artdaily.com",
-    "theme": "press",
-    "date": "2026-12-19T01:00:00+00:00",
-    "countries": [
-     "FI"
+     "GR"
     ]
    }
   ]
  },
  "feed_status": {
   "ACER": {
-   "ok": true,
-   "url": "https://www.acer.europa.eu/rss.xml",
-   "items": 10
+   "ok": false,
+   "tried": "https://www.acer.europa.eu/rss.xml -> URLError"
   },
   "ENTSOG": {
    "ok": true,
@@ -505,28 +396,32 @@
   }
  },
  "errors": [
+  "ACER: https://www.acer.europa.eu/rss.xml -> URLError",
   "gdelt/FR: HTTPError",
   "gdelt/DE: HTTPError",
   "gdelt/NL: HTTPError",
   "gdelt/BE: HTTPError",
   "gdelt/GB: HTTPError",
+  "gdelt/IE: HTTPError",
   "gdelt/CH: HTTPError",
+  "gdelt/AT: HTTPError",
   "gdelt/ES: HTTPError",
-  "gdelt/PT: HTTPError",
-  "gdelt/IT: HTTPError",
-  "gdelt/PL: HTTPError",
-  "gdelt/CZ: HTTPError",
-  "gdelt/SK: HTTPError",
-  "gdelt/HU: HTTPError",
-  "gdelt/GR: HTTPError",
+  "gdelt/PT: URLError",
+  "gdelt/IT: URLError",
+  "gdelt/PL: URLError",
+  "gdelt/CZ: URLError",
+  "gdelt/SK: URLError",
+  "gdelt/HU: URLError",
+  "gdelt/RO: URLError",
   "gdelt/BG: HTTPError",
   "gdelt/NO: HTTPError",
+  "gdelt/SE: HTTPError",
   "gdelt/DK: HTTPError",
+  "gdelt/FI: HTTPError",
   "gdelt/EE: HTTPError",
   "gdelt/LV: HTTPError",
+  "gdelt/LT: HTTPError",
   "gdelt/SI: HTTPError",
-  "gdelt/HR: HTTPError",
-  "gdelt/RS: HTTPError",
   "gdelt/world: HTTPError"
  ]
 }

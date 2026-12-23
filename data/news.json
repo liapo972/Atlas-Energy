@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:29:59+00:00",
+ "generated": "2026-12-23T19:00:32+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -7,30 +7,6 @@
    "source": "ENTSO-E",
    "theme": "grid",
    "date": "2027-05-24T12:00:33+00:00",
-   "countries": []
-  },
-  {
-   "title": "ACER monitoring finds progress in Regional Coordination Centres’ tasks but challenges remain",
-   "url": "https://www.acer.europa.eu/news/acer-monitoring-finds-progress-regional-coordination-centres-tasks-challenges-remain",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-23T11:29:59+00:00",
-   "countries": []
-  },
-  {
-   "title": "Getting authorised to report REMIT data: new guidance for inside information platforms and reporting mechanisms",
-   "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-23T11:29:59+00:00",
-   "countries": []
-  },
-  {
-   "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
-   "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
-   "source": "ACER",
-   "theme": "grid",
-   "date": "2026-12-23T11:29:59+00:00",
    "countries": []
   },
   {
@@ -64,6 +40,30 @@
    "theme": "grid",
    "date": "2026-12-23T09:24:33+00:00",
    "countries": []
+  },
+  {
+   "title": "Factsheet: A safe, fair and sovereign digital Europe",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2916",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-23T09:23:43+00:00",
+   "countries": []
+  },
+  {
+   "title": "Factsheet: EU support to European farmers",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2915",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-23T09:22:08+00:00",
+   "countries": []
+  },
+  {
+   "title": "Read-out from delegation trip to Israel*",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-23T06:56:12+00:00",
+   "countries": []
   }
  ],
  "countries": {
@@ -79,135 +79,79 @@
     ]
    },
    {
-    "title": "ACER updates electricity rules for intraday capacity calculation in the Core region",
-    "url": "https://www.acer.europa.eu/news/acer-updates-electricity-rules-intraday-capacity-calculation-core-region",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "REMIT breach: Hungarian regulator fines Sinergy for manipulating the electricity market",
-    "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
-    "countries": [
-     "DE",
-     "HU"
-    ]
-   },
-   {
-    "title": "ACER amends the methodology for EU electricity market coupling algorithms",
-    "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "ACER amends the harmonised allocation rules and requirements for the single allocation platform",
-    "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
-    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
-    "countries": [
-     "DE",
-     "SI"
-    ]
-   },
-   {
-    "title": "ACER to consult on amendments to the electricity day-ahead capacity calculation methodology for Central Europe",
-    "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
-    "source": "ACER",
-    "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
     "title": "Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest",
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
+    "date": "2026-12-23T19:00:32+00:00",
     "countries": [
      "DE"
     ]
-   }
-  ],
-  "HU": [
+   },
    {
-    "title": "REMIT breach: Hungarian regulator fines Sinergy for manipulating the electricity market",
-    "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
-    "source": "ACER",
+    "title": "Ausschreibung Solaranlagen erstes Segment: Gebotstermin 1. Dezember 2026",
+    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen1/01122026/artikel.html",
+    "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
+    "date": "2026-12-23T19:00:32+00:00",
     "countries": [
-     "DE",
-     "HU"
+     "DE"
     ]
    },
    {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-    "source": "Commission européenne",
+    "title": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_DSC_twitch.html",
+    "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-23T09:53:25+00:00",
+    "date": "2026-12-23T19:00:32+00:00",
     "countries": [
-     "DE",
-     "NL",
-     "PL",
-     "HU",
-     "GR",
-     "BG",
-     "HR"
+     "DE"
     ]
-   }
-  ],
-  "SI": [
+   },
    {
-    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
-    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
-    "source": "ACER",
+    "title": "Hohes Wettbewerbsniveau bei der Ausschreibung für PV-Freiflächenanlagen zum Gebotstermin 1. Dezember 2026",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_Solar.html",
+    "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
+    "date": "2026-12-23T19:00:32+00:00",
     "countries": [
-     "DE",
-     "SI"
+     "DE"
     ]
-   }
-  ],
-  "BE": [
+   },
    {
-    "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
-    "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
-    "source": "ACER",
+    "title": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_DSC.html",
+    "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-23T11:29:59+00:00",
+    "date": "2026-12-23T19:00:32+00:00",
     "countries": [
-     "BE"
+     "DE"
+    ]
+   },
+   {
+    "title": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
+    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_Eisenbahn.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-23T19:00:32+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "Termine für Amateurfunkprüfungen (Stand 21. Dezember 2026)",
+    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/_DL/Pruefungstermine.html",
+    "source": "Bundesnetzagentur",
+    "theme": "grid",
+    "date": "2026-12-23T19:00:32+00:00",
+    "countries": [
+     "DE"
     ]
    }
   ],
   "NL": [
    {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU",
+    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
     "source": "Commission européenne",
     "theme": "grid",
@@ -225,7 +169,95 @@
   ],
   "PL": [
    {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU",
+    "title": "Fighter jets shoot down suspected drone flying over Finland airspace",
+    "url": "https://www.london-now.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
+    "source": "london-now.co.uk",
+    "theme": "press",
+    "date": "2026-12-23T14:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Fighter jets shoot down suspected drone flying over Finland airspace",
+    "url": "https://www.ealingtimes.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
+    "source": "ealingtimes.co.uk",
+    "theme": "press",
+    "date": "2026-12-23T14:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-23T09:53:25+00:00",
+    "countries": [
+     "DE",
+     "NL",
+     "PL",
+     "HU",
+     "GR",
+     "BG",
+     "HR"
+    ]
+   },
+   {
+    "title": "NYT Centrist Dreams , The Blue Grand Opening and Why Not Sovereign Wealth Funds ?",
+    "url": "https://www.dailykos.com/stories/2026/12/22/800145403/community/nyt-centrist-dreams-the-blue-grand-opening-and-why-not-sovereign-wealth-funds-2/",
+    "source": "dailykos.com",
+    "theme": "press",
+    "date": "2026-12-22T18:15:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Our favorite shows of 2026 - Criticism",
+    "url": "https://www.e-flux.com/criticism/6782511/our-favorite-shows-of-2026",
+    "source": "e-flux.com",
+    "theme": "press",
+    "date": "2026-12-22T06:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "EU Approaches Christmas With Half - Empty Gas Reserves - GIE",
+    "url": "https://sputnikglobe.com/20261222/eu-approaches-christmas-with-half-empty-gas-reserves---gie-1125284736.html",
+    "source": "sputnikglobe.com",
+    "theme": "press",
+    "date": "2026-12-22T06:30:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Moab Rotarians deliver Christmas aid to Ukraine villages",
+    "url": "https://moabsunnews.com/2026/12/21/moab-rotary-ukraine-convoy-getz-fryer/",
+    "source": "moabsunnews.com",
+    "theme": "press",
+    "date": "2026-12-22T04:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
+    "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
+    "source": "foreignpolicy.com",
+    "theme": "press",
+    "date": "2026-12-21T23:15:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   }
+  ],
+  "HU": [
+   {
+    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
     "source": "Commission européenne",
     "theme": "grid",
@@ -243,7 +275,7 @@
   ],
   "GR": [
    {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU",
+    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
     "source": "Commission européenne",
     "theme": "grid",
@@ -261,7 +293,7 @@
   ],
   "BG": [
    {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU",
+    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
     "source": "Commission européenne",
     "theme": "grid",
@@ -279,7 +311,7 @@
   ],
   "HR": [
    {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU",
+    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
     "source": "Commission européenne",
     "theme": "grid",
@@ -296,6 +328,16 @@
    }
   ],
   "GB": [
+   {
+    "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+    "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+    "source": "Bank of England",
+    "theme": "policy",
+    "date": "2026-12-23T14:00:00+00:00",
+    "countries": [
+     "GB"
+    ]
+   },
    {
     "title": "Bank of England statement: Persia International Bank Plc",
     "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
@@ -365,205 +407,103 @@
     "countries": [
      "GB"
     ]
-   },
-   {
-    "title": "Index-linked Treasury Stock",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-16T14:30:00+00:00",
-    "countries": [
-     "GB"
-    ]
    }
   ],
   "FR": [
    {
-    "title": "European stocks close higher as AI and chip stocks move lower in the US",
-    "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us/",
-    "source": "investinglive.com",
-    "theme": "press",
-    "date": "2026-12-22T18:15:00+00:00",
+    "title": "Plans décennaux de développement du réseau de NaTran 2026-2035",
+    "url": "https://www.natrangroupe.com/medias/actualites/plans-decennaux-developpement-du-reseau-natran-2026-2035",
+    "source": "GRTgaz",
+    "theme": "grid",
+    "date": "2026-12-14T09:25:50+00:00",
     "countries": [
      "FR"
     ]
+   }
+  ],
+  "NO": [
+   {
+    "title": "Scientists Made Wood Glow in the Dark by Infecting It With a Fungus",
+    "url": "https://www.zmescience.com/science/news-science/scientists-made-wood-glow-in-the-dark-by-infecting-it-with-a-fungus/",
+    "source": "zmescience.com",
+    "theme": "press",
+    "date": "2026-12-22T18:15:00+00:00",
+    "countries": [
+     "NO"
+    ]
    },
    {
-    "title": "The Heroes That Molded Me : Cheikh Anta Diop – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2026/12/22/the-heroes-that-molded-me-cheikh-anta-diop/",
+    "title": "Exclusive : Georgia Lone Holdout To US - Swiss Deal On OSCE Leadership",
+    "url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
+    "source": "rferl.org",
+    "theme": "press",
+    "date": "2026-12-22T04:00:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/22/arsenal-eye-winger-nusa-as-arteta-bids-to-boost-attack-21/",
     "source": "ghanamma.com",
     "theme": "press",
-    "date": "2026-12-22T18:15:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "DARK HORSE COMICS MARCH 2027 SOLICITATIONS ⋆ First Comics News",
-    "url": "https://www.firstcomicsnews.com/dark-horse-comics-march-2027-solicitations-2/",
-    "source": "firstcomicsnews.com",
-    "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Explainer : Why a caretaker UN secretary - general ?",
-    "url": "http://www.cambodiantimes.com/news/279517797/explainer-why-a-caretaker-un-secretary-general",
-    "source": "cambodiantimes.com",
-    "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Protests disrupt Christmas shopping across France , 662 arrested",
-    "url": "http://www.mexicostar.com/news/279513781/protests-disrupt-christmas-shopping-across-france-662-arrested",
-    "source": "mexicostar.com",
-    "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Protests disrupt Christmas shopping across France , 662 arrested",
-    "url": "http://www.cambodiantimes.com/news/279513781/protests-disrupt-christmas-shopping-across-france-662-arrested",
-    "source": "cambodiantimes.com",
-    "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Our favorite shows of 2026 - Criticism",
-    "url": "https://www.e-flux.com/criticism/6782511/our-favorite-shows-of-2026",
-    "source": "e-flux.com",
-    "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   },
-   {
-    "title": "Protests disrupt Christmas shopping across France , 662 arrested",
-    "url": "http://www.srilankasource.com/news/279513781/protests-disrupt-christmas-shopping-across-france-662-arrested",
-    "source": "srilankasource.com",
-    "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
-    "countries": [
-     "FR"
-    ]
-   }
-  ],
-  "PT": [
-   {
-    "title": "Five - meter cardboard walls transform Milan Shed into a living organism",
-    "url": "https://artdaily.com/story/1048",
-    "source": "artdaily.com",
-    "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "Mozambique Court Orders Galp to Pay US$176m",
-    "url": "https://www.riotimesonline.com/mozambique-court-orders-galp-pay-tax-175-million-2026/",
-    "source": "riotimesonline.com",
-    "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "UN Security Council Vote Appoints Pollard as Interim UN Leader - Jowhar News Leader",
-    "url": "https://jowhar.com/un-security-council-vote-appoints-pollard-as-interim-un-leader/",
-    "source": "jowhar.com",
-    "theme": "press",
     "date": "2026-12-22T04:00:00+00:00",
     "countries": [
-     "PT"
+     "NO"
     ]
    },
    {
-    "title": "UN Security Council picks top official Catherine Pollard as interim UN chief – Ya Libnan",
-    "url": "https://yalibnan.com/2026/12/22/un-security-council-picks-top-official-catherine-pollard-as-interim-un-chief/",
-    "source": "yalibnan.com",
+    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/22/arsenal-eye-winger-nusa-as-arteta-bids-to-boost-attack-10/",
+    "source": "ghanamma.com",
     "theme": "press",
     "date": "2026-12-22T01:15:00+00:00",
     "countries": [
-     "PT"
+     "NO"
     ]
    },
    {
-    "title": "Security Council picks top official Pollard as interim UN chief",
-    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/22/security-council-picks-top-official-pollard-as-interim-un-chief",
-    "source": "freemalaysiatoday.com",
+    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/21/arsenal-eye-winger-nusa-as-arteta-bids-to-boost-attack-3/",
+    "source": "ghanamma.com",
     "theme": "press",
-    "date": "2026-12-22T01:15:00+00:00",
+    "date": "2026-12-21T23:30:00+00:00",
     "countries": [
-     "PT"
-    ]
-   }
-  ],
-  "IT": [
-   {
-    "title": "The women who found lost fairy tales on Europe islands - and revealed the dark truths behind them",
-    "url": "http://www.irishsun.com/news/279518522/the-women-who-found-lost-fairy-tales-on-europe-islands-and-revealed-the-dark-truths-behind-them",
-    "source": "irishsun.com",
-    "theme": "press",
-    "date": "2026-12-22T18:15:00+00:00",
-    "countries": [
-     "IT"
+     "NO"
     ]
    },
    {
-    "title": "Our writers pick their best drivers and favourite stories from 2026 – and who needs to improve in 2027",
-    "url": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
-    "source": "formula1.com",
+    "title": "Hyundai Samho orders compressors for LNG trio | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/hyundai-samho-orders-compressors-for-lng-trio/",
+    "source": "hellenicshippingnews.com",
     "theme": "press",
-    "date": "2026-12-22T18:15:00+00:00",
+    "date": "2026-12-21T23:15:00+00:00",
     "countries": [
-     "IT"
+     "NO"
     ]
    },
    {
-    "title": "From de Chirico to Paolini : The Ancient Body traces a century of Italian classicism",
-    "url": "https://artdaily.com/story/1049",
-    "source": "artdaily.com",
+    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/21/arsenal-eye-winger-nusa-as-arteta-bids-to-boost-attack-2/",
+    "source": "ghanamma.com",
     "theme": "press",
-    "date": "2026-12-22T06:30:00+00:00",
+    "date": "2026-12-21T23:15:00+00:00",
     "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "Iran claims strike on US air defence system at Kuwait Ali Al Salem air base",
-    "url": "https://www.moneycontrol.com/world/iran-claims-strike-on-us-air-defence-system-at-kuwait-s-ali-al-salem-air-base-watch-article-14108815.html",
-    "source": "moneycontrol.com",
-    "theme": "press",
-    "date": "2026-12-22T04:00:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "Pete Hegseth religion in military : US defence secretary pushes singular Christianity support in US military",
-    "url": "https://www.smh.com.au/world/north-america/hegseth-s-war-on-a-godless-and-toxic-culture-is-upending-the-us-military-20261222-p61o4c.html",
-    "source": "smh.com.au",
-    "theme": "press",
-    "date": "2026-12-22T01:15:00+00:00",
-    "countries": [
-     "IT"
+     "NO"
     ]
    }
   ],
   "SE": [
+   {
+    "title": "Canfor announces agreement to sell forest tenure to Carrier Lumber",
+    "url": "https://www.recorder.ca/press-releases/globe-newswire/canfor-announces-agreement-to-sell-forest-tenure-to-carrier-lumber/",
+    "source": "recorder.ca",
+    "theme": "press",
+    "date": "2026-12-23T14:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
    {
     "title": "Dmitry Trenin : Russia is moving closer to peace in Ukraine than to war with NATO",
     "url": "http://www.heraldglobe.com/news/279517528/dmitry-trenin-russia-is-moving-closer-to-peace-in-ukraine-than-to-war-with-nato",
@@ -605,7 +545,27 @@
     ]
    }
   ],
-  "EE": [
+  "RS": [
+   {
+    "title": "Russian stuff blowing up : Russia reaches 1 . 7 million casualties",
+    "url": "https://www.dailykos.com/stories/2026/12/22/800145317/community/russian-stuff-blowing-up/",
+    "source": "dailykos.com",
+    "theme": "press",
+    "date": "2026-12-22T18:15:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "Analysis : 7 Times Ukraine Shattered Putin Narrative in 2026",
+    "url": "https://www.kyivpost.com/analysis/93605",
+    "source": "kyivpost.com",
+    "theme": "press",
+    "date": "2026-12-22T01:15:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
    {
     "title": "Romania faces full spectrum of Russian hybrid warfare as drone attacks intensify",
     "url": "https://abc17news.com/news/national-world/cnn-world/2026/12/21/romania-faces-full-spectrum-of-russian-hybrid-warfare-as-drone-attacks-intensify/",
@@ -613,26 +573,45 @@
     "theme": "press",
     "date": "2026-12-21T23:15:00+00:00",
     "countries": [
-     "EE"
+     "RS"
     ]
    },
    {
-    "title": "Ukraine Takes Down Putin Bridge to Crimea With Missiles",
-    "url": "https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/",
-    "source": "foreignpolicy.com",
+    "title": "Putin Novichok spook unit in frame for Serbia explosives factory blast that killed 17 and injured 1 , 700",
+    "url": "https://www.mirror.co.uk/news/world-news/russia-gru-moscow-ukraine-serbia-37998894",
+    "source": "mirror.co.uk",
     "theme": "press",
-    "date": "2026-12-21T23:15:00+00:00",
+    "date": "2026-12-21T13:15:00+00:00",
     "countries": [
-     "EE"
+     "RS"
+    ]
+   },
+   {
+    "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+    "url": "https://www.2news.com/news/world/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people/article_992aad6b-d3bc-5843-996f-4356275ac4af.html",
+    "source": "2news.com",
+    "theme": "press",
+    "date": "2026-12-21T13:15:00+00:00",
+    "countries": [
+     "RS"
+    ]
+   },
+   {
+    "title": "European investigators visit Serbia after explosives factory blasts kill 16 people",
+    "url": "https://www.clickorlando.com/news/world/2026/12/21/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people/",
+    "source": "clickorlando.com",
+    "theme": "press",
+    "date": "2026-12-21T13:15:00+00:00",
+    "countries": [
+     "RS"
     ]
    }
   ]
  },
  "feed_status": {
   "ACER": {
-   "ok": true,
-   "url": "https://www.acer.europa.eu/rss.xml",
-   "items": 10
+   "ok": false,
+   "tried": "https://www.acer.europa.eu/rss.xml -> URLError"
   },
   "ENTSOG": {
    "ok": true,
@@ -686,28 +665,30 @@
   }
  },
  "errors": [
-  "gdelt/NL: URLError",
-  "gdelt/BE: HTTPError",
-  "gdelt/GB: HTTPError",
+  "ACER: https://www.acer.europa.eu/rss.xml -> URLError",
+  "gdelt/FR: URLError",
+  "gdelt/DE: URLError",
+  "gdelt/NL: HTTPError",
+  "gdelt/BE: URLError",
+  "gdelt/GB: URLError",
   "gdelt/IE: HTTPError",
   "gdelt/CH: HTTPError",
   "gdelt/AT: HTTPError",
   "gdelt/ES: HTTPError",
-  "gdelt/PL: HTTPError",
+  "gdelt/PT: HTTPError",
+  "gdelt/IT: URLError",
   "gdelt/CZ: HTTPError",
-  "gdelt/SK: URLError",
+  "gdelt/SK: HTTPError",
   "gdelt/HU: HTTPError",
-  "gdelt/RO: HTTPError",
+  "gdelt/RO: TimeoutError",
   "gdelt/GR: HTTPError",
   "gdelt/BG: HTTPError",
-  "gdelt/NO: HTTPError",
-  "gdelt/DK: HTTPError",
   "gdelt/FI: HTTPError",
-  "gdelt/LV: HTTPError",
-  "gdelt/LT: HTTPError",
-  "gdelt/SI: HTTPError",
-  "gdelt/HR: HTTPError",
-  "gdelt/RS: HTTPError",
-  "gdelt/world: HTTPError"
+  "gdelt/EE: HTTPError",
+  "gdelt/LV: URLError",
+  "gdelt/LT: URLError",
+  "gdelt/SI: URLError",
+  "gdelt/HR: URLError",
+  "gdelt/world: URLError"
  ]
 }

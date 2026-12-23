@@ -1,5 +1,5 @@
 Flux RSS : 11 sources
-  OK   ACER                     https://www.acer.europa.eu/rss.xml
+  MORT ACER                     https://www.acer.europa.eu/rss.xml -> URLError
   OK   ENTSOG                   https://www.entsog.eu/rss.xml
   OK   ENTSO-E                  https://www.entsoe.eu/rss.xml
   OK   Commission européenne    https://ec.europa.eu/commission/presscorner/api/rss?language=en
@@ -14,30 +14,32 @@ Requetes GDELT pays : 28
 
 --- Resultat ---
   fil monde   : 8 titres
-  pays servis : 15 / 28
-  duree       : 153s
+  pays servis : 12 / 28
+  duree       : 186s
 
---- 23 avertissements ---
-  ! gdelt/NL: URLError
-  ! gdelt/BE: HTTPError
-  ! gdelt/GB: HTTPError
+--- 25 avertissements ---
+  ! ACER: https://www.acer.europa.eu/rss.xml -> URLError
+  ! gdelt/FR: URLError
+  ! gdelt/DE: URLError
+  ! gdelt/NL: HTTPError
+  ! gdelt/BE: URLError
+  ! gdelt/GB: URLError
   ! gdelt/IE: HTTPError
   ! gdelt/CH: HTTPError
   ! gdelt/AT: HTTPError
   ! gdelt/ES: HTTPError
-  ! gdelt/PL: HTTPError
+  ! gdelt/PT: HTTPError
+  ! gdelt/IT: URLError
   ! gdelt/CZ: HTTPError
-  ! gdelt/SK: URLError
+  ! gdelt/SK: HTTPError
   ! gdelt/HU: HTTPError
-  ! gdelt/RO: HTTPError
+  ! gdelt/RO: TimeoutError
   ! gdelt/GR: HTTPError
   ! gdelt/BG: HTTPError
-  ! gdelt/NO: HTTPError
-  ! gdelt/DK: HTTPError
   ! gdelt/FI: HTTPError
-  ! gdelt/LV: HTTPError
-  ! gdelt/LT: HTTPError
-  ! gdelt/SI: HTTPError
-  ! gdelt/HR: HTTPError
-  ! gdelt/RS: HTTPError
-  ! gdelt/world: HTTPError
+  ! gdelt/EE: HTTPError
+  ! gdelt/LV: URLError
+  ! gdelt/LT: URLError
+  ! gdelt/SI: URLError
+  ! gdelt/HR: URLError
+  ! gdelt/world: URLError

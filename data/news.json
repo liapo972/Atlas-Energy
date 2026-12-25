@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T15:44:34+00:00",
+ "generated": "2026-12-25T21:19:28+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/acer-monitoring-finds-progress-regional-coordination-centres-tasks-challenges-remain",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-25T15:44:34+00:00",
+   "date": "2026-12-25T21:19:28+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-25T15:44:34+00:00",
+   "date": "2026-12-25T21:19:28+00:00",
    "countries": []
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-25T15:44:34+00:00",
+   "date": "2026-12-25T21:19:28+00:00",
    "countries": []
   },
   {
@@ -132,6 +132,13 @@
    "date": "2026-12-25T12:00:00+00:00"
   },
   {
+   "title": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
+   "url": "https://isp.netscape.com:443/news/world/story/0001/20261225/0b8d2a609ce2ecf14080966702cf14ec",
+   "source": "isp.netscape.com",
+   "theme": "press",
+   "date": "2026-12-25T10:15:00+00:00"
+  },
+  {
    "title": "Take picture by January 1 as expert echoes same message as Martin Lewis and MSE",
    "url": "https://www.stokesentinel.co.uk/news/uk-world-news/take-picture-january-1-expert-11292967",
    "source": "stokesentinel.co.uk",
@@ -172,13 +179,6 @@
    "source": "afghanistannews.net",
    "theme": "press",
    "date": "2026-12-25T10:15:00+00:00"
-  },
-  {
-   "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
-   "url": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
-   "source": "zimbabwestar.com",
-   "theme": "press",
-   "date": "2026-12-25T10:15:00+00:00"
   }
  ],
  "countries": {
@@ -198,7 +198,7 @@
     "url": "https://www.acer.europa.eu/news/acer-updates-electricity-rules-intraday-capacity-calculation-core-region",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE"
     ]
@@ -208,7 +208,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE",
      "HU"
@@ -219,7 +219,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE"
     ]
@@ -229,7 +229,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE"
     ]
@@ -239,7 +239,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE",
      "SI"
@@ -250,7 +250,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE"
     ]
@@ -260,7 +260,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE"
     ]
@@ -272,39 +272,9 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE",
-     "HU"
-    ]
-   },
-   {
-    "title": "2026 brings major global political upheavals as leadership changes sweep across several countries",
-    "url": "https://dunyanews.tv/en/World/990068-2026-brings-major-global-political-upheavals-as-leadership-changes-swe",
-    "source": "dunyanews.tv",
-    "theme": "press",
-    "date": "2026-12-25T12:00:00+00:00",
-    "countries": [
-     "HU"
-    ]
-   },
-   {
-    "title": "In praise of the brave - The Budapest Times",
-    "url": "https://www.budapesttimes.hu/hungary/in-praise-of-the-brave/",
-    "source": "budapesttimes.hu",
-    "theme": "press",
-    "date": "2026-12-24T01:15:00+00:00",
-    "countries": [
-     "HU"
-    ]
-   },
-   {
-    "title": "Destiny back in our own hands - The Budapest Times",
-    "url": "https://www.budapesttimes.hu/hungary/destiny-back-in-our-own-hands/",
-    "source": "budapesttimes.hu",
-    "theme": "press",
-    "date": "2026-12-24T01:15:00+00:00",
-    "countries": [
      "HU"
     ]
    },
@@ -331,7 +301,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "DE",
      "SI"
@@ -344,23 +314,13 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T15:44:34+00:00",
+    "date": "2026-12-25T21:19:28+00:00",
     "countries": [
      "BE"
     ]
    }
   ],
   "FI": [
-   {
-    "title": "Finnish president says downed object was likely a Russian cruise missile",
-    "url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
-    "source": "clickorlando.com",
-    "theme": "press",
-    "date": "2026-12-25T12:00:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
    {
     "title": "Statement by President von der Leyen on the violation of the Finnish airspace",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927",
@@ -507,21 +467,127 @@
   ],
   "IT": [
    {
-    "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the ",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-23T17:33:49+00:00",
+    "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
+    "url": "https://www.the-independent.com/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html",
+    "source": "the-independent.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
     "countries": [
-     "FR",
-     "DE",
-     "GB",
-     "IT",
-     "PL"
+     "IT"
+    ]
+   },
+   {
+    "title": "Brief truce provides welcome respite for Ukrainians , despite some breaches",
+    "url": "https://krdo.com/news/national-world/cnn-world/2026/12/25/ukrainians-doubtful-of-lasting-ceasefire-but-it-provides-a-glimmer-of-hope/",
+    "source": "krdo.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Pope Leo XIV prays for peace during Christmas Eve Mass – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
+    "url": "https://thestatesmanonline.com/pope-leo-xiv-prays-for-peace-during-christmas-eve-mass/",
+    "source": "thestatesmanonline.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Readers sound off on Xmas Eve dinner , DOE funding rules and vetoed solar",
+    "url": "https://www.nydailynews.com/2026/12/25/readers-sound-off-on-xmas-eve-dinner-doe-funding-rules-and-vetoed-solar/",
+    "source": "nydailynews.com",
+    "theme": "press",
+    "date": "2026-12-25T10:15:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Christmas ceasefire largely holding despite minor violations",
+    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
+    "source": "dw.com",
+    "theme": "press",
+    "date": "2026-12-25T10:15:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "url": "https://toronto.citynews.ca/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
+    "source": "toronto.citynews.ca",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+    "url": "https://www.canoncitydailyrecord.com/2026/12/24/retailers-cost-cutting-holidays/",
+    "source": "canoncitydailyrecord.com",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
+    "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays/",
+    "source": "broomfieldenterprise.com",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "IT"
     ]
    }
   ],
   "PL": [
+   {
+    "title": "Finnish president says downed object was likely a Russian cruise missile",
+    "url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
+    "source": "clickorlando.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Windtech International - Greenvolt Power agrees sale of 35 . 1 MW wind farm in Poland",
+    "url": "https://www.windtech-international.com/projects-and-contracts/greenvolt-power-agrees-sale-of-35-1-mw-wind-farm-in-poland",
+    "source": "windtech-international.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Europe seeks own strategic course as transatlantic ties fray",
+    "url": "http://www.parisguardian.com/news/279522964/europe-seeks-own-strategic-course-as-transatlantic-ties-fray",
+    "source": "parisguardian.com",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "url": "https://www.wkyufm.org/news/2026-12-24/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+    "source": "wkyufm.org",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
    {
     "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the ",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
@@ -623,194 +689,6 @@
      "BG",
      "HR"
     ]
-   },
-   {
-    "title": "I have 28 credit cards these are the ones I use most",
-    "url": "https://thepointsguy.com/credit-cards/credit-cards-i-use-most",
-    "source": "thepointsguy.com",
-    "theme": "press",
-    "date": "2026-12-22T18:15:00+00:00",
-    "countries": [
-     "HR"
-    ]
-   }
-  ],
-  "NO": [
-   {
-    "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
-    "url": "https://www.the-independent.com/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html",
-    "source": "the-independent.com",
-    "theme": "press",
-    "date": "2026-12-25T12:00:00+00:00",
-    "countries": [
-     "NO"
-    ]
-   },
-   {
-    "title": "Private equity is cashing in on autism therapy . Children are paying the price",
-    "url": "https://www.reporterherald.com/2026/12/24/private-equity-autism-therapy/",
-    "source": "reporterherald.com",
-    "theme": "press",
-    "date": "2026-12-24T16:00:00+00:00",
-    "countries": [
-     "NO"
-    ]
-   },
-   {
-    "title": "Scientists Made Wood Glow in the Dark by Infecting It With a Fungus",
-    "url": "https://www.zmescience.com/science/news-science/scientists-made-wood-glow-in-the-dark-by-infecting-it-with-a-fungus/",
-    "source": "zmescience.com",
-    "theme": "press",
-    "date": "2026-12-22T18:15:00+00:00",
-    "countries": [
-     "NO"
-    ]
-   }
-  ],
-  "SE": [
-   {
-    "title": "Santa Tracker LIVE : NORAD updates on Father Christmas journey | united kingdom | News",
-    "url": "https://www.express.co.uk/news/uk/2276547/norad-santa-tracker-live-follow-father-christmas",
-    "source": "express.co.uk",
-    "theme": "press",
-    "date": "2026-12-24T16:45:00+00:00",
-    "countries": [
-     "SE"
-    ]
-   },
-   {
-    "title": "UN names Catherine Pollard first woman leader in 81 years",
-    "url": "https://www.inquisitr.com/catherine-pollard-un-first-woman-leader/",
-    "source": "inquisitr.com",
-    "theme": "press",
-    "date": "2026-12-24T01:15:00+00:00",
-    "countries": [
-     "SE"
-    ]
-   },
-   {
-    "title": "UN approves caretaker secretary - general after failing to pick a leader for the first time since 1961",
-    "url": "https://www.whec.com/ap-top-news/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/",
-    "source": "whec.com",
-    "theme": "press",
-    "date": "2026-12-24T01:15:00+00:00",
-    "countries": [
-     "SE"
-    ]
-   },
-   {
-    "title": "B . C . athlete breaks own Canadian record to win Hyrox Vancouver pro women title",
-    "url": "https://theprogress.com/2026/12/23/b-c-athlete-breaks-own-canadian-record-to-win-hyrox-vancouver-pro-title/",
-    "source": "theprogress.com",
-    "theme": "press",
-    "date": "2026-12-23T21:15:00+00:00",
-    "countries": [
-     "SE"
-    ]
-   },
-   {
-    "title": "Canfor announces agreement to sell forest tenure to Carrier Lumber",
-    "url": "https://www.recorder.ca/press-releases/globe-newswire/canfor-announces-agreement-to-sell-forest-tenure-to-carrier-lumber/",
-    "source": "recorder.ca",
-    "theme": "press",
-    "date": "2026-12-23T14:30:00+00:00",
-    "countries": [
-     "SE"
-    ]
-   }
-  ],
-  "DK": [
-   {
-    "title": "After Eisenkot Visit , Trump Strategy of Pressuring Iran Faces Growing Limits – NIAC",
-    "url": "https://niacouncil.org/after-eisenkots-visit-trumps-strategy-of-pressuring-iran-faces-growing-limits/",
-    "source": "niacouncil.org",
-    "theme": "press",
-    "date": "2026-12-24T01:15:00+00:00",
-    "countries": [
-     "DK"
-    ]
-   }
-  ],
-  "RS": [
-   {
-    "title": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
-    "url": "https://isp.netscape.com:443/news/world/story/0001/20261225/0b8d2a609ce2ecf14080966702cf14ec",
-    "source": "isp.netscape.com",
-    "theme": "press",
-    "date": "2026-12-25T10:15:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
-    "url": "http://www.idahostatejournal.com/news/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/article_fe034066-4ef3-5829-8180-77ebcc848dca.html",
-    "source": "idahostatejournal.com",
-    "theme": "press",
-    "date": "2026-12-25T10:15:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Serbia presidential vote on Sunday overshadowed by explosives factory blasts",
-    "url": "https://www.wgauradio.com/news/business/serbias-presidential/G5WI2K6UVU7DDH6QPTHACCJLHY/",
-    "source": "wgauradio.com",
-    "theme": "press",
-    "date": "2026-12-25T10:15:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
-    "url": "https://isp.netscape.com:443/pf/story/0001/20261225/0b8d2a609ce2ecf14080966702cf14ec",
-    "source": "isp.netscape.com",
-    "theme": "press",
-    "date": "2026-12-25T10:15:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Letters : Phonebox removal is a good call , but spare us Groundhog Day",
-    "url": "https://www.dunfermlinepress.com/opinion/26839724.letters-phonebox-removal-good-call-spare-us-groundhog-day/",
-    "source": "dunfermlinepress.com",
-    "theme": "press",
-    "date": "2026-12-24T16:45:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Russian sabotage suspected to be behind deadly blasts at Serbian plant",
-    "url": "https://www.kmbc.com/article/russian-sabotage-suspected-to-be-behind-deadly-blasts-at-serbian-explosives-plant-reports-say/74789841",
-    "source": "kmbc.com",
-    "theme": "press",
-    "date": "2026-12-24T16:00:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Russian sabotage suspected to be behind deadly blasts at Serbian plant",
-    "url": "https://www.wdsu.com/article/russian-sabotage-suspected-to-be-behind-deadly-blasts-at-serbian-explosives-plant-reports-say/74789841",
-    "source": "wdsu.com",
-    "theme": "press",
-    "date": "2026-12-24T16:00:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "Serbia student movement nominates former central bank governor Soskic for prime minister",
-    "url": "https://www.ktvo.com/news/nation-world/serbias-student-movement-nominates-former-central-bank-governor-soskic-for-prime-minister/article_9239b1fb-bf06-5385-b23e-fbd91c30326d.html",
-    "source": "ktvo.com",
-    "theme": "press",
-    "date": "2026-12-23T21:15:00+00:00",
-    "countries": [
-     "RS"
-    ]
    }
   ]
  },
@@ -881,12 +759,16 @@
   "gdelt/CH: HTTPError",
   "gdelt/AT: HTTPError",
   "gdelt/ES: HTTPError",
-  "gdelt/PT: HTTPError",
-  "gdelt/IT: HTTPError",
-  "gdelt/PL: HTTPError",
-  "gdelt/CZ: HTTPError",
-  "gdelt/SK: HTTPError",
+  "gdelt/HU: HTTPError",
+  "gdelt/RO: HTTPError",
   "gdelt/GR: HTTPError",
-  "gdelt/BG: HTTPError"
+  "gdelt/NO: HTTPError",
+  "gdelt/SE: HTTPError",
+  "gdelt/DK: HTTPError",
+  "gdelt/EE: HTTPError",
+  "gdelt/LV: HTTPError",
+  "gdelt/LT: HTTPError",
+  "gdelt/HR: HTTPError",
+  "gdelt/RS: HTTPError"
  ]
 }

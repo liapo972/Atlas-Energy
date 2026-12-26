@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:19:28+00:00",
+ "generated": "2026-12-26T05:55:45+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/acer-monitoring-finds-progress-regional-coordination-centres-tasks-challenges-remain",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-25T21:19:28+00:00",
+   "date": "2026-12-26T05:55:45+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-25T21:19:28+00:00",
+   "date": "2026-12-26T05:55:45+00:00",
    "countries": []
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-25T21:19:28+00:00",
+   "date": "2026-12-26T05:55:45+00:00",
    "countries": []
   },
   {
@@ -51,13 +51,6 @@
    "title": "India digital governance model has advantage of number but cannot be replicated without local adaptation : Study",
    "url": "http://www.calcuttanews.net/news/279524543/india-digital-governance-model-has-advantage-of-numbers-but-cannot-be-replicated-without-local-adaptation-study",
    "source": "calcuttanews.net",
-   "theme": "press",
-   "date": "2026-12-25T12:00:00+00:00"
-  },
-  {
-   "title": "Rising living costs weigh on holiday celebrations across Europe",
-   "url": "http://www.japanherald.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
-   "source": "japanherald.com",
    "theme": "press",
    "date": "2026-12-25T12:00:00+00:00"
   },
@@ -97,13 +90,6 @@
    "date": "2026-12-25T12:00:00+00:00"
   },
   {
-   "title": "Rising living costs weigh on holiday celebrations across Europe",
-   "url": "http://www.irishsun.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
-   "source": "irishsun.com",
-   "theme": "press",
-   "date": "2026-12-25T12:00:00+00:00"
-  },
-  {
    "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
    "url": "http://www.irishsun.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
    "source": "irishsun.com",
@@ -114,13 +100,6 @@
    "title": "RBI turns net seller of dollars in October , sells USD 23 . 84 billion",
    "url": "http://www.irishsun.com/news/279524561/rbi-turns-net-seller-of-dollars-in-october-sells-usd-2384-billion",
    "source": "irishsun.com",
-   "theme": "press",
-   "date": "2026-12-25T12:00:00+00:00"
-  },
-  {
-   "title": "Trump Attempt to Stake His Claim on a Historic Washington , D . C ., Building Is Failing ! It a Christmas Miracle !",
-   "url": "https://www.esquire.com/news-politics/politics/a74784663/trump-red-cross-building-sale-failure/",
-   "source": "esquire.com",
    "theme": "press",
    "date": "2026-12-25T12:00:00+00:00"
   },
@@ -174,9 +153,30 @@
    "date": "2026-12-25T10:15:00+00:00"
   },
   {
-   "title": "Rising living costs weigh on holiday celebrations across Europe",
-   "url": "http://www.afghanistannews.net/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+   "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
+   "url": "http://www.zimbabwestar.com/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
+   "source": "zimbabwestar.com",
+   "theme": "press",
+   "date": "2026-12-25T10:15:00+00:00"
+  },
+  {
+   "title": "Why Micro Center asked Nvidia Vice President Sunny Madra to sign no - export pledge while buying graphic card",
+   "url": "https://www.livemint.com/companies/news/why-micro-center-asked-nvidia-vice-president-sunny-madra-to-sign-no-export-pledge-11798189904877.html",
+   "source": "livemint.com",
+   "theme": "press",
+   "date": "2026-12-25T10:15:00+00:00"
+  },
+  {
+   "title": "Japan faces higher debt burden as inflation fuels expectations of further rate hikes : Jefferies",
+   "url": "http://www.afghanistannews.net/news/279524332/japan-faces-higher-debt-burden-as-inflation-fuels-expectations-of-further-rate-hikes-jefferies",
    "source": "afghanistannews.net",
+   "theme": "press",
+   "date": "2026-12-25T10:15:00+00:00"
+  },
+  {
+   "title": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
+   "url": "http://www.idahostatejournal.com/news/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/article_fe034066-4ef3-5829-8180-77ebcc848dca.html",
+   "source": "idahostatejournal.com",
    "theme": "press",
    "date": "2026-12-25T10:15:00+00:00"
   }
@@ -198,7 +198,7 @@
     "url": "https://www.acer.europa.eu/news/acer-updates-electricity-rules-intraday-capacity-calculation-core-region",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE"
     ]
@@ -208,7 +208,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE",
      "HU"
@@ -219,7 +219,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE"
     ]
@@ -229,7 +229,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE"
     ]
@@ -239,7 +239,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE",
      "SI"
@@ -250,7 +250,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE"
     ]
@@ -260,7 +260,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE"
     ]
@@ -272,7 +272,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE",
      "HU"
@@ -301,7 +301,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "DE",
      "SI"
@@ -314,7 +314,7 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-25T21:19:28+00:00",
+    "date": "2026-12-26T05:55:45+00:00",
     "countries": [
      "BE"
     ]
@@ -329,26 +329,6 @@
     "date": "2026-12-25T11:29:43+00:00",
     "countries": [
      "DE",
-     "FI"
-    ]
-   },
-   {
-    "title": "Fighter jets shoot down suspected drone flying over Finland airspace",
-    "url": "https://www.london-now.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
-    "source": "london-now.co.uk",
-    "theme": "press",
-    "date": "2026-12-23T14:30:00+00:00",
-    "countries": [
-     "FI"
-    ]
-   },
-   {
-    "title": "Fighter jets shoot down suspected drone flying over Finland airspace",
-    "url": "https://www.ealingtimes.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
-    "source": "ealingtimes.co.uk",
-    "theme": "press",
-    "date": "2026-12-23T14:30:00+00:00",
-    "countries": [
      "FI"
     ]
    }
@@ -507,16 +487,6 @@
     ]
    },
    {
-    "title": "Christmas ceasefire largely holding despite minor violations",
-    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
-    "source": "dw.com",
-    "theme": "press",
-    "date": "2026-12-25T10:15:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
     "url": "https://toronto.citynews.ca/2026/12/24/a-us-brokered-christmas-truce-begins-between-russia-and-ukraine/",
     "source": "toronto.citynews.ca",
@@ -540,6 +510,16 @@
     "title": "Some retailers cut costs to avoid holiday price hikes for shoppers",
     "url": "https://www.broomfieldenterprise.com/2026/12/24/retailers-cost-cutting-holidays/",
     "source": "broomfieldenterprise.com",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "url": "https://www.kcci.com/article/us-brokered-christmas-truce-begins-between-russia-ukraine/74789044",
+    "source": "kcci.com",
     "theme": "press",
     "date": "2026-12-24T16:45:00+00:00",
     "countries": [
@@ -690,6 +670,240 @@
      "HR"
     ]
    }
+  ],
+  "CH": [
+   {
+    "title": "How Donald Trump Shaped Mark Carney Popularity in 2026",
+    "url": "https://www.newsweek.com/donald-trump-shaped-mark-carneys-popularity-2026-12860915",
+    "source": "newsweek.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Christmas ceasefire largely holding despite minor violations",
+    "url": "https://www.dw.com/en/ukraine-christmas-ceasefire-largely-holding-despite-minor-violations/live-80289926",
+    "source": "dw.com",
+    "theme": "press",
+    "date": "2026-12-25T10:15:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "A life through the lens : Northampton Photographer Nona Hatay reflects on a colorful career",
+    "url": "https://gazettenet.com/2026/12/24/a-life-through-the-lens-northampton-photographer-nona-hatay-reflects-on-a-colorful-career/",
+    "source": "gazettenet.com",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "title": "Most people thought Clint Eastwood was a Republican . The truth was complicated",
+    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/most-people-thought-clint-eastwood-191700690.html",
+    "source": "yahoo.com",
+    "theme": "press",
+    "date": "2026-12-24T16:00:00+00:00",
+    "countries": [
+     "CH"
+    ]
+   }
+  ],
+  "AT": [
+   {
+    "title": "2nd T20I : Injured Ishan Kishan not to field against Sri Lanka ; Prabhsimran keeps wickets",
+    "url": "https://www.prokerala.com/news/articles/a1853251.html",
+    "source": "prokerala.com",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   },
+   {
+    "title": "In praise of the brave - The Budapest Times",
+    "url": "https://www.budapesttimes.hu/hungary/in-praise-of-the-brave/",
+    "source": "budapesttimes.hu",
+    "theme": "press",
+    "date": "2026-12-24T01:15:00+00:00",
+    "countries": [
+     "AT"
+    ]
+   }
+  ],
+  "ES": [
+   {
+    "title": "Rising living costs weigh on holiday celebrations across Europe",
+    "url": "http://www.japanherald.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+    "source": "japanherald.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Rising living costs weigh on holiday celebrations across Europe",
+    "url": "http://www.irishsun.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+    "source": "irishsun.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Trump Attempt to Stake His Claim on a Historic Washington , D . C ., Building Is Failing ! It a Christmas Miracle !",
+    "url": "https://www.esquire.com/news-politics/politics/a74784663/trump-red-cross-building-sale-failure/",
+    "source": "esquire.com",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Rising living costs weigh on holiday celebrations across Europe",
+    "url": "http://www.afghanistannews.net/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+    "source": "afghanistannews.net",
+    "theme": "press",
+    "date": "2026-12-25T10:15:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Rising living costs weigh on holiday celebrations across Europe",
+    "url": "http://www.zimbabwestar.com/news/279524406/rising-living-costs-weigh-on-holiday-celebrations-across-europe",
+    "source": "zimbabwestar.com",
+    "theme": "press",
+    "date": "2026-12-25T10:15:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus - WSVN 7News | Miami News , Weather , Sports",
+    "url": "https://wsvn.com/news/us-world/us-cuba-relations-trump-era/",
+    "source": "wsvn.com",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Santa Tracker LIVE : NORAD updates on Father Christmas journey | united kingdom | News",
+    "url": "https://www.express.co.uk/news/uk/2276547/norad-santa-tracker-live-follow-father-christmas",
+    "source": "express.co.uk",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Attacks hit Gaza and Saudi Arabia , Beirut Christmas tree replaced , and other Mideast news",
+    "url": "https://toronto.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
+    "source": "toronto.citynews.ca",
+    "theme": "press",
+    "date": "2026-12-24T16:45:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   }
+  ],
+  "NO": [
+   {
+    "title": "Private equity is cashing in on autism therapy . Children are paying the price",
+    "url": "https://www.reporterherald.com/2026/12/24/private-equity-autism-therapy/",
+    "source": "reporterherald.com",
+    "theme": "press",
+    "date": "2026-12-24T16:00:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   }
+  ],
+  "SE": [
+   {
+    "title": "UN names Catherine Pollard first woman leader in 81 years",
+    "url": "https://www.inquisitr.com/catherine-pollard-un-first-woman-leader/",
+    "source": "inquisitr.com",
+    "theme": "press",
+    "date": "2026-12-24T01:15:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "UN approves caretaker secretary - general after failing to pick a leader for the first time since 1961",
+    "url": "https://www.whec.com/ap-top-news/un-approves-caretaker-secretary-general-after-failing-to-pick-a-leader-for-the-first-time-since-1961/",
+    "source": "whec.com",
+    "theme": "press",
+    "date": "2026-12-24T01:15:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "B . C . athlete breaks own Canadian record to win Hyrox Vancouver pro women title",
+    "url": "https://theprogress.com/2026/12/23/b-c-athlete-breaks-own-canadian-record-to-win-hyrox-vancouver-pro-title/",
+    "source": "theprogress.com",
+    "theme": "press",
+    "date": "2026-12-23T21:15:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "Canfor announces agreement to sell forest tenure to Carrier Lumber",
+    "url": "https://www.recorder.ca/press-releases/globe-newswire/canfor-announces-agreement-to-sell-forest-tenure-to-carrier-lumber/",
+    "source": "recorder.ca",
+    "theme": "press",
+    "date": "2026-12-23T14:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   }
+  ],
+  "DK": [
+   {
+    "title": "After Eisenkot Visit , Trump Strategy of Pressuring Iran Faces Growing Limits – NIAC",
+    "url": "https://niacouncil.org/after-eisenkots-visit-trumps-strategy-of-pressuring-iran-faces-growing-limits/",
+    "source": "niacouncil.org",
+    "theme": "press",
+    "date": "2026-12-24T01:15:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   }
+  ],
+  "LT": [
+   {
+    "title": "Fighter jets shoot down suspected drone flying over Finland airspace",
+    "url": "https://www.london-now.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
+    "source": "london-now.co.uk",
+    "theme": "press",
+    "date": "2026-12-23T14:30:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Fighter jets shoot down suspected drone flying over Finland airspace",
+    "url": "https://www.ealingtimes.co.uk/news/national/26843542.fighter-jets-shoot-suspected-drone-flying-finlands-airspace/",
+    "source": "ealingtimes.co.uk",
+    "theme": "press",
+    "date": "2026-12-23T14:30:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   }
   ]
  },
  "feed_status": {
@@ -756,18 +970,14 @@
   "gdelt/BE: HTTPError",
   "gdelt/GB: HTTPError",
   "gdelt/IE: HTTPError",
-  "gdelt/CH: HTTPError",
-  "gdelt/AT: HTTPError",
-  "gdelt/ES: HTTPError",
+  "gdelt/PT: HTTPError",
   "gdelt/HU: HTTPError",
   "gdelt/RO: HTTPError",
   "gdelt/GR: HTTPError",
-  "gdelt/NO: HTTPError",
-  "gdelt/SE: HTTPError",
-  "gdelt/DK: HTTPError",
+  "gdelt/FI: HTTPError",
   "gdelt/EE: HTTPError",
   "gdelt/LV: HTTPError",
-  "gdelt/LT: HTTPError",
+  "gdelt/SI: HTTPError",
   "gdelt/HR: HTTPError",
   "gdelt/RS: HTTPError"
  ]

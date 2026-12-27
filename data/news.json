@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T15:22:04+00:00",
+ "generated": "2026-12-27T20:40:49+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/acer-monitoring-finds-progress-regional-coordination-centres-tasks-challenges-remain",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-27T15:22:04+00:00",
+   "date": "2026-12-27T20:40:49+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-27T15:22:04+00:00",
+   "date": "2026-12-27T20:40:49+00:00",
    "countries": []
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-27T15:22:04+00:00",
+   "date": "2026-12-27T20:40:49+00:00",
    "countries": []
   },
   {
@@ -83,7 +83,7 @@
     "url": "https://www.acer.europa.eu/news/acer-updates-electricity-rules-intraday-capacity-calculation-core-region",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE"
     ]
@@ -93,7 +93,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE",
      "HU"
@@ -104,7 +104,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE"
     ]
@@ -114,7 +114,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE"
     ]
@@ -124,7 +124,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE",
      "SI"
@@ -135,7 +135,7 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE"
     ]
@@ -145,7 +145,7 @@
     "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE"
     ]
@@ -157,9 +157,49 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE",
+     "HU"
+    ]
+   },
+   {
+    "title": "Arab commentators on Likud , Hezbollah , Donald Trump vs . Congress , and Chinese cars",
+    "url": "https://www.jpost.com:443/middle-east/article-919228",
+    "source": "jpost.com",
+    "theme": "press",
+    "date": "2026-12-27T19:00:00+00:00",
+    "countries": [
+     "HU"
+    ]
+   },
+   {
+    "title": "What do regime change , arms factory explosion and energy in Serbia have in common",
+    "url": "https://weeklyblitz.net/2026/12/27/what-do-regime-change-arms-factory-explosion-and-energy-in-serbia-have-in-common/",
+    "source": "weeklyblitz.net",
+    "theme": "press",
+    "date": "2026-12-27T17:30:00+00:00",
+    "countries": [
+     "HU"
+    ]
+   },
+   {
+    "title": "MOL targets 2030 start for geothermal heat production in Budapest",
+    "url": "https://tradearabia.com:443/News/491816/MOL-targets-2030-start-for-geothermal-heat-production-in-Budapest/OGN",
+    "source": "tradearabia.com",
+    "theme": "press",
+    "date": "2026-12-27T07:00:00+00:00",
+    "countries": [
+     "HU"
+    ]
+   },
+   {
+    "title": "2026 brings major global political upheavals as leadership changes sweep across several countries",
+    "url": "https://dunyanews.tv/en/World/990068-2026-brings-major-global-political-upheavals-as-leadership-changes-swe",
+    "source": "dunyanews.tv",
+    "theme": "press",
+    "date": "2026-12-25T12:00:00+00:00",
+    "countries": [
      "HU"
     ]
    },
@@ -186,7 +226,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "DE",
      "SI"
@@ -199,7 +239,7 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-27T15:22:04+00:00",
+    "date": "2026-12-27T20:40:49+00:00",
     "countries": [
      "BE"
     ]
@@ -419,6 +459,130 @@
      "HR"
     ]
    }
+  ],
+  "ES": [
+   {
+    "title": "411 Box Office Report : Avengers : Doomsday Holds At # 1 , Jumanji : Open World Takes # 2 | 411MANIA",
+    "url": "https://411mania.com/movies/box-office-avengers-doomsday-jumanji-open-world-12-27-26/",
+    "source": "411mania.com",
+    "theme": "press",
+    "date": "2026-12-27T20:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Caribbean nations voice concern over US threats against Cuba , offer interlocutor role",
+    "url": "https://aa.com.tr/en/americas/caribbean-nations-voice-concern-over-us-threats-against-cuba-offer-interlocutor-role/4172572",
+    "source": "aa.com.tr",
+    "theme": "press",
+    "date": "2026-12-27T19:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Florida expands Israel anti - boycott penalties to three European states",
+    "url": "https://www.jpost.com:443/israel-news/article-919514",
+    "source": "jpost.com",
+    "theme": "press",
+    "date": "2026-12-27T19:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "A contract with the devil : Inside the Mexican music industry relationship with drug cartels",
+    "url": "https://nypost.com/2026/12/27/world-news/a-contract-with-the-devil-inside-the-mexican-music-industrys-relationship-with-drug-cartels/",
+    "source": "nypost.com",
+    "theme": "press",
+    "date": "2026-12-27T19:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Hansi Flick told Barcelona need two more signings by former Barcelona star Edmilson",
+    "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141932/need-two-more-signings-by-former-barcelona-star-edmilson",
+    "source": "barcablaugranes.com",
+    "theme": "press",
+    "date": "2026-12-27T18:45:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "Well , that was a busy , busy year . And 2026 isnt over yet ...",
+    "url": "https://chicago.suntimes.com/columnists/2026/12/27/busy-year-2026-steinberg",
+    "source": "chicago.suntimes.com",
+    "theme": "press",
+    "date": "2026-12-27T18:30:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "As Trump considers military intervention , the rocky US - Cuba relationship comes into focus",
+    "url": "https://www.ksl.com:443/article/51654820/as-trump-considers-military-intervention-the-rocky-us-cuba-relationship-comes-into-focus",
+    "source": "ksl.com",
+    "theme": "press",
+    "date": "2026-12-27T17:45:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   },
+   {
+    "title": "National Museum to put San Isidro meteorite on public display in 2027",
+    "url": "https://www.manilatimes.net/2026/12/27/news/national/national-museum-to-put-san-isidro-meteorite-on-public-display-in-2027/2497942",
+    "source": "manilatimes.net",
+    "theme": "press",
+    "date": "2026-12-27T16:00:00+00:00",
+    "countries": [
+     "ES"
+    ]
+   }
+  ],
+  "PT": [
+   {
+    "title": "Will increased cyber attacks encourage more use of cash ?",
+    "url": "https://www.rte.ie/news/world/2026/1227/1603956-analysis-cash-use/",
+    "source": "rte.ie",
+    "theme": "press",
+    "date": "2026-12-27T14:45:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   },
+   {
+    "title": "Lufthansa Group Global Airline Strategy : Why Less German Means More Growth",
+    "url": "https://eturbonews.com/lufthansa-group-strategy-european-airline-empire-passengers/",
+    "source": "eturbonews.com",
+    "theme": "press",
+    "date": "2026-12-27T12:00:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   },
+   {
+    "title": "Europe Counts the Cost of Christmas Disruptions as Economic Pressures Mount",
+    "url": "https://slguardian.org/europe-counts-the-cost-of-christmas-disruptions-as-economic-pressures-mount/",
+    "source": "slguardian.org",
+    "theme": "press",
+    "date": "2026-12-27T08:45:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   },
+   {
+    "title": "One day in burning Britain : inside the wildfire crisis that took hold this summer",
+    "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+    "source": "theguardian.com",
+    "theme": "press",
+    "date": "2026-12-26T06:30:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   }
   ]
  },
  "feed_status": {
@@ -487,13 +651,10 @@
   "gdelt/IE: HTTPError",
   "gdelt/CH: HTTPError",
   "gdelt/AT: HTTPError",
-  "gdelt/ES: HTTPError",
-  "gdelt/PT: HTTPError",
   "gdelt/IT: HTTPError",
   "gdelt/PL: HTTPError",
   "gdelt/CZ: HTTPError",
   "gdelt/SK: HTTPError",
-  "gdelt/HU: HTTPError",
   "gdelt/RO: HTTPError",
   "gdelt/GR: HTTPError",
   "gdelt/BG: HTTPError",
@@ -507,6 +668,6 @@
   "gdelt/SI: HTTPError",
   "gdelt/HR: HTTPError",
   "gdelt/RS: HTTPError",
-  "gdelt/world: TimeoutError"
+  "gdelt/world: HTTPError"
  ]
 }

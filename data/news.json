@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T06:39:39+00:00",
+ "generated": "2026-12-28T19:02:54+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -14,7 +14,7 @@
    "url": "https://www.acer.europa.eu/news/acer-monitoring-finds-progress-regional-coordination-centres-tasks-challenges-remain",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-28T06:39:39+00:00",
+   "date": "2026-12-28T19:02:54+00:00",
    "countries": []
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-28T06:39:39+00:00",
+   "date": "2026-12-28T19:02:54+00:00",
    "countries": []
   },
   {
@@ -30,7 +30,15 @@
    "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
    "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-28T06:39:39+00:00",
+   "date": "2026-12-28T19:02:54+00:00",
+   "countries": []
+  },
+  {
+   "title": "Statement von der Leyen on Cuba",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
+   "source": "Commission européenne",
+   "theme": "grid",
+   "date": "2026-12-28T15:10:48+00:00",
    "countries": []
   },
   {
@@ -56,14 +64,6 @@
    "theme": "grid",
    "date": "2026-12-23T09:25:58+00:00",
    "countries": []
-  },
-  {
-   "title": "Factsheet: EU Solidarity in action in 2026",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2917",
-   "source": "Commission européenne",
-   "theme": "grid",
-   "date": "2026-12-23T09:24:33+00:00",
-   "countries": []
   }
  ],
  "countries": {
@@ -83,7 +83,7 @@
     "url": "https://www.acer.europa.eu/news/acer-updates-electricity-rules-intraday-capacity-calculation-core-region",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE"
     ]
@@ -93,7 +93,7 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE",
      "HU"
@@ -104,7 +104,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE"
     ]
@@ -114,7 +114,7 @@
     "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE"
     ]
@@ -124,7 +124,7 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE",
      "SI"
@@ -135,17 +135,17 @@
     "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE"
     ]
    },
    {
-    "title": "Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
+    "title": "Ausschreibung Solaranlagen zweites Segment: Gebotstermin 1. Februar 2027",
+    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen2/Feb2027/artikel.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE"
     ]
@@ -157,49 +157,9 @@
     "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE",
-     "HU"
-    ]
-   },
-   {
-    "title": "Arab commentators on Likud , Hezbollah , Donald Trump vs . Congress , and Chinese cars",
-    "url": "https://www.jpost.com:443/middle-east/article-919228",
-    "source": "jpost.com",
-    "theme": "press",
-    "date": "2026-12-27T19:00:00+00:00",
-    "countries": [
-     "HU"
-    ]
-   },
-   {
-    "title": "What do regime change , arms factory explosion and energy in Serbia have in common",
-    "url": "https://weeklyblitz.net/2026/12/27/what-do-regime-change-arms-factory-explosion-and-energy-in-serbia-have-in-common/",
-    "source": "weeklyblitz.net",
-    "theme": "press",
-    "date": "2026-12-27T17:30:00+00:00",
-    "countries": [
-     "HU"
-    ]
-   },
-   {
-    "title": "MOL targets 2030 start for geothermal heat production in Budapest",
-    "url": "https://tradearabia.com:443/News/491816/MOL-targets-2030-start-for-geothermal-heat-production-in-Budapest/OGN",
-    "source": "tradearabia.com",
-    "theme": "press",
-    "date": "2026-12-27T07:00:00+00:00",
-    "countries": [
-     "HU"
-    ]
-   },
-   {
-    "title": "2026 brings major global political upheavals as leadership changes sweep across several countries",
-    "url": "https://dunyanews.tv/en/World/990068-2026-brings-major-global-political-upheavals-as-leadership-changes-swe",
-    "source": "dunyanews.tv",
-    "theme": "press",
-    "date": "2026-12-25T12:00:00+00:00",
-    "countries": [
      "HU"
     ]
    },
@@ -226,9 +186,49 @@
     "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "DE",
+     "SI"
+    ]
+   },
+   {
+    "title": "BOYCOTT BACKLASH : Florida Blacklists Ireland , Netherlands And Belgium Over Restrictions On Israeli Products",
+    "url": "https://www.theyeshivaworld.com/news/israel-news/2641815/boycott-backlash-florida-blacklists-ireland-netherlands-and-belgium-over-restrictions-on-israeli-products.html",
+    "source": "theyeshivaworld.com",
+    "theme": "press",
+    "date": "2026-12-28T00:00:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "Florida expands Israel anti - boycott penalties to three European states",
+    "url": "https://www.jpost.com:443/israel-news/article-919514",
+    "source": "jpost.com",
+    "theme": "press",
+    "date": "2026-12-27T19:00:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "Will increased cyber attacks encourage more use of cash ?",
+    "url": "https://www.rte.ie/news/world/2026/1227/1603956-analysis-cash-use/",
+    "source": "rte.ie",
+    "theme": "press",
+    "date": "2026-12-27T14:45:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "Holiday heaven for 2027 : Where travel experts , from Sir Richard Branson to Simon Reeve , want to go next year",
+    "url": "https://www.dailymail.com/travel/article-16380591/travel-experts-tips-2027-branson-reeve.html",
+    "source": "dailymail.com",
+    "theme": "press",
+    "date": "2026-12-27T10:15:00+00:00",
+    "countries": [
      "SI"
     ]
    }
@@ -239,9 +239,119 @@
     "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
     "source": "ACER",
     "theme": "grid",
-    "date": "2026-12-28T06:39:39+00:00",
+    "date": "2026-12-28T19:02:54+00:00",
     "countries": [
      "BE"
+    ]
+   }
+  ],
+  "IT": [
+   {
+    "title": "World leaders react to U . S . attack on Cuba , predominantly with condemnation – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2026/12/28/world-leaders-react-to-u-s-attack-on-cuba-predominantly-with-condemnation-7/",
+    "source": "ghanamma.com",
+    "theme": "press",
+    "date": "2026-12-28T18:30:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "World leaders react to U . S . attack on Cuba , predominantly with condemnation",
+    "url": "https://www.ideastream.org/npr-news/2026-12-28/world-leaders-react-to-u-s-attack-on-cuba-predominantly-with-condemnation",
+    "source": "ideastream.org",
+    "theme": "press",
+    "date": "2026-12-28T18:30:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "U . S . attacks Cuba",
+    "url": "https://westfaironline.com/news/u-s-attacks-cuba/",
+    "source": "westfaironline.com",
+    "theme": "press",
+    "date": "2026-12-28T18:15:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "World leaders react to U . S . attack on Cuba , predominantly with condemnation",
+    "url": "https://www.tpr.org/government-politics/2026-12-28/world-leaders-react-to-u-s-attack-on-cuba-predominantly-with-condemnation",
+    "source": "tpr.org",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "World leaders react to U . S . attack on Cuba , predominantly with condemnation",
+    "url": "https://www.waer.org/2026-12-28/world-leaders-react-to-u-s-attack-on-cuba-predominantly-with-condemnation",
+    "source": "waer.org",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "World leaders react to U . S . attack on Cuba , predominantly with condemnation",
+    "url": "https://www.kunr.org/world-headlines/2026-12-28/world-leaders-react-to-u-s-attack-on-cuba-predominantly-with-condemnation",
+    "source": "kunr.org",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "World leaders react to U . S . attack on Cuba , predominantly with condemnation",
+    "url": "https://www.upr.org/npr-news/2026-12-28/world-leaders-react-to-u-s-attack-on-cuba-predominantly-with-condemnation",
+    "source": "upr.org",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Italy SACE Sees Strong Opportunities in Morocco for Three Key Sectors – The North Africa Post",
+    "url": "https://northafricapost.com/102545-italys-sace-sees-strong-opportunities-in-morocco-for-three-key-sectors.html",
+    "source": "northafricapost.com",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   }
+  ],
+  "SK": [
+   {
+    "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-27T23:00:00+00:00",
+    "countries": [
+     "IT",
+     "SK",
+     "RO"
+    ]
+   }
+  ],
+  "RO": [
+   {
+    "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
+    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
+    "source": "Commission européenne",
+    "theme": "grid",
+    "date": "2026-12-27T23:00:00+00:00",
+    "countries": [
+     "IT",
+     "SK",
+     "RO"
     ]
    }
   ],
@@ -328,169 +438,87 @@
     "countries": [
      "GB"
     ]
-   },
-   {
-    "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
-    "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
-    "source": "Bank of England",
-    "theme": "policy",
-    "date": "2026-12-18T10:00:00+00:00",
-    "countries": [
-     "GB"
-    ]
-   }
-  ],
-  "IT": [
-   {
-    "title": "The elections and political battles that could shake markets in 2027",
-    "url": "https://www.aol.co.uk/articles/elections-political-battles-could-shake-051512000.html",
-    "source": "aol.co.uk",
-    "theme": "press",
-    "date": "2026-12-28T06:15:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "Controlled chao : the South African spinners looking to take motorsport to new heights",
-    "url": "https://www.aol.co.uk/articles/controlled-chaos-south-african-spinners-050010000.html",
-    "source": "aol.co.uk",
-    "theme": "press",
-    "date": "2026-12-28T06:15:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "8 Classic Thriller Books To Read Before Kicking the Bucket",
-    "url": "https://collider.com/classic-thriller-books-to-read-bucket-list/",
-    "source": "collider.com",
-    "theme": "press",
-    "date": "2026-12-28T01:00:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "NATO 2026 and 2027 : From proxy conflict to open war with Russia ?",
-    "url": "http://www.kenyastar.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
-    "source": "kenyastar.com",
-    "theme": "press",
-    "date": "2026-12-28T00:30:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "NATO 2026 and 2027 : From proxy conflict to open war with Russia ?",
-    "url": "http://www.austinglobe.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
-    "source": "austinglobe.com",
-    "theme": "press",
-    "date": "2026-12-27T23:00:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "2027 : Polls , pacts and power will shape India political calendar",
-    "url": "https://www.business-standard.com/politics/2027-polls-pacts-and-power-will-shape-india-s-political-calendar-126122700439_1.html",
-    "source": "business-standard.com",
-    "theme": "press",
-    "date": "2026-12-27T21:45:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "NATO 2026 and 2027 : From proxy conflict to open war with Russia ?",
-    "url": "http://www.middleeaststar.com/news/279528374/nato-2026-and-2027-from-proxy-conflict-to-open-war-with-russia",
-    "source": "middleeaststar.com",
-    "theme": "press",
-    "date": "2026-12-27T21:15:00+00:00",
-    "countries": [
-     "IT"
-    ]
-   },
-   {
-    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "url": "https://www.morningstar.com/news/marketwatch/2026122718/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart",
-    "source": "morningstar.com",
-    "theme": "press",
-    "date": "2026-12-27T18:30:00+00:00",
-    "countries": [
-     "IT"
-    ]
    }
   ],
   "PL": [
    {
-    "title": "Faith in a future that preserves the past – Brandon Sun",
-    "url": "https://www.brandonsun.com/local/2026/12/28/faith-in-a-future-that-preserves-the-past",
+    "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident – Brandon Sun",
+    "url": "https://www.brandonsun.com/world/2026/12/28/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident",
     "source": "brandonsun.com",
     "theme": "press",
-    "date": "2026-12-28T06:15:00+00:00",
+    "date": "2026-12-28T18:30:00+00:00",
     "countries": [
      "PL"
     ]
    },
    {
-    "title": "Zelensky Warns Of Massive Attack Before New Year As Ukraine Fires Its Own Ballistic Missiles Into Russia",
-    "url": "https://www.zerohedge.com/geopolitical/zelensky-warns-massive-attack-new-years-ukraine-fires-its-own-ballistic-missiles",
-    "source": "zerohedge.com",
+    "title": "Poland American education : Fulbright and the making of an Atlantic elite",
+    "url": "https://neweasterneurope.eu/2026/12/28/polands-american-education-fulbright-and-the-making-of-an-atlantic-elite/",
+    "source": "neweasterneurope.eu",
     "theme": "press",
-    "date": "2026-12-28T04:15:00+00:00",
+    "date": "2026-12-28T18:00:00+00:00",
     "countries": [
      "PL"
     ]
    },
    {
-    "title": "Security threats , rising living costs test Baltic governemnts",
-    "url": "http://www.austinglobe.com/news/279528267/security-threats-rising-living-costs-test-baltic-governemnts",
-    "source": "austinglobe.com",
+    "title": "Lydia Tischler obituary",
+    "url": "https://www.theguardian.com/world/2026/dec/28/lydia-tischler-obituary",
+    "source": "theguardian.com",
     "theme": "press",
-    "date": "2026-12-27T23:00:00+00:00",
+    "date": "2026-12-28T17:30:00+00:00",
     "countries": [
      "PL"
     ]
    },
    {
-    "title": "MAN Delivers First eTGL to A Customer - Automotive / Trucking / RV - MAN Group",
-    "url": "https://www.newswiretoday.com/news/187464/",
-    "source": "newswiretoday.com",
+    "title": "Türkiye says necessary step to be taken over EU industrial policies",
+    "url": "https://www.dailysabah.com/business/economy/turkiye-says-necessary-steps-to-be-taken-over-eu-industrial-policies",
+    "source": "dailysabah.com",
     "theme": "press",
-    "date": "2026-12-27T22:45:00+00:00",
+    "date": "2026-12-28T17:00:00+00:00",
     "countries": [
      "PL"
     ]
    },
    {
-    "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the ",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-23T17:33:49+00:00",
+    "title": "No joy : Russia steps up attacks on Ukrainians , economy | Russia - Ukraine war News",
+    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy",
+    "source": "aljazeera.com",
+    "theme": "press",
+    "date": "2026-12-28T17:00:00+00:00",
     "countries": [
-     "FR",
-     "DE",
-     "GB",
-     "IT",
      "PL"
     ]
    },
    {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-23T09:53:25+00:00",
+    "title": "US - Cuba tension unlikely to impact India , unless tension widens",
+    "url": "https://www.livemint.com/news/us-cuba-tension-unlikely-impact-india-11798466900916.html",
+    "source": "livemint.com",
+    "theme": "press",
+    "date": "2026-12-28T17:00:00+00:00",
     "countries": [
-     "DE",
-     "NL",
-     "PL",
-     "HU",
-     "GR",
-     "BG",
-     "HR"
+     "PL"
+    ]
+   },
+   {
+    "title": "Zelensky goes ballistic as Ukraine weapons revolution is changing the geography of the war - London Business News",
+    "url": "https://londonlovesbusiness.com/zelensky-goes-ballistic-as-ukraines-weapons-revolution-is-changing-the-geography-of-the-war/",
+    "source": "londonlovesbusiness.com",
+    "theme": "press",
+    "date": "2026-12-28T16:15:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "IMEC could strengthen India trade links with Europe , Gulf along with supply chain resilience : Report",
+    "url": "https://www.prokerala.com/news/articles/a1854632.html",
+    "source": "prokerala.com",
+    "theme": "press",
+    "date": "2026-12-28T14:45:00+00:00",
+    "countries": [
+     "PL"
     ]
    }
   ],
@@ -514,133 +542,87 @@
   ],
   "GR": [
    {
-    "title": "Eleftherios Venizelos - Phantis",
-    "url": "https://wiki.phantis.com/index.php/Eleftherios_Venizelos",
-    "source": "wiki.phantis.com",
+    "title": "Worst inflight incidents of 2026 : Dead bodies , drunk messes",
+    "url": "https://nypost.com/2026/12/28/lifestyle/worst-inflight-incidents-of-2026-dead-bodies-drunk-messes/",
+    "source": "nypost.com",
     "theme": "press",
-    "date": "2026-12-28T04:15:00+00:00",
+    "date": "2026-12-28T15:45:00+00:00",
     "countries": [
      "GR"
     ]
    },
    {
-    "title": "Bulkers : Vessel Values Climb , Led by Capesize and Panamax Sectors | Hellenic Shipping News Worldwide",
-    "url": "https://www.hellenicshippingnews.com/bulkers-vessel-values-climb-led-by-capesize-and-panamax-sectors/",
-    "source": "hellenicshippingnews.com",
+    "title": "Unions worldwide condemn US attack on Cuba",
+    "url": "https://bianet.org/haber/unions-worldwide-condemn-us-attack-on-cuba-326722",
+    "source": "bianet.org",
     "theme": "press",
-    "date": "2026-12-27T23:00:00+00:00",
+    "date": "2026-12-28T15:00:00+00:00",
     "countries": [
      "GR"
     ]
    },
    {
-    "title": "250 Years of White Racism",
-    "url": "https://www.dailykos.com/stories/2026/12/27/800147229/community/250-years-of-white-racism/",
-    "source": "dailykos.com",
+    "title": "10 sci - fi books from 2026 that could become the next big streaming adaptation",
+    "url": "https://winteriscoming.net/2026-sci-fi-books-become-next-big-streaming-adaptation",
+    "source": "winteriscoming.net",
     "theme": "press",
-    "date": "2026-12-27T21:15:00+00:00",
+    "date": "2026-12-28T14:45:00+00:00",
     "countries": [
      "GR"
     ]
    },
    {
-    "title": "Artificial intelligence seen as key to Cyprus becoming regional energy hub",
-    "url": "https://cyprus-mail.com/2026/12/27/ai-seen-as-key-to-cyprus-becoming-regional-energy-hub",
+    "title": "Cuba of the Mediterranean ; Cypru old bond with Havana",
+    "url": "https://cyprus-mail.com/2026/12/28/cuba-of-the-mediterranean-cyprus-old-bond-with-havana",
     "source": "cyprus-mail.com",
     "theme": "press",
-    "date": "2026-12-27T10:15:00+00:00",
+    "date": "2026-12-28T12:30:00+00:00",
     "countries": [
      "GR"
     ]
    },
    {
-    "title": "Holiday heaven for 2027 : Where travel experts , from Sir Richard Branson to Simon Reeve , want to go next year",
-    "url": "https://www.dailymail.com/travel/article-16380591/travel-experts-tips-2027-branson-reeve.html",
-    "source": "dailymail.com",
+    "title": "Can Eisenkot reset Israel relations with Türkiye ?",
+    "url": "https://www.dailysabah.com/opinion/op-ed/can-eisenkot-reset-israels-relations-with-turkiye",
+    "source": "dailysabah.com",
     "theme": "press",
-    "date": "2026-12-27T10:15:00+00:00",
+    "date": "2026-12-28T12:30:00+00:00",
     "countries": [
      "GR"
     ]
    },
    {
-    "title": "Turkey S - 400 Dilemma : Indonesia , Russia , And The Cost Of Returning To The F - 35 – Analysis",
-    "url": "https://www.eurasiareview.com/27122026-turkeys-s-400-dilemma-indonesia-russia-and-the-cost-of-returning-to-the-f-35-analysis/",
-    "source": "eurasiareview.com",
+    "title": "Turkey Crisis Is Bigger Than a Financial Scandal | Opinion",
+    "url": "https://www.newsweek.com/turkeys-crisis-is-bigger-than-a-financial-scandal-opinion-12863902",
+    "source": "newsweek.com",
     "theme": "press",
-    "date": "2026-12-27T04:00:00+00:00",
+    "date": "2026-12-28T12:00:00+00:00",
     "countries": [
      "GR"
     ]
    },
    {
-    "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-23T09:53:25+00:00",
+    "title": "Organizational Context Is Worth More Than Your Software",
+    "url": "https://www.livetradingnews.com/organizational-context-is-worth-more-than-your-software",
+    "source": "livetradingnews.com",
+    "theme": "press",
+    "date": "2026-12-28T10:15:00+00:00",
     "countries": [
-     "DE",
-     "NL",
-     "PL",
-     "HU",
-     "GR",
-     "BG",
-     "HR"
+     "GR"
+    ]
+   },
+   {
+    "title": "Why electoral law change was dropped : Rescue plan with elections by June 13 and Maximos Mansion reshuffle",
+    "url": "https://www.bankingnews.gr/politiki/articles/919537/why-electoral-law-change-was-dropped-rescue-plan-with-elections-by-june-13-and-maximos-mansion-reshuffle%20title=",
+    "source": "bankingnews.gr",
+    "theme": "press",
+    "date": "2026-12-28T10:15:00+00:00",
+    "countries": [
+     "GR"
     ]
    }
   ],
   "BG": [
-   {
-    "title": "Higher wages , less poverty and violence : Sheinbaum achievements after two years as President of Mexico",
-    "url": "https://www.pressenza.com/2026/12/higher-wages-less-poverty-and-violence-sheinbaums-achievements-after-two-years-as-president-of-mexico/",
-    "source": "pressenza.com",
-    "theme": "press",
-    "date": "2026-12-28T00:00:00+00:00",
-    "countries": [
-     "BG"
-    ]
-   },
-   {
-    "title": "Ukraine - Russia war latest : Kyiv strikes Russian missile plant with own ballistic missiles , says Zelensky",
-    "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-ceasefire-missiles-b3108793.html",
-    "source": "independent.co.uk",
-    "theme": "press",
-    "date": "2026-12-27T17:30:00+00:00",
-    "countries": [
-     "BG"
-    ]
-   },
-   {
-    "title": "Armed forces spend £7 billion on green nonsense as WWIII fears grow | Politics | News",
-    "url": "https://www.express.co.uk/news/politics/2277033/uk-armed-forces-spend-7",
-    "source": "express.co.uk",
-    "theme": "press",
-    "date": "2026-12-27T10:00:00+00:00",
-    "countries": [
-     "BG"
-    ]
-   },
-   {
-    "title": "Eurasia | Đọt Chuối Non",
-    "url": "https://dotchuoinon.com/tag/eurasia/",
-    "source": "dotchuoinon.com",
-    "theme": "press",
-    "date": "2026-12-27T06:45:00+00:00",
-    "countries": [
-     "BG"
-    ]
-   },
-   {
-    "title": "26 | December | 2026 | Đọt Chuối Non",
-    "url": "https://dotchuoinon.com/2026/12/26/",
-    "source": "dotchuoinon.com",
-    "theme": "press",
-    "date": "2026-12-27T06:45:00+00:00",
-    "countries": [
-     "BG"
-    ]
-   },
    {
     "title": "Commission disburses more than €38 billion to Bulgaria, Croatia, Greece, Hungary, the Netherlands and Poland under NextGenerationEU*",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2920",
@@ -678,381 +660,329 @@
   ],
   "ES": [
    {
-    "title": "The photographs that defined 2026 – and the stories behind them",
-    "url": "https://www.aol.co.uk/articles/photographs-defined-2026-stories-behind-050011000.html",
-    "source": "aol.co.uk",
+    "title": "AI - assisted cyberattacks in Europe soar 207 % in Q4",
+    "url": "https://aa.com.tr/en/world/ai-assisted-cyberattacks-in-europe-soar-207-in-q4/4173612",
+    "source": "aa.com.tr",
     "theme": "press",
-    "date": "2026-12-28T06:15:00+00:00",
+    "date": "2026-12-28T18:00:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "AP News in Brief at 12 : 04 a . m . EST",
-    "url": "http://www.hngnews.com/nation_world/ap-news-in-brief-at-12-04-a-m-est/article_f33a3777-a3e9-548e-aaa2-a4560fa0650e.html",
-    "source": "hngnews.com",
+    "title": "Texa biggest news stories of 2026 | FOX 4 Dallas - Fort Worth",
+    "url": "https://www.fox4news.com/news/biggest-texas-news-stories-2026",
+    "source": "fox4news.com",
     "theme": "press",
-    "date": "2026-12-28T06:00:00+00:00",
+    "date": "2026-12-28T18:00:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "AP News in Brief at 12 : 04 a . m . EST – Winnipeg Free Press",
-    "url": "https://www.winnipegfreepress.com/world/2026/12/28/ap-news-in-brief-at-1204-a-m-est-544",
-    "source": "winnipegfreepress.com",
+    "title": "International News Briefs for Monday , December 28 , 2026",
+    "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-28-2026/",
+    "source": "havanatimes.org",
     "theme": "press",
-    "date": "2026-12-28T06:00:00+00:00",
+    "date": "2026-12-28T18:00:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "Europe Death by Suicide – News With Views",
-    "url": "https://newswithviews.com/europes-death-by-suicide/",
-    "source": "newswithviews.com",
+    "title": "U . S . Strikes Cuba a Week After Bishop Leader Urged Honest Dialogue",
+    "url": "https://angelusnews.com/news/us-military-strike-cuba",
+    "source": "angelusnews.com",
     "theme": "press",
-    "date": "2026-12-28T05:45:00+00:00",
+    "date": "2026-12-28T18:00:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "New To Netflix In January : The Take , Seven , Men In Black Films , More",
-    "url": "https://411mania.com/movies/new-netflix-january-2027-the-take-seven-more/",
-    "source": "411mania.com",
+    "title": "How Castro Revolution , CIA Operations turned US , Cuba into Enemies for more than 60 Years",
+    "url": "https://pakobserver.net/how-castros-revolution-cia-operations-turned-us-cuba-into-enemies-for-more-than-60-years/",
+    "source": "pakobserver.net",
     "theme": "press",
-    "date": "2026-12-28T05:45:00+00:00",
+    "date": "2026-12-28T17:15:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "The Blesseds of 2026",
-    "url": "https://www.catholicworldreport.com/2026/12/27/the-blesseds-of-2026/",
-    "source": "catholicworldreport.com",
+    "title": "Serbia Joins List of Countries Where Gen Z Changed Politics in 2026",
+    "url": "https://www.newsweek.com/serbia-joins-list-of-countries-where-gen-z-changed-politics-in-2026-12879661",
+    "source": "newsweek.com",
     "theme": "press",
-    "date": "2026-12-28T05:45:00+00:00",
+    "date": "2026-12-28T17:00:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "AP News in Brief at 11 : 04 p . m . EST",
-    "url": "http://www.idahostatejournal.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_ac35fa24-1d07-503c-8669-0e2cd5867c67.html",
-    "source": "idahostatejournal.com",
+    "title": "Texa biggest news stories of 2026",
+    "url": "https://www.fox7austin.com/news/biggest-texas-news-stories-2026",
+    "source": "fox7austin.com",
     "theme": "press",
-    "date": "2026-12-28T05:00:00+00:00",
+    "date": "2026-12-28T17:00:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "Airline loyalty programs : How Virgin and Qantas use status , psychology and complex data to turn frequent flyer points into profits",
-    "url": "https://www.watoday.com.au/business/companies/selling-status-prestige-and-comfort-the-psychology-behind-your-loyalty-to-an-airline-20261227-p61elg.html",
-    "source": "watoday.com.au",
+    "title": "From Roosevelt to Trump , what behind the U anti - Cuba policy ? | Donald Trump News",
+    "url": "https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy",
+    "source": "aljazeera.com",
     "theme": "press",
-    "date": "2026-12-28T05:00:00+00:00",
+    "date": "2026-12-28T16:45:00+00:00",
     "countries": [
      "ES"
-    ]
-   }
-  ],
-  "PT": [
-   {
-    "title": "5 Times Where Diesel Engines Were The Performance Option",
-    "url": "https://www.slashgear.com/2348074/times-where-diesel-engines-were-performance-option/",
-    "source": "slashgear.com",
-    "theme": "press",
-    "date": "2026-12-28T05:45:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "Dodger the goat gets a free family pass to historic sites in Wales because his herd clears brambles where machines cant reach",
-    "url": "https://www.ecoticias.com/en/dodger-bagot-goat-cadw-family-membership-wales-castles-grazing/54971/",
-    "source": "ecoticias.com",
-    "theme": "press",
-    "date": "2026-12-27T23:00:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "A village like no other : Viceroy at Ombria Algarve",
-    "url": "https://www.theportugalnews.com/news/2026-12-27/a-village-like-no-other-viceroy-at-ombria-algarve/1136381",
-    "source": "theportugalnews.com",
-    "theme": "press",
-    "date": "2026-12-27T22:45:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "Ex - CIA spy names five countries hed escape to if WW3 breaks out as fears rise",
-    "url": "https://www.dailystar.co.uk/news/latest-news/ex-cia-spy-names-five-38015977",
-    "source": "dailystar.co.uk",
-    "theme": "press",
-    "date": "2026-12-27T16:00:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "Will increased cyber attacks encourage more use of cash ?",
-    "url": "https://www.rte.ie/news/world/2026/1227/1603956-analysis-cash-use/",
-    "source": "rte.ie",
-    "theme": "press",
-    "date": "2026-12-27T14:45:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "Lufthansa Group Global Airline Strategy : Why Less German Means More Growth",
-    "url": "https://eturbonews.com/lufthansa-group-strategy-european-airline-empire-passengers/",
-    "source": "eturbonews.com",
-    "theme": "press",
-    "date": "2026-12-27T12:00:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "Europe Counts the Cost of Christmas Disruptions as Economic Pressures Mount",
-    "url": "https://slguardian.org/europe-counts-the-cost-of-christmas-disruptions-as-economic-pressures-mount/",
-    "source": "slguardian.org",
-    "theme": "press",
-    "date": "2026-12-27T08:45:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "One day in burning Britain : inside the wildfire crisis that took hold this summer",
-    "url": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
-    "source": "theguardian.com",
-    "theme": "press",
-    "date": "2026-12-26T06:30:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   }
-  ],
-  "CZ": [
-   {
-    "title": "The NY Islander prospects were impressive on day one of the WJC",
-    "url": "https://eyesonisles.com/the-ny-islanders-prospects-were-impressive-on-day-one-of-the-wjc-01maw5ft2j96",
-    "source": "eyesonisles.com",
-    "theme": "press",
-    "date": "2026-12-27T19:00:00+00:00",
-    "countries": [
-     "CZ"
-    ]
-   },
-   {
-    "title": "Ontario News This Week : Young doc returns home , grocery benefit payout",
-    "url": "https://www.bramptonguardian.com/news/ontario-news-this-week-barrie-doctor-returns/article_385584c5-03ab-50df-bae2-ad938de9ebc6.html",
-    "source": "bramptonguardian.com",
-    "theme": "press",
-    "date": "2026-12-27T18:30:00+00:00",
-    "countries": [
-     "CZ"
-    ]
-   },
-   {
-    "title": "Ontario News This Week : Young doc returns home , grocery benefit payout",
-    "url": "https://www.stcatharinesstandard.ca/news/ontario-news-this-week-barrie-doctor-returns/article_d6d2e4ca-99e4-5d4d-9ccb-f27997071743.html",
-    "source": "stcatharinesstandard.ca",
-    "theme": "press",
-    "date": "2026-12-27T15:30:00+00:00",
-    "countries": [
-     "CZ"
-    ]
-   },
-   {
-    "title": "Ontario News This Week : Young doc returns home , grocery benefit payout",
-    "url": "https://www.northbaynipissing.com/news/ontario-news-this-week-barrie-doctor-returns/article_d6a9b2a3-6128-5367-8c7f-20760321c1e4.html",
-    "source": "northbaynipissing.com",
-    "theme": "press",
-    "date": "2026-12-27T13:30:00+00:00",
-    "countries": [
-     "CZ"
-    ]
-   },
-   {
-    "title": "Ontario News This Week : Young doc returns home , grocery benefit payout",
-    "url": "https://www.guelphmercury.com/news/ontario-news-this-week-barrie-doctor-returns/article_655ac315-3881-50fa-9d96-6ad198d0fd0b.html",
-    "source": "guelphmercury.com",
-    "theme": "press",
-    "date": "2026-12-27T12:00:00+00:00",
-    "countries": [
-     "CZ"
-    ]
-   },
-   {
-    "title": "Maple Leafs prospect turns heads with impressive World Juniors debut",
-    "url": "https://editorinleaf.com/maple-leafs-prospect-turns-heads-with-impressive-world-juniors-debut",
-    "source": "editorinleaf.com",
-    "theme": "press",
-    "date": "2026-12-27T08:00:00+00:00",
-    "countries": [
-     "CZ"
-    ]
-   },
-   {
-    "title": "Canucks prospects Cootes and Malhotra light it up in Canada World Juniors opener | Daily Hive",
-    "url": "https://dailyhive.com/vancouver/canucks-prospects-cootes-malhotra-canada-world-juniors-opener",
-    "source": "dailyhive.com",
-    "theme": "press",
-    "date": "2026-12-27T03:00:00+00:00",
-    "countries": [
-     "CZ"
     ]
    }
   ],
   "NO": [
    {
-    "title": "Russian LNG tankers rushe to make it to EU before looming ban",
-    "url": "https://www.thehindubusinessline.com/markets/commodities/russian-lng-tankers-rushe-to-make-it-to-eu-before-looming-ban/article71863848.ece",
-    "source": "thehindubusinessline.com",
+    "title": "2026 was the year more people stood up to Big Tech and pushed back against AI proliferation",
+    "url": "https://www.inquirer.com/business/technology-ai-articial-intelligence-risks-big-tech-resistance-protest-lawsuits-flock-surveillance-20261228.html",
+    "source": "inquirer.com",
     "theme": "press",
-    "date": "2026-12-28T05:45:00+00:00",
+    "date": "2026-12-28T18:00:00+00:00",
     "countries": [
      "NO"
     ]
    },
    {
-    "title": "Dialogue in Jiangxi : A Year of Conversations , A World of Possibilities – Thailand Business News",
-    "url": "https://www.thailand-business-news.com/pr-news/dialogue-in-jiangxi-a-year-of-conversations-a-world-of-possibilities",
-    "source": "thailand-business-news.com",
+    "title": "Cold Lake First Nations questions taxpayer support for Pathways , industry responds",
+    "url": "https://www.pentictonherald.ca/spare_news/article_2abbd9ce-b957-54ab-b5fe-fdf535844ff2.html",
+    "source": "pentictonherald.ca",
     "theme": "press",
-    "date": "2026-12-28T05:15:00+00:00",
+    "date": "2026-12-28T18:00:00+00:00",
     "countries": [
      "NO"
     ]
    },
    {
-    "title": "Dialogue in Jiangxi : A Year of Conversations , A World of Possibilities",
-    "url": "https://www.prnewswire.com/news-releases/dialogue-in-jiangxi-a-year-of-conversations-a-world-of-possibilities-302975126.html",
-    "source": "prnewswire.com",
+    "title": "US war on Cuba can and must be halted",
+    "url": "https://morningstaronline.co.uk/article/us-war-cuba-can-must-be-halted",
+    "source": "morningstaronline.co.uk",
     "theme": "press",
-    "date": "2026-12-28T05:00:00+00:00",
+    "date": "2026-12-28T17:45:00+00:00",
     "countries": [
      "NO"
     ]
    },
    {
-    "title": "Naval chiefs are left red - faced as £12million drone boats cant cope in rough seas",
-    "url": "https://www.dailymail.com/news/article-16396629/Naval-chiefs-drone-Royal-Navy-Britain-Russia.html",
-    "source": "dailymail.com",
+    "title": "India Global Trade Agreements : A Historic Opportunity to Transform Indian Manufacturing",
+    "url": "http://www.torontotelegraph.com/news/279529718/india-global-trade-agreements-a-historic-opportunity-to-transform-indian-manufacturing",
+    "source": "torontotelegraph.com",
     "theme": "press",
-    "date": "2026-12-28T01:00:00+00:00",
+    "date": "2026-12-28T17:30:00+00:00",
     "countries": [
      "NO"
     ]
    },
    {
-    "title": "BOYCOTT BACKLASH : Florida Blacklists Ireland , Netherlands And Belgium Over Restrictions On Israeli Products",
-    "url": "https://www.theyeshivaworld.com/news/israel-news/2641815/boycott-backlash-florida-blacklists-ireland-netherlands-and-belgium-over-restrictions-on-israeli-products.html",
-    "source": "theyeshivaworld.com",
+    "title": "India Global Trade Agreements : A Historic Opportunity to Transform Indian Manufacturing",
+    "url": "http://www.europesun.com/news/279529718/india-global-trade-agreements-a-historic-opportunity-to-transform-indian-manufacturing",
+    "source": "europesun.com",
     "theme": "press",
-    "date": "2026-12-28T00:00:00+00:00",
+    "date": "2026-12-28T17:00:00+00:00",
     "countries": [
      "NO"
     ]
    },
    {
-    "title": "when the truth is verboten in a europe of bureaucrats ........",
-    "url": "https://www.yourdemocracy.net.au/drupal/node/62357",
-    "source": "yourdemocracy.net.au",
+    "title": "India Global Trade Agreements : A Historic Opportunity to Transform Indian Manufacturing",
+    "url": "http://www.middleeaststar.com/news/279529718/india-global-trade-agreements-a-historic-opportunity-to-transform-indian-manufacturing",
+    "source": "middleeaststar.com",
     "theme": "press",
-    "date": "2026-12-27T21:15:00+00:00",
+    "date": "2026-12-28T16:15:00+00:00",
     "countries": [
      "NO"
     ]
    },
    {
-    "title": "Florida expands Israel anti - boycott penalties to three European states",
-    "url": "https://www.jpost.com:443/israel-news/article-919514",
-    "source": "jpost.com",
+    "title": "Who are the greatest drummers of all time ? Here are some of our picks",
+    "url": "https://www.recorderonline.com/features/entertainment_news/who-are-the-greatest-drummers-of-all-time-here-are-some-of-our-picks/article_4dbae771-f996-510a-a225-47bbffce4576.html",
+    "source": "recorderonline.com",
     "theme": "press",
-    "date": "2026-12-27T19:00:00+00:00",
+    "date": "2026-12-28T16:00:00+00:00",
     "countries": [
      "NO"
     ]
    },
    {
-    "title": "The 26 Best Live Performances of 2026",
-    "url": "https://www.rollingstone.com/music/music-lists/best-live-performances-of-2026-1235677850/",
-    "source": "rollingstone.com",
+    "title": "India Global Trade Agreements : A Historic Opportunity to Transform Indian Manufacturing",
+    "url": "http://www.sydneysun.com/news/279529718/india-global-trade-agreements-a-historic-opportunity-to-transform-indian-manufacturing",
+    "source": "sydneysun.com",
     "theme": "press",
-    "date": "2026-12-27T18:45:00+00:00",
+    "date": "2026-12-28T15:45:00+00:00",
     "countries": [
      "NO"
     ]
    }
   ],
-  "RS": [
+  "SE": [
    {
-    "title": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
-    "url": "http://www.reflector.com/news/national/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_427473c7-7a10-5b3b-9ef1-f9473e5324aa.html",
-    "source": "reflector.com",
+    "title": "Bridging the Divides , Reflections at the Berlin Wall",
+    "url": "http://www.asiabulletin.com/news/279525438/bridging-the-divides-reflections-at-the-berlin-wall",
+    "source": "asiabulletin.com",
     "theme": "press",
-    "date": "2026-12-28T06:00:00+00:00",
+    "date": "2026-12-28T16:45:00+00:00",
     "countries": [
-     "RS"
+     "SE"
     ]
    },
    {
-    "title": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
-    "url": "https://www.mankatofreepress.com/news/state_national_news/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_cf02e24f-4141-550f-b6b4-cf3f39aaf9e4.html",
-    "source": "mankatofreepress.com",
+    "title": "A plan to expand Hanscom Field worries environmentalists . Here where it stands",
+    "url": "https://www.wbur.org/news/2026/12/28/hanscom-field-private-jets-expansion-controversy",
+    "source": "wbur.org",
     "theme": "press",
-    "date": "2026-12-28T06:00:00+00:00",
+    "date": "2026-12-28T15:30:00+00:00",
     "countries": [
-     "RS"
+     "SE"
     ]
    },
    {
-    "title": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
-    "url": "http://www.rockymounttelegram.com/news/world/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_f74f79fa-113e-5781-aae4-32760468d88e.html",
-    "source": "rockymounttelegram.com",
+    "title": "Atlantic Basin rivals Guyana ; Brazil tests Europe appetite for 2027 | Hellenic Shipping News Worldwide",
+    "url": "https://www.hellenicshippingnews.com/atlantic-basin-rivals-guyana-brazil-tests-europes-appetite-for-2027/",
+    "source": "hellenicshippingnews.com",
     "theme": "press",
-    "date": "2026-12-28T05:15:00+00:00",
+    "date": "2026-12-28T14:15:00+00:00",
     "countries": [
-     "RS"
+     "SE"
     ]
    },
    {
-    "title": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
-    "url": "https://isp.netscape.com:443/news/world/story/0001/20261228/f1614757a0eecef97e35f4d5d737ae8d",
-    "source": "isp.netscape.com",
+    "title": "House of K Humagrid launches global cybersecurity platform with SafeState",
+    "url": "https://www.di.se/pressreleaser/2026/12/28/house-of-ks-humagrid-launches-global-cybersec-9150eb8d-f253-5a0f-857c-b965ee1dd1e4/",
+    "source": "di.se",
     "theme": "press",
-    "date": "2026-12-28T05:15:00+00:00",
+    "date": "2026-12-28T12:00:00+00:00",
     "countries": [
-     "RS"
+     "SE"
     ]
    },
    {
-    "title": "Student movement declares Radomir Saicic winner of Serbian presidential election",
-    "url": "https://www.dunmowbroadcast.co.uk/news/national/26848993.student-movement-declares-radomir-saicic-winner-serbian-presidential-election/",
-    "source": "dunmowbroadcast.co.uk",
+    "title": "Indium Phosphide Substrates Market to Reach USD 2 . 15 Billion",
+    "url": "https://www.openpr.com/news/4724815/indium-phosphide-substrates-market-to-reach-usd-2-15-billion",
+    "source": "openpr.com",
     "theme": "press",
-    "date": "2026-12-28T04:15:00+00:00",
+    "date": "2026-12-28T09:30:00+00:00",
     "countries": [
-     "RS"
+     "SE"
     ]
    },
    {
-    "title": "Serbia student movement says its candidate Radomir Saicic won the presidential election",
-    "url": "http://www.dailyadvance.com/news/world/serbias-student-movement-says-its-candidate-radomir-saicic-won-the-presidential-election/article_264cc0c3-489e-533a-aea1-d48389eef68d.html",
+    "title": "In defence of dumb tech ( and simplicity ) - The Globe and Mail",
+    "url": "https://www.theglobeandmail.com/opinion/editorials/article-in-defence-of-dumb-tech-and-simplicity/",
+    "source": "theglobeandmail.com",
+    "theme": "press",
+    "date": "2026-12-28T08:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "Chemical diversity may be key to freshwater ecosystem productivity , study finds",
+    "url": "https://www.theglobeandmail.com/canada/science/article-chemical-diversity-freshwater-ecosystem-productivity/",
+    "source": "theglobeandmail.com",
+    "theme": "press",
+    "date": "2026-12-28T08:30:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   },
+   {
+    "title": "From Tim McGarry to eight - year - old Edward : My New Year honours list",
+    "url": "https://www.irishnews.com/entertainment/from-tim-mcgarry-to-eight-year-old-edward-my-new-year-honours-list-KXEBITFEUZDLNJS3P4VLWVFIUY/",
+    "source": "irishnews.com",
+    "theme": "press",
+    "date": "2026-12-28T08:15:00+00:00",
+    "countries": [
+     "SE"
+    ]
+   }
+  ],
+  "LT": [
+   {
+    "title": "Putin says missile crossed into Finland last week in unintentional incident",
+    "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
+    "source": "darlingtonandstocktontimes.co.uk",
+    "theme": "press",
+    "date": "2026-12-28T18:15:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Putin says missile crossed into Finland last week in unintentional incident",
+    "url": "https://www.witneygazette.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
+    "source": "witneygazette.co.uk",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Putin says missile crossed into Finland last week in unintentional incident",
+    "url": "https://www.hampshirechronicle.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
+    "source": "hampshirechronicle.co.uk",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident | News",
+    "url": "http://www.goskagit.com/news/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article_540b03f5-172b-5cae-9871-db5a0f5cf498.html",
+    "source": "goskagit.com",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Putin says missile crossed into Finland last week in unintentional incident",
+    "url": "https://www.oxfordmail.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
+    "source": "oxfordmail.co.uk",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Putin says missile crossed into Finland last week in unintentional incident",
+    "url": "https://www.somersetcountygazette.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
+    "source": "somersetcountygazette.co.uk",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Putin says missile crossed into Finland last week in unintentional incident",
+    "url": "https://www.chelmsfordcitynews.co.uk/news/national/26850321.putin-says-missile-crossed-finland-last-week-unintentional-incident/",
+    "source": "chelmsfordcitynews.co.uk",
+    "theme": "press",
+    "date": "2026-12-28T18:00:00+00:00",
+    "countries": [
+     "LT"
+    ]
+   },
+   {
+    "title": "Putin confirms Russian missile crossed into Finland last week in unintentional incident | National & World",
+    "url": "http://www.dailyadvance.com/news/national/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article_e4281701-907a-5958-82b5-2280fdcb61b6.html",
     "source": "dailyadvance.com",
     "theme": "press",
-    "date": "2026-12-28T04:15:00+00:00",
+    "date": "2026-12-28T18:00:00+00:00",
     "countries": [
-     "RS"
+     "LT"
     ]
    }
   ]
@@ -1123,13 +1053,18 @@
   "gdelt/IE: HTTPError",
   "gdelt/CH: HTTPError",
   "gdelt/AT: HTTPError",
+  "gdelt/PT: HTTPError",
+  "gdelt/CZ: HTTPError",
+  "gdelt/SK: HTTPError",
+  "gdelt/HU: HTTPError",
   "gdelt/RO: HTTPError",
-  "gdelt/SE: HTTPError",
+  "gdelt/BG: HTTPError",
   "gdelt/DK: HTTPError",
   "gdelt/FI: HTTPError",
   "gdelt/EE: HTTPError",
   "gdelt/LV: HTTPError",
-  "gdelt/LT: HTTPError",
+  "gdelt/HR: HTTPError",
+  "gdelt/RS: HTTPError",
   "gdelt/world: HTTPError"
  ]
 }

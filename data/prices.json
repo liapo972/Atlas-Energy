@@ -1,47 +1,67 @@
 {
- "generated": "2026-12-28T17:48:40+00:00",
- "day": "2026-12-27",
+ "generated": "2026-12-29T15:51:21+00:00",
+ "day": "2026-12-28",
  "metrics": {
   "price": {
    "FR": {
     "value": 48.21,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "DE": {
     "value": 55.27,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "NL": {
     "value": 60.32,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "BE": {
     "value": 51.21,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "IE": {
     "value": 66.19,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "CH": {
     "value": 80.68,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "AT": {
     "value": 114.65,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "ES": {
     "value": 64.19,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "IT": {
     "value": 180.68,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "PL": {
     "value": 68.31,
-    "currency": "EUR"
+    "currency": "EUR",
+    "asof": "2026-12-27",
+    "stale": true
    },
    "PT": {
     "value": 116.64,
@@ -147,35 +167,53 @@
    }
   },
   "load": {
+   "BE": {
+    "value": 226.2
+   },
    "FR": {
-    "value": 1265.5
+    "value": 1265.5,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "DE": {
-    "value": 1112.0
+    "value": 1112.0,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "NL": {
-    "value": 247.4
-   },
-   "BE": {
-    "value": 212.3
+    "value": 247.4,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "CH": {
-    "value": 189.6
+    "value": 189.6,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "AT": {
-    "value": 151.4
+    "value": 151.4,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "ES": {
-    "value": 609.3
+    "value": 609.3,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "IT": {
-    "value": 319.9
+    "value": 319.9,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "PL": {
-    "value": 378.0
+    "value": 378.0,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "CZ": {
-    "value": 151.3
+    "value": 151.3,
+    "asof": "2026-12-27",
+    "stale": true
    },
    "PT": {
     "value": 183.6,
@@ -260,235 +298,254 @@
   },
   "storage": {
    "FR": {
-    "value": 50.5,
-    "asof": "2026-12-26"
+    "value": 50.4,
+    "asof": "2026-12-27"
    },
    "DE": {
-    "value": 45.4,
-    "asof": "2026-12-26"
+    "value": 45.7,
+    "asof": "2026-12-27"
    },
    "NL": {
-    "value": 45.7,
-    "asof": "2026-12-26"
+    "value": 45.5,
+    "asof": "2026-12-27"
    },
    "BE": {
-    "value": 61.8,
-    "asof": "2026-12-26"
+    "value": 62.3,
+    "asof": "2026-12-27"
    },
    "AT": {
-    "value": 53.0,
-    "asof": "2026-12-26"
+    "value": 53.4,
+    "asof": "2026-12-27"
    },
    "ES": {
-    "value": 68.1,
-    "asof": "2026-12-26"
+    "value": 67.9,
+    "asof": "2026-12-27"
    },
    "PT": {
     "value": 95.5,
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "IT": {
-    "value": 70.2,
-    "asof": "2026-12-26"
+    "value": 69.8,
+    "asof": "2026-12-27"
    },
    "PL": {
     "value": 81.2,
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "CZ": {
-    "value": 50.5,
-    "asof": "2026-12-26"
+    "value": 50.3,
+    "asof": "2026-12-27"
    },
    "SK": {
-    "value": 33.3,
-    "asof": "2026-12-26"
+    "value": 33.2,
+    "asof": "2026-12-27"
    },
    "HU": {
     "value": 60.5,
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "RO": {
-    "value": 64.2,
-    "asof": "2026-12-26"
+    "value": 63.7,
+    "asof": "2026-12-27"
    },
    "BG": {
     "value": 52.2,
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "DK": {
-    "value": 73.9,
-    "asof": "2026-12-26"
+    "value": 73.8,
+    "asof": "2026-12-27"
    },
    "LV": {
     "value": 45.9,
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "HR": {
-    "value": 47.7,
-    "asof": "2026-12-26"
+    "value": 47.0,
+    "asof": "2026-12-27"
    }
   },
   "netwd": {
    "FR": {
-    "value": 117.3,
-    "asof": "2026-12-26"
+    "value": 92.2,
+    "asof": "2026-12-27"
    },
    "DE": {
-    "value": -999.6,
-    "asof": "2026-12-26"
+    "value": -708.8,
+    "asof": "2026-12-27"
    },
    "NL": {
-    "value": 250.5,
-    "asof": "2026-12-26"
+    "value": 341.5,
+    "asof": "2026-12-27"
    },
    "BE": {
-    "value": -63.1,
-    "asof": "2026-12-26"
+    "value": -44.0,
+    "asof": "2026-12-27"
    },
    "AT": {
-    "value": -478.8,
-    "asof": "2026-12-26"
+    "value": -414.5,
+    "asof": "2026-12-27"
    },
    "ES": {
-    "value": 89.5,
-    "asof": "2026-12-26"
+    "value": 70.6,
+    "asof": "2026-12-27"
    },
    "PT": {
     "value": 0.0,
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "IT": {
-    "value": 358.0,
-    "asof": "2026-12-26"
+    "value": 774.2,
+    "asof": "2026-12-27"
    },
    "PL": {
-    "value": -13.0,
-    "asof": "2026-12-26"
+    "value": -16.9,
+    "asof": "2026-12-27"
    },
    "CZ": {
-    "value": 85.1,
-    "asof": "2026-12-26"
+    "value": 87.0,
+    "asof": "2026-12-27"
    },
    "SK": {
-    "value": 53.4,
-    "asof": "2026-12-26"
+    "value": 54.9,
+    "asof": "2026-12-27"
    },
    "HU": {
-    "value": 1.0,
-    "asof": "2026-12-26"
+    "value": 1.2,
+    "asof": "2026-12-27"
    },
    "RO": {
-    "value": 141.2,
-    "asof": "2026-12-26"
+    "value": 181.9,
+    "asof": "2026-12-27"
    },
    "BG": {
-    "value": 8.1,
-    "asof": "2026-12-26"
+    "value": 0.0,
+    "asof": "2026-12-27"
    },
    "DK": {
-    "value": -18.6,
-    "asof": "2026-12-26"
+    "value": 8.2,
+    "asof": "2026-12-27"
    },
    "LV": {
     "value": -0.1,
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "HR": {
-    "value": 29.6,
-    "asof": "2026-12-26"
+    "value": 29.9,
+    "asof": "2026-12-27"
    }
   },
   "lng": {
    "FR": {
-    "value": 661.1,
+    "value": 709.2,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "DE": {
-    "value": 638.5,
+    "value": 647.7,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "NL": {
-    "value": 631.3,
+    "value": 630.8,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "BE": {
-    "value": 486.3,
+    "value": 468.6,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "ES": {
-    "value": 341.8,
+    "value": 391.3,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "PT": {
     "value": 172.8,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "IT": {
-    "value": 657.1,
+    "value": 480.7,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "PL": {
     "value": 253.9,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "GR": {
-    "value": 71.4,
+    "value": 118.9,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "FI": {
     "value": 0.0,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "LT": {
-    "value": 92.6,
+    "value": 92.5,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    },
    "HR": {
-    "value": 101.4,
+    "value": 102.3,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-26"
+    "asof": "2026-12-27"
    }
   }
  },
- "carried": 33,
+ "carried": 52,
  "errors": [
   "gas/GB: RuntimeError: aucun champ parmi [full] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
   "netwd/GB: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
-  "lng/GB: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"United Kingdom (Pre-Brexit)\", \"code\": \"GB\", \"url\": \"GB\", \"updatedAt\": \"2026-12-28 18:25:04\", \"gasDayStart\": \"2026-12-26\", \"gasDayEnd\": \"2026-12-27\", \"inventory\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"sendOut\": \"-\", \"dtmi\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"dtrs\": \"-\", \"contractedCapacity\": \"-\", \"availableCapacity\": \"-\", \"coveredCapacity\": \"-\", \"info\": [], \"status\": \"N\"}",
+  "lng/GB: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"United Kingdom (Pre-Brexit)\", \"code\": \"GB\", \"url\": \"GB\", \"updatedAt\": \"2026-12-28 23:01:53\", \"gasDayStart\": \"2026-12-27\", \"gasDayEnd\": \"2026-12-28\", \"inventory\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"sendOut\": \"-\", \"dtmi\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"dtrs\": \"-\", \"contractedCapacity\": \"-\", \"availableCapacity\": \"-\", \"coveredCapacity\": \"-\", \"info\": [], \"status\": \"N\"}",
   "gas/GR: RuntimeError: aucun champ parmi [full] — champs disponibles : code, dtmi, dtrs, gasDayStart, info, inventory, name, sendOut, status, url",
   "netwd/GR: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : code, dtmi, dtrs, gasDayStart, info, inventory, name, sendOut, status, url",
-  "lng/SE: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"SE\", \"code\": \"SE\", \"url\": \"SE\", \"gasDayStart\": \"2026-12-26\", \"inventory\": \"-\", \"sendOut\": \"-\", \"dtmi\": \"-\", \"dtrs\": \"-\", \"info\": [], \"status\": \"N\"}",
+  "lng/SE: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"SE\", \"code\": \"SE\", \"url\": \"SE\", \"gasDayStart\": \"2026-12-27\", \"inventory\": \"-\", \"sendOut\": \"-\", \"dtmi\": \"-\", \"dtrs\": \"-\", \"info\": [], \"status\": \"N\"}",
   "gas/RS: RuntimeError: aucun champ parmi [full] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
   "netwd/RS: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
-  "price/GB: RuntimeError: No matching data found for Data item ENERGY_PRICES [12.1.D] (10YGB----------A, 10YGB----------A) and interval 2026-12-27T00:00:00Z/2026-12-28T00:00:00Z.",
-  "load/GB: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10YGB----------A) and interval 2026-12-27T00:00:00Z/2026-12-28T00:00:00Z.",
-  "load/IE: RuntimeError: No matching data found for Data item ACTUAL_TOTAL_LOAD_R3 [6.1.A] (10Y1001A1001A59C) and interval 2026-12-27T00:00:00Z/2026-12-28T00:00:00Z.",
-  "price/PT: RuntimeError: TimeoutError: The read operation timed out",
-  "load/PT: RuntimeError: TimeoutError: The read operation timed out",
-  "price/CZ: RuntimeError: TimeoutError: The read operation timed out",
+  "price/FR: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"a87541c7a3c43d4175c4616b44b40f21\",\"timestamp\":\"2026-12-29T15:45:39.862Z\",\"type\":\"error\",\"message\":\"U",
+  "load/FR: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"1571bdc6fab15293fc54f595a9e2a380\",\"timestamp\":\"2026-12-29T15:45:40.278Z\",\"type\":\"error\",\"message\":\"U",
+  "price/DE: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"6867b96834fe2d543532945fd004aa24\",\"timestamp\":\"2026-12-29T15:46:24.167Z\",\"type\":\"error\",\"message\":\"U",
+  "load/DE: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"73c92314cdd3ce347ab2c54d8f63f8fd\",\"timestamp\":\"2026-12-29T15:45:45.888Z\",\"type\":\"error\",\"message\":\"U",
+  "price/NL: RuntimeError: TimeoutError: The read operation timed out",
+  "load/NL: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"f473c9a3103c267f45d66e94d5329c16\",\"timestamp\":\"2026-12-29T15:47:38.606Z\",\"type\":\"error\",\"message\":\"U",
+  "price/BE: RuntimeError: TimeoutError: The read operation timed out",
+  "price/GB: RuntimeError: No matching data found for Data item ENERGY_PRICES [12.1.D] (10YGB----------A, 10YGB----------A) and interval 2026-12-28T00:00:00Z/2026-12-29T00:00:00Z.",
+  "load/GB: RuntimeError: TimeoutError: The read operation timed out",
+  "price/IE: RuntimeError: TimeoutError: The read operation timed out",
+  "load/IE: RuntimeError: TimeoutError: The read operation timed out",
+  "price/CH: RuntimeError: TimeoutError: The read operation timed out",
+  "load/CH: butoir atteint",
+  "price/AT: butoir atteint",
+  "load/AT: butoir atteint",
+  "price/ES: butoir atteint",
+  "load/ES: butoir atteint",
+  "price/PT: butoir atteint",
+  "load/PT: butoir atteint",
+  "price/IT: butoir atteint",
+  "load/IT: butoir atteint",
+  "price/PL: butoir atteint",
+  "load/PL: butoir atteint",
+  "price/CZ: butoir atteint",
+  "load/CZ: butoir atteint",
   "price/SK: butoir atteint",
   "load/SK: butoir atteint",
   "price/HU: butoir atteint",

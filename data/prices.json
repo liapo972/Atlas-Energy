@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T15:51:21+00:00",
- "day": "2026-12-28",
+ "generated": "2026-12-30T15:08:32+00:00",
+ "day": "2026-12-29",
  "metrics": {
   "price": {
    "FR": {
@@ -168,7 +168,9 @@
   },
   "load": {
    "BE": {
-    "value": 226.2
+    "value": 226.2,
+    "asof": "2026-12-28",
+    "stale": true
    },
    "FR": {
     "value": 1265.5,
@@ -299,282 +301,228 @@
   "storage": {
    "FR": {
     "value": 50.4,
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "DE": {
-    "value": 45.7,
-    "asof": "2026-12-27"
+    "value": 45.9,
+    "asof": "2026-12-28"
    },
    "NL": {
-    "value": 45.5,
-    "asof": "2026-12-27"
+    "value": 45.2,
+    "asof": "2026-12-28"
    },
    "BE": {
-    "value": 62.3,
-    "asof": "2026-12-27"
+    "value": 62.7,
+    "asof": "2026-12-28"
    },
    "AT": {
-    "value": 53.4,
-    "asof": "2026-12-27"
+    "value": 53.6,
+    "asof": "2026-12-28"
    },
    "ES": {
-    "value": 67.9,
-    "asof": "2026-12-27"
+    "value": 67.7,
+    "asof": "2026-12-28"
    },
    "PT": {
     "value": 95.5,
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "IT": {
-    "value": 69.8,
-    "asof": "2026-12-27"
+    "value": 69.3,
+    "asof": "2026-12-28"
    },
    "PL": {
-    "value": 81.2,
-    "asof": "2026-12-27"
+    "value": 81.1,
+    "asof": "2026-12-28"
    },
    "CZ": {
-    "value": 50.3,
-    "asof": "2026-12-27"
+    "value": 50.1,
+    "asof": "2026-12-28"
    },
    "SK": {
-    "value": 33.2,
-    "asof": "2026-12-27"
+    "value": 33.0,
+    "asof": "2026-12-28"
    },
    "HU": {
-    "value": 60.5,
-    "asof": "2026-12-27"
+    "value": 60.4,
+    "asof": "2026-12-28"
    },
    "RO": {
-    "value": 63.7,
-    "asof": "2026-12-27"
+    "value": 63.0,
+    "asof": "2026-12-28"
    },
    "BG": {
     "value": 52.2,
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "DK": {
-    "value": 73.8,
-    "asof": "2026-12-27"
+    "value": 73.6,
+    "asof": "2026-12-28"
    },
    "LV": {
     "value": 45.9,
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "HR": {
-    "value": 47.0,
-    "asof": "2026-12-27"
+    "value": 46.5,
+    "asof": "2026-12-28"
    }
   },
   "netwd": {
    "FR": {
-    "value": 92.2,
-    "asof": "2026-12-27"
+    "value": 61.5,
+    "asof": "2026-12-28"
    },
    "DE": {
-    "value": -708.8,
-    "asof": "2026-12-27"
+    "value": -479.9,
+    "asof": "2026-12-28"
    },
    "NL": {
-    "value": 341.5,
-    "asof": "2026-12-27"
+    "value": 313.0,
+    "asof": "2026-12-28"
    },
    "BE": {
-    "value": -44.0,
-    "asof": "2026-12-27"
+    "value": -29.8,
+    "asof": "2026-12-28"
    },
    "AT": {
-    "value": -414.5,
-    "asof": "2026-12-27"
+    "value": -224.2,
+    "asof": "2026-12-28"
    },
    "ES": {
-    "value": 70.6,
-    "asof": "2026-12-27"
+    "value": 69.4,
+    "asof": "2026-12-28"
    },
    "PT": {
     "value": 0.0,
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "IT": {
-    "value": 774.2,
-    "asof": "2026-12-27"
+    "value": 886.2,
+    "asof": "2026-12-28"
    },
    "PL": {
-    "value": -16.9,
-    "asof": "2026-12-27"
+    "value": 38.6,
+    "asof": "2026-12-28"
    },
    "CZ": {
-    "value": 87.0,
-    "asof": "2026-12-27"
+    "value": 103.5,
+    "asof": "2026-12-28"
    },
    "SK": {
-    "value": 54.9,
-    "asof": "2026-12-27"
+    "value": 54.5,
+    "asof": "2026-12-28"
    },
    "HU": {
-    "value": 1.2,
-    "asof": "2026-12-27"
+    "value": 1.7,
+    "asof": "2026-12-28"
    },
    "RO": {
-    "value": 181.9,
-    "asof": "2026-12-27"
+    "value": 212.7,
+    "asof": "2026-12-28"
    },
    "BG": {
     "value": 0.0,
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "DK": {
-    "value": 8.2,
-    "asof": "2026-12-27"
+    "value": 21.0,
+    "asof": "2026-12-28"
    },
    "LV": {
     "value": -0.1,
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "HR": {
-    "value": 29.9,
-    "asof": "2026-12-27"
+    "value": 25.8,
+    "asof": "2026-12-28"
    }
   },
   "lng": {
    "FR": {
-    "value": 709.2,
+    "value": 799.0,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "DE": {
-    "value": 647.7,
+    "value": 651.6,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "NL": {
-    "value": 630.8,
+    "value": 630.9,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "BE": {
-    "value": 468.6,
+    "value": 525.5,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "ES": {
-    "value": 391.3,
+    "value": 448.9,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "PT": {
     "value": 172.8,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "IT": {
-    "value": 480.7,
+    "value": 521.0,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "PL": {
     "value": 253.9,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "GR": {
-    "value": 118.9,
+    "value": 141.8,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "FI": {
     "value": 0.0,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "LT": {
-    "value": 92.5,
+    "value": 96.0,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    },
    "HR": {
     "value": 102.3,
     "unit": "GWh/j",
     "field": "sendOut",
-    "asof": "2026-12-27"
+    "asof": "2026-12-28"
    }
   }
  },
- "carried": 52,
+ "carried": 53,
  "errors": [
+  "electricite: API ENTSO-E injoignable, couche sautee",
   "gas/GB: RuntimeError: aucun champ parmi [full] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
   "netwd/GB: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
-  "lng/GB: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"United Kingdom (Pre-Brexit)\", \"code\": \"GB\", \"url\": \"GB\", \"updatedAt\": \"2026-12-28 23:01:53\", \"gasDayStart\": \"2026-12-27\", \"gasDayEnd\": \"2026-12-28\", \"inventory\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"sendOut\": \"-\", \"dtmi\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"dtrs\": \"-\", \"contractedCapacity\": \"-\", \"availableCapacity\": \"-\", \"coveredCapacity\": \"-\", \"info\": [], \"status\": \"N\"}",
+  "lng/GB: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"United Kingdom (Pre-Brexit)\", \"code\": \"GB\", \"url\": \"GB\", \"updatedAt\": \"2026-12-29 23:01:44\", \"gasDayStart\": \"2026-12-28\", \"gasDayEnd\": \"2026-12-29\", \"inventory\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"sendOut\": \"-\", \"dtmi\": {\"lng\": \"-\", \"gwh\": \"-\"}, \"dtrs\": \"-\", \"contractedCapacity\": \"-\", \"availableCapacity\": \"-\", \"coveredCapacity\": \"-\", \"info\": [], \"status\": \"N\"}",
   "gas/GR: RuntimeError: aucun champ parmi [full] — champs disponibles : code, dtmi, dtrs, gasDayStart, info, inventory, name, sendOut, status, url",
   "netwd/GR: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : code, dtmi, dtrs, gasDayStart, info, inventory, name, sendOut, status, url",
-  "lng/SE: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"SE\", \"code\": \"SE\", \"url\": \"SE\", \"gasDayStart\": \"2026-12-27\", \"inventory\": \"-\", \"sendOut\": \"-\", \"dtmi\": \"-\", \"dtrs\": \"-\", \"info\": [], \"status\": \"N\"}",
+  "lng/SE: RuntimeError: ni sendOut ni inventory exploitables — ligne brute : {\"name\": \"SE\", \"code\": \"SE\", \"url\": \"SE\", \"gasDayStart\": \"2026-12-28\", \"inventory\": \"-\", \"sendOut\": \"-\", \"dtmi\": \"-\", \"dtrs\": \"-\", \"info\": [], \"status\": \"N\"}",
   "gas/RS: RuntimeError: aucun champ parmi [full] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
-  "netwd/RS: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume",
-  "price/FR: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"a87541c7a3c43d4175c4616b44b40f21\",\"timestamp\":\"2026-12-29T15:45:39.862Z\",\"type\":\"error\",\"message\":\"U",
-  "load/FR: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"1571bdc6fab15293fc54f595a9e2a380\",\"timestamp\":\"2026-12-29T15:45:40.278Z\",\"type\":\"error\",\"message\":\"U",
-  "price/DE: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"6867b96834fe2d543532945fd004aa24\",\"timestamp\":\"2026-12-29T15:46:24.167Z\",\"type\":\"error\",\"message\":\"U",
-  "load/DE: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"73c92314cdd3ce347ab2c54d8f63f8fd\",\"timestamp\":\"2026-12-29T15:45:45.888Z\",\"type\":\"error\",\"message\":\"U",
-  "price/NL: RuntimeError: TimeoutError: The read operation timed out",
-  "load/NL: RuntimeError: HTTP 599 — {\"uuAppErrorMap\":{\"uu-gateway-router/connectTimeout\":{\"id\":\"f473c9a3103c267f45d66e94d5329c16\",\"timestamp\":\"2026-12-29T15:47:38.606Z\",\"type\":\"error\",\"message\":\"U",
-  "price/BE: RuntimeError: TimeoutError: The read operation timed out",
-  "price/GB: RuntimeError: No matching data found for Data item ENERGY_PRICES [12.1.D] (10YGB----------A, 10YGB----------A) and interval 2026-12-28T00:00:00Z/2026-12-29T00:00:00Z.",
-  "load/GB: RuntimeError: TimeoutError: The read operation timed out",
-  "price/IE: RuntimeError: TimeoutError: The read operation timed out",
-  "load/IE: RuntimeError: TimeoutError: The read operation timed out",
-  "price/CH: RuntimeError: TimeoutError: The read operation timed out",
-  "load/CH: butoir atteint",
-  "price/AT: butoir atteint",
-  "load/AT: butoir atteint",
-  "price/ES: butoir atteint",
-  "load/ES: butoir atteint",
-  "price/PT: butoir atteint",
-  "load/PT: butoir atteint",
-  "price/IT: butoir atteint",
-  "load/IT: butoir atteint",
-  "price/PL: butoir atteint",
-  "load/PL: butoir atteint",
-  "price/CZ: butoir atteint",
-  "load/CZ: butoir atteint",
-  "price/SK: butoir atteint",
-  "load/SK: butoir atteint",
-  "price/HU: butoir atteint",
-  "load/HU: butoir atteint",
-  "price/RO: butoir atteint",
-  "load/RO: butoir atteint",
-  "price/GR: butoir atteint",
-  "load/GR: butoir atteint",
-  "price/BG: butoir atteint",
-  "load/BG: butoir atteint",
-  "price/NO: butoir atteint",
-  "load/NO: butoir atteint",
-  "price/SE: butoir atteint",
-  "load/SE: butoir atteint",
-  "price/DK: butoir atteint",
-  "load/DK: butoir atteint",
-  "price/FI: butoir atteint",
-  "load/FI: butoir atteint",
-  "price/EE: butoir atteint",
-  "load/EE: butoir atteint",
-  "price/LV: butoir atteint",
-  "load/LV: butoir atteint",
-  "price/LT: butoir atteint",
-  "load/LT: butoir atteint",
-  "price/SI: butoir atteint",
-  "load/SI: butoir atteint",
-  "price/HR: butoir atteint",
-  "load/HR: butoir atteint",
-  "price/RS: butoir atteint",
-  "load/RS: butoir atteint"
+  "netwd/RS: RuntimeError: aucun champ parmi [netWithdrawal] — champs disponibles : availableCapacity, code, consumption, consumptionFull, contractedCapacity, coveredCapacity, full, gasDayEnd, gasDayStart, gasInStorage, info, injection, injectionCapacity, name, netWithdrawal, status, trend, updatedAt, url, withdrawal, withdrawalCapacity, workingGasVolume"
  ]
 }

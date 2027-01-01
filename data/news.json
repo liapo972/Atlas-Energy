@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T12:51:21+00:00",
+ "generated": "2027-01-01T22:16:18+00:00",
  "world": [
   {
    "title": "ENTSO-E’s 2027 Standard-Vetting Interoperability Test Event",
@@ -10,28 +10,175 @@
    "countries": []
   },
   {
-   "title": "EU-Indonesia trade and investment agreements start applying",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2912",
-   "source": "Commission européenne",
+   "title": "ACER monitoring finds progress in Regional Coordination Centres’ tasks but challenges remain",
+   "url": "https://www.acer.europa.eu/news/acer-monitoring-finds-progress-regional-coordination-centres-tasks-challenges-remain",
+   "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-31T23:00:00+00:00",
+   "date": "2027-01-01T22:16:18+00:00",
    "countries": []
   },
   {
-   "title": "Statement by President von der Leyen on Cuba",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928",
-   "source": "Commission européenne",
+   "title": "Getting authorised to report REMIT data: new guidance for inside information platforms and reporting mechanisms",
+   "url": "https://www.acer.europa.eu/news/getting-authorised-report-remit-data-new-guidance-inside-information-platforms-and-reporting-mechanisms",
+   "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-28T15:10:48+00:00",
+   "date": "2027-01-01T22:16:18+00:00",
    "countries": []
   },
   {
-   "title": "ENTSO-E's Annual Work Programme 2027: Advancing Europe’s electricity system and bringing its benefit to European citizens and our wider economy",
-   "url": "https://www.entsoe.eu/news/2026/12/23/entso-es-annual-work-programme-2027-advancing-europe-s-electricity-system-and-bringing-its-benefit-to-european-citizens-and-our-wider-economy/",
-   "source": "ENTSO-E",
+   "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
+   "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
+   "source": "ACER",
    "theme": "grid",
-   "date": "2026-12-22T23:00:00+00:00",
+   "date": "2027-01-01T22:16:18+00:00",
    "countries": []
+  },
+  {
+   "title": "Ecuador Air Force Plane Crashes into Building , Killing Two",
+   "url": "https://www.breitbart.com/politics/2026/12/31/ecuador-air-force-plane-crashes-into-building-killing-two/",
+   "source": "breitbart.com",
+   "theme": "press",
+   "date": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "title": "European Union Ends Russian LNG Imports , Marking Major Shift in Energy Policy",
+   "url": "https://gulfnews.com/business/energy/eu-ends-russian-lng-imports-in-fresh-blow-to-moscow-1.500802118",
+   "source": "gulfnews.com",
+   "theme": "press",
+   "date": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "title": "Iran Regime Mobilizes Security Forces as Economic Crisis and Internal Divisions Deepen",
+   "url": "https://www.ncr-iran.org/en/news/iran-protests/irans-regime-mobilizes-security-forces-as-economic-crisis-and-internal-divisions-deepen/",
+   "source": "ncr-iran.org",
+   "theme": "press",
+   "date": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "title": "Here we go again ! NPP and its historical obsession with undermining Ghana development ! – Ghanamma . com",
+   "url": "https://www.ghanamma.com/2027/01/01/here-we-go-again-npp-and-its-historical-obsession-with-undermining-ghanas-development-6/",
+   "source": "ghanamma.com",
+   "theme": "press",
+   "date": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "title": "Still no cause for fire at Cobourg historic Winch Cottage",
+   "url": "https://www.northumberlandnews.com/news/still-no-cause-for-fire-at-cobourg-s-historic-winch-cottage/article_944cd31c-4e9a-57a2-97b3-6a53d87d95f0.html",
+   "source": "northumberlandnews.com",
+   "theme": "press",
+   "date": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "title": "Trump Considers New Strikes on Iran Amid Rising Tensions and Tehran Retaliation Threats",
+   "url": "https://gulfnews.com/world/mena/trump-weighs-fresh-strikes-on-iran-as-tehran-warns-of-retaliation-what-is-driving-the-decision-1.500802775",
+   "source": "gulfnews.com",
+   "theme": "press",
+   "date": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "title": "Houston Cuban Community Splits Over U . S . Strikes -- Local Voices Warn of Adversaries , Endless Interventions",
+   "url": "https://www.breitbart.com/politics/2026/12/31/houstons-cuban-community-splits-over-u-s-strikes-local-voices-warn-of-adversaries-endless-interventions/",
+   "source": "breitbart.com",
+   "theme": "press",
+   "date": "2027-01-01T21:15:00+00:00"
+  },
+  {
+   "title": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+   "url": "https://www.middleeasteye.net/news/somalia-warns-humanitarian-crisis-after-trump-bans-us-remittances-country",
+   "source": "middleeasteye.net",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "Fed Rate Projections Frame Bitcoin and Ether Outlooks for 2027",
+   "url": "https://econotimes.com/Fed-Rate-Projections-Frame-Bitcoin-and-Ether-Outlooks-for-2027-1791392",
+   "source": "econotimes.com",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "13 Hidden Costs of Owning a Vacation Home That No One Is Talking About",
+   "url": "https://www.aol.com/articles/13-hidden-costs-owning-vacation-193500000.html",
+   "source": "aol.com",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "UK withdraws staff from Iran over security concerns despite Trump assuring nothing imminent was planned",
+   "url": "https://www.lbc.co.uk/article/iran-trump-uk-staff-withdrawn-5HjdqBr_2/",
+   "source": "lbc.co.uk",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "RBI to make changes to Rs 10 , Rs 20 and Rs 100 notes : What new ? | Indiablooms - First Portal on Digital News Management",
+   "url": "https://www.indiablooms.com/finance/rbi-to-make-changes-to-rs-10-rs-20-and-rs-100-notes-whats-new/details",
+   "source": "indiablooms.com",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "RBI to issue Rs 100 banknotes with over - print varnish to enhance durability",
+   "url": "http://www.shanghainews.net/news/279537500/rbi-to-issue-rs-100-banknotes-with-over-print-varnish-to-enhance-durability",
+   "source": "shanghainews.net",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "US Seizes $475 Million in Iranian Regime Cryptocurrency Assets to Compensate Terrorism Victims",
+   "url": "https://www.voanews.com/a/persian-voanews-terror-victims-compensation/8242678.html",
+   "source": "voanews.com",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "Gold Had a Terrible 2026 . Can It Rebound in the New Year ?",
+   "url": "https://www.fool.com/investing/2027/01/01/gold-had-a-terrible-2026-can-it-rebound-in-the-new-year/?source=iedfolrf0000001",
+   "source": "fool.com",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "Oracle vs . Alphabet : Which Is the Better AI Cloud Stock to Own for the Next 3 Years ?",
+   "url": "https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/?source=iedfolrf0000001",
+   "source": "fool.com",
+   "theme": "press",
+   "date": "2027-01-01T21:00:00+00:00"
+  },
+  {
+   "title": "RBI to issue Rs 100 banknotes with over - print varnish to enhance durability",
+   "url": "http://www.floridastatesman.com/news/279537500/rbi-to-issue-rs-100-banknotes-with-over-print-varnish-to-enhance-durability",
+   "source": "floridastatesman.com",
+   "theme": "press",
+   "date": "2027-01-01T20:15:00+00:00"
+  },
+  {
+   "title": "Political stability and economic progress must go hand in hand : President",
+   "url": "https://banglamirrornews.com/2027/01/01/216723/",
+   "source": "banglamirrornews.com",
+   "theme": "press",
+   "date": "2027-01-01T20:15:00+00:00"
+  },
+  {
+   "title": "National Fuel Projects Lower Gas Bills for 2027 in Pa .",
+   "url": "https://www.erienewsnow.com/news/national-fuel-projects-lower-gas-bills-for-2027-in-pa/article_d86b32bf-2b5d-4c61-9708-8666bdede805.html",
+   "source": "erienewsnow.com",
+   "theme": "press",
+   "date": "2027-01-01T20:15:00+00:00"
+  },
+  {
+   "title": "Average US 30 - year mortgage rate rises to highest level in 6 weeks",
+   "url": "https://www.ktvu.com/news/30-year-mortgage-rates-six-week-high-copper-tariffs",
+   "source": "ktvu.com",
+   "theme": "press",
+   "date": "2027-01-01T20:15:00+00:00"
+  },
+  {
+   "title": "RBI to issue Rs 100 banknotes with over - print varnish to enhance durability",
+   "url": "http://www.britainnews.net/news/279537500/rbi-to-issue-rs-100-banknotes-with-over-print-varnish-to-enhance-durability",
+   "source": "britainnews.net",
+   "theme": "press",
+   "date": "2027-01-01T20:15:00+00:00"
   }
  ],
  "countries": {
@@ -47,102 +194,260 @@
     ]
    },
    {
+    "title": "ACER updates electricity rules for intraday capacity calculation in the Core region",
+    "url": "https://www.acer.europa.eu/news/acer-updates-electricity-rules-intraday-capacity-calculation-core-region",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "REMIT breach: Hungarian regulator fines Sinergy for manipulating the electricity market",
+    "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "DE",
+     "HU"
+    ]
+   },
+   {
+    "title": "ACER amends the methodology for EU electricity market coupling algorithms",
+    "url": "https://www.acer.europa.eu/news/acer-amends-methodology-eu-electricity-market-coupling-algorithms",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "ACER amends the harmonised allocation rules and requirements for the single allocation platform",
+    "url": "https://www.acer.europa.eu/news/acer-amends-harmonised-allocation-rules-and-requirements-single-allocation-platform",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
+    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "DE",
+     "SI"
+    ]
+   },
+   {
+    "title": "ACER to consult on amendments to the electricity day-ahead capacity calculation methodology for Central Europe",
+    "url": "https://www.acer.europa.eu/news/acer-consult-amendments-electricity-day-ahead-capacity-calculation-methodology-central-europe",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "DE"
+    ]
+   },
+   {
     "title": "Ausschreibung Solaranlagen zweites Segment: Gebotstermin 1. Februar 2027",
     "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen2/Feb2027/artikel.html",
     "source": "Bundesnetzagentur",
     "theme": "grid",
-    "date": "2027-01-01T12:51:21+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Wind an Land: Gebotstermin 1. Februar 2027",
-    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Wind_Onshore/01022027/artikel.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2027-01-01T12:51:21+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2027-01-01T12:51:21+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Ausschreibung Solaranlagen erstes Segment: Gebotstermin 1. Dezember 2026",
-    "url": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen1/01122026/artikel.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2027-01-01T12:51:21+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_DSC_twitch.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2027-01-01T12:51:21+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Hohes Wettbewerbsniveau bei der Ausschreibung für PV-Freiflächenanlagen zum Gebotstermin 1. Dezember 2026",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_Solar.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2027-01-01T12:51:21+00:00",
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "title": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
-    "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_DSC.html",
-    "source": "Bundesnetzagentur",
-    "theme": "grid",
-    "date": "2027-01-01T12:51:21+00:00",
+    "date": "2027-01-01T22:16:18+00:00",
     "countries": [
      "DE"
     ]
    }
   ],
+  "HU": [
+   {
+    "title": "REMIT breach: Hungarian regulator fines Sinergy for manipulating the electricity market",
+    "url": "https://www.acer.europa.eu/news/remit-breach-hungarian-regulator-fines-sinergy-manipulating-electricity-market",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "DE",
+     "HU"
+    ]
+   }
+  ],
+  "SI": [
+   {
+    "title": "ACER calls for greater transparency in the proposed Slovenian gas transmission tariff methodology",
+    "url": "https://www.acer.europa.eu/news/acer-calls-greater-transparency-proposed-slovenian-gas-transmission-tariff-methodology",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "DE",
+     "SI"
+    ]
+   },
+   {
+    "title": "Radio Station WHMI 93 . 5 FM Livingston County Michigan News , Weather , Traffic , Sports , School Updates , and the Best Classic Hit",
+    "url": "https://www.whmi.com/news/fox/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+    "source": "whmi.com",
+    "theme": "press",
+    "date": "2027-01-01T13:15:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "Slovenia Janša backs Trump Cuba strikes , citing communist rule past",
+    "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+    "source": "foxnews.com",
+    "theme": "press",
+    "date": "2027-01-01T12:30:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "Look what we won together in 2026 – and get ready to win 2027 battle of ideas",
+    "url": "https://www.mirror.co.uk/news/politics/look-what-won-together-2026-38018247",
+    "source": "mirror.co.uk",
+    "theme": "press",
+    "date": "2027-01-01T10:45:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "International Briefs : December 31 , 2026 – The American Israelite Newspaper",
+    "url": "https://americanisraelite.com/international-briefs-december-31-2026/",
+    "source": "americanisraelite.com",
+    "theme": "press",
+    "date": "2026-12-31T18:15:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "Ireland , Belgium , Netherlands face Florida pension fund restrictions",
+    "url": "https://www.foxnews.com/world/florida-flexes-financial-muscle-against-european-nations-over-anti-israel-boycotts",
+    "source": "foxnews.com",
+    "theme": "press",
+    "date": "2026-12-31T15:30:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "CBSE Class 10 Social Science ( History ) Chapter 1 Notes : The Rise of Nationalism in Europe",
+    "url": "https://www.jagranjosh.com/articles/cbse-class-10-social-science-history-chapter-1-notes-the-rise-of-nationalism-in-europe-1800021368-1",
+    "source": "jagranjosh.com",
+    "theme": "press",
+    "date": "2026-12-31T07:15:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   },
+   {
+    "title": "Slovenia average annual inflation rises to 3 . 1 pct in 2026 - Xinhua",
+    "url": "https://english.news.cn/europe/20261231/87dd84ddcdf841f6843c5103c9dd73ae/c.html",
+    "source": "english.news.cn",
+    "theme": "press",
+    "date": "2026-12-30T21:45:00+00:00",
+    "countries": [
+     "SI"
+    ]
+   }
+  ],
+  "BE": [
+   {
+    "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
+    "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
+    "source": "ACER",
+    "theme": "grid",
+    "date": "2027-01-01T22:16:18+00:00",
+    "countries": [
+     "BE"
+    ]
+   }
+  ],
   "BG": [
+   {
+    "title": "Year in review : A look at events in December 2026 – Winnipeg Free Press",
+    "url": "https://www.winnipegfreepress.com/canada/2027/01/01/year-in-review-a-look-at-events-in-december-2026-2",
+    "source": "winnipegfreepress.com",
+    "theme": "press",
+    "date": "2027-01-01T21:00:00+00:00",
+    "countries": [
+     "BG"
+    ]
+   },
+   {
+    "title": "Year in review : A look at events in December 2026",
+    "url": "https://www.thepeterboroughexaminer.com/news/canada/year-in-review-a-look-at-events-in-december-2026/article_c5e836bb-a83b-5faf-9d65-8592affb50d4.html",
+    "source": "thepeterboroughexaminer.com",
+    "theme": "press",
+    "date": "2027-01-01T21:00:00+00:00",
+    "countries": [
+     "BG"
+    ]
+   },
+   {
+    "title": "APA Media Group – 2026 : Billion - level audience figures , nearly 20 , 000 referring domain records and expanding international partnerships",
+    "url": "https://en.apa.az/media/apa-media-group-2026-billion-level-audience-figures-nearly-20000-referring-domain-records-and-expanding-international-partnerships-545610",
+    "source": "en.apa.az",
+    "theme": "press",
+    "date": "2027-01-01T12:30:00+00:00",
+    "countries": [
+     "BG"
+    ]
+   },
+   {
+    "title": "SCM businesses invest $4 . 6 bln in Ukraine since invasion",
+    "url": "https://en.interfax.com.ua/news/investments/1260784.html",
+    "source": "en.interfax.com.ua",
+    "theme": "press",
+    "date": "2027-01-01T10:00:00+00:00",
+    "countries": [
+     "BG"
+    ]
+   },
+   {
+    "title": "Why There Is Still No Peace On Earth",
+    "url": "https://original.antiwar.com/david_stockman/2026/12/31/why-there-is-still-no-peace-on-earth/",
+    "source": "original.antiwar.com",
+    "theme": "press",
+    "date": "2027-01-01T08:00:00+00:00",
+    "countries": [
+     "BG"
+    ]
+   },
+   {
+    "title": "Friday briefing : Here is what might make 2027 a year to remember",
+    "url": "https://www.aol.co.uk/articles/friday-briefing-might-2027-remember-064512000.html",
+    "source": "aol.co.uk",
+    "theme": "press",
+    "date": "2027-01-01T07:15:00+00:00",
+    "countries": [
+     "BG"
+    ]
+   },
+   {
+    "title": "50 wonderful things from 2026",
+    "url": "https://www.ideastream.org/2026-12-31/50-wonderful-things-from-2026",
+    "source": "ideastream.org",
+    "theme": "press",
+    "date": "2026-12-31T23:00:00+00:00",
+    "countries": [
+     "BG"
+    ]
+   },
    {
     "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-29T23:00:00+00:00",
-    "countries": [
-     "DE",
-     "BG"
-    ]
-   },
-   {
-    "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-29T23:00:00+00:00",
-    "countries": [
-     "RO",
-     "BG"
-    ]
-   },
-   {
-    "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
     "source": "Commission européenne",
     "theme": "grid",
     "date": "2026-12-29T23:00:00+00:00",
@@ -154,90 +459,247 @@
   ],
   "RO": [
    {
-    "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-29T23:00:00+00:00",
+    "title": "Nostradamus predictions 2027 : wildfires , cconomic collapse and world war",
+    "url": "https://nypost.com/2027/01/01/lifestyle/nostradamus-predictions-2027-wildfires-cconomic-collapse-and-world-war/",
+    "source": "nypost.com",
+    "theme": "press",
+    "date": "2027-01-01T21:00:00+00:00",
     "countries": [
-     "RO",
-     "BG"
-    ]
-   },
-   {
-    "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-29T23:00:00+00:00",
-    "countries": [
-     "DE",
      "RO"
     ]
    },
    {
-    "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-29T23:00:00+00:00",
+    "title": "Romania : Earthquake in Romania , a few hours after the start of the new year",
+    "url": "https://www.romaniapress.com/news=199195",
+    "source": "romaniapress.com",
+    "theme": "press",
+    "date": "2027-01-01T17:45:00+00:00",
     "countries": [
-     "DE",
      "RO"
     ]
    },
    {
-    "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-27T23:00:00+00:00",
+    "title": "Battered Gulf bases could redraw map of US military power",
+    "url": "https://www.stripes.com/theaters/middle_east/2027-01-01/military-bases-middle-east-europe-23841240.html",
+    "source": "stripes.com",
+    "theme": "press",
+    "date": "2027-01-01T15:45:00+00:00",
     "countries": [
-     "IT",
-     "SK",
+     "RO"
+    ]
+   },
+   {
+    "title": "Germany is rearming at breakneck speed . Should Europe be worried ?",
+    "url": "https://www.irishtimes.com/world/europe/2027/01/04/germany-is-rearming-at-breakneck-speed-should-europe-be-worried/",
+    "source": "irishtimes.com",
+    "theme": "press",
+    "date": "2027-01-01T14:00:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "Is control freak Putin losing grip on power ? Signs rattled Russian oligarchs could force tyrant to end war in 2027",
+    "url": "https://www.the-sun.com/news/17519946/",
+    "source": "the-sun.com",
+    "theme": "press",
+    "date": "2027-01-01T14:00:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "The kids have stepped up on the world stage : Are we doing enough for U12 & U15 athletes ? – Interview with Joep Van Bakel",
+    "url": "https://www.totalsup.com/news/u12-u15-young-sup-athletes-on-the-world-stage-joep-van-bakel/",
+    "source": "totalsup.com",
+    "theme": "press",
+    "date": "2027-01-01T12:30:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "Special edition : POLITICO turns 20",
+    "url": "https://www.politico.eu/newsletter/brussels-playbook/our-next-big-bet/",
+    "source": "politico.eu",
+    "theme": "press",
+    "date": "2027-01-01T12:15:00+00:00",
+    "countries": [
+     "RO"
+    ]
+   },
+   {
+    "title": "January 1 , 2027 - Radio Romania International",
+    "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/january-1-2027-id1100083.html",
+    "source": "rri.ro",
+    "theme": "press",
+    "date": "2027-01-01T12:15:00+00:00",
+    "countries": [
      "RO"
     ]
    }
   ],
   "IT": [
    {
-    "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-27T23:00:00+00:00",
+    "title": "The Soprano Meets The Studio in Paramount+ Gritty Crime Miniseries",
+    "url": "https://collider.com/the-sopranos-meets-the-studio-paramount-plus-miniseries-the-offer/",
+    "source": "collider.com",
+    "theme": "press",
+    "date": "2027-01-01T21:15:00+00:00",
     "countries": [
-     "IT",
-     "SK",
-     "RO"
+     "IT"
     ]
    },
    {
-    "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the ",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-23T17:33:49+00:00",
+    "title": "I see a new Nigeria ; let beware of new terrorist group - Prophetess Eneson",
+    "url": "https://blueprint.ng/i-see-a-new-nigeria-lets-beware-of-new-terrorist-group-prophetess-eneson/",
+    "source": "blueprint.ng",
+    "theme": "press",
+    "date": "2027-01-01T21:00:00+00:00",
     "countries": [
-     "FR",
-     "DE",
-     "GB",
-     "IT",
-     "PL"
+     "IT"
+    ]
+   },
+   {
+    "title": "40 Most Anticipated 2027 TV Shows",
+    "url": "https://www.thewrap.com/creative-content/tv-shows/most-anticipated-2027-tv-shows-list/",
+    "source": "thewrap.com",
+    "theme": "press",
+    "date": "2027-01-01T20:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Only 7 Thriller Books Are As Good As Gone Girl",
+    "url": "https://screenrant.com/thriller-books-as-good-as-gone-girl/",
+    "source": "screenrant.com",
+    "theme": "press",
+    "date": "2027-01-01T19:30:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "The year ahead : What the world can expect in 2027",
+    "url": "https://www.wshu.org/npr-news/2027-01-01/the-year-ahead-what-the-world-can-expect-in-2027",
+    "source": "wshu.org",
+    "theme": "press",
+    "date": "2027-01-01T19:15:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Pakistan rejects India criticism of Afghanistan strikes",
+    "url": "https://www.pakistantoday.com.pk/2027/01/01/pakistan-rejects-indias-criticism-of-afghanistan-strikes-accuses-it-of-selective-outrage",
+    "source": "pakistantoday.com.pk",
+    "theme": "press",
+    "date": "2027-01-01T19:15:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "Boom time for SL tourism",
+    "url": "https://www.ft.lk/ft_view__editorial/Boom-time-for-SL-tourism/58-802309",
+    "source": "ft.lk",
+    "theme": "press",
+    "date": "2027-01-01T19:00:00+00:00",
+    "countries": [
+     "IT"
+    ]
+   },
+   {
+    "title": "50 Most Anticipated Movies of 2027",
+    "url": "https://www.rollingstone.com/tv-movies/tv-movie-lists/most-anticipated-movies-2027-1235669725/",
+    "source": "rollingstone.com",
+    "theme": "press",
+    "date": "2027-01-01T17:45:00+00:00",
+    "countries": [
+     "IT"
     ]
    }
   ],
   "SK": [
    {
-    "title": "Commission disburses more than €33 billion in final payments to Italy, Romania and Slovakia, closing a landmark chapter in Europe's recovery and transformation",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-27T23:00:00+00:00",
+    "title": "EU Bans Russian LNG Imports as Europe Deepens Energy Breakaway",
+    "url": "https://www.opinionnigeria.com/eu-implements-ban-on-russian-lng-imports-in-latest-move-to-cut-moscows-energy-revenue/",
+    "source": "opinionnigeria.com",
+    "theme": "press",
+    "date": "2027-01-01T20:15:00+00:00",
     "countries": [
-     "IT",
-     "SK",
-     "RO"
+     "SK"
+    ]
+   },
+   {
+    "title": "What does the EU full ban on Russian LNG imports mean for Europe ?",
+    "url": "http://www.middleeaststar.com/news/279537534/what-does-the-eu-full-ban-on-russian-lng-imports-mean-for-europe",
+    "source": "middleeaststar.com",
+    "theme": "press",
+    "date": "2027-01-01T19:30:00+00:00",
+    "countries": [
+     "SK"
+    ]
+   },
+   {
+    "title": "What does the EU full ban on Russian LNG imports mean for Europe ?",
+    "url": "http://www.iraqsun.com/news/279537534/what-does-the-eu-full-ban-on-russian-lng-imports-mean-for-europe",
+    "source": "iraqsun.com",
+    "theme": "press",
+    "date": "2027-01-01T19:15:00+00:00",
+    "countries": [
+     "SK"
+    ]
+   },
+   {
+    "title": "EU ban on Russian LNG imports comes into effect",
+    "url": "https://www.thelocal.no/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+    "source": "thelocal.no",
+    "theme": "press",
+    "date": "2027-01-01T18:30:00+00:00",
+    "countries": [
+     "SK"
+    ]
+   },
+   {
+    "title": "What does the EU full ban on Russian LNG imports mean for Europe ?",
+    "url": "http://www.iranherald.com/news/279537534/what-does-the-eu-full-ban-on-russian-lng-imports-mean-for-europe",
+    "source": "iranherald.com",
+    "theme": "press",
+    "date": "2027-01-01T18:15:00+00:00",
+    "countries": [
+     "SK"
+    ]
+   },
+   {
+    "title": "EU ban on Russian LNG imports comes into effect",
+    "url": "https://www.thelocal.de/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+    "source": "thelocal.de",
+    "theme": "press",
+    "date": "2027-01-01T18:15:00+00:00",
+    "countries": [
+     "SK"
+    ]
+   },
+   {
+    "title": "What does the EU full ban on Russian LNG imports mean for Europe ?",
+    "url": "http://www.bignewsnetwork.com/news/279537534/what-does-the-eu-full-ban-on-russian-lng-imports-mean-for-europe",
+    "source": "bignewsnetwork.com",
+    "theme": "press",
+    "date": "2027-01-01T17:45:00+00:00",
+    "countries": [
+     "SK"
+    ]
+   },
+   {
+    "title": "What does the EU full ban on Russian LNG imports mean for Europe ?",
+    "url": "http://www.europesun.com/news/279537534/what-does-the-eu-full-ban-on-russian-lng-imports-mean-for-europe",
+    "source": "europesun.com",
+    "theme": "press",
+    "date": "2027-01-01T17:45:00+00:00",
+    "countries": [
+     "SK"
     ]
    }
   ],
@@ -318,97 +780,163 @@
   ],
   "PL": [
    {
-    "title": "Statement by the President of the European Commission, the President of the European Council, the President of France, the Chancellor of Germany, the President of the Council of Ministers of Italy, and the Prime Ministers of Poland and the ",
-    "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925",
-    "source": "Commission européenne",
-    "theme": "grid",
-    "date": "2026-12-23T17:33:49+00:00",
+    "title": "Next stop , Itbayat",
+    "url": "https://tribune.net.ph/2027/01/01/next-stop-itbayat",
+    "source": "tribune.net.ph",
+    "theme": "press",
+    "date": "2027-01-01T21:15:00+00:00",
     "countries": [
-     "FR",
-     "DE",
-     "GB",
-     "IT",
+     "PL"
+    ]
+   },
+   {
+    "title": "Russia Doubles Attacks on Naftogaz Facilities to 506 in 2026",
+    "url": "https://www.kyivpost.com/post/94344",
+    "source": "kyivpost.com",
+    "theme": "press",
+    "date": "2027-01-01T17:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Russia God of War , Part 1 : How a sickly boy became one of history greatest commanders",
+    "url": "http://www.bignewsnetwork.com/news/279537659/russia-god-of-war-part-1-how-a-sickly-boy-became-one-of-history-greatest-commanders",
+    "source": "bignewsnetwork.com",
+    "theme": "press",
+    "date": "2027-01-01T17:45:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "The year ahead : What the world can expect in 2027",
+    "url": "https://www.ijpr.org/npr-news/2026-12-31/the-year-ahead-what-the-world-can-expect-in-2027",
+    "source": "ijpr.org",
+    "theme": "press",
+    "date": "2027-01-01T16:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "Indonesia - Romania trade surges 152 percent to US$647 . 3 million in 2026",
+    "url": "https://en.antaranews.com/news/452359/indonesia-romania-trade-surges-152-percent-to-us6473-million-in-2026",
+    "source": "en.antaranews.com",
+    "theme": "press",
+    "date": "2027-01-01T16:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "The year ahead : What the world can expect in 2027 – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2027/01/01/the-year-ahead-what-the-world-can-expect-in-2027-19/",
+    "source": "ghanamma.com",
+    "theme": "press",
+    "date": "2027-01-01T15:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "2026 in Review : Top 10 Events That Shook Europe , From War to Hybrid Attacks and Political Upheaval",
+    "url": "https://www.latintimes.com/europe-2026-war-unrest-political-change-603782",
+    "source": "latintimes.com",
+    "theme": "press",
+    "date": "2027-01-01T15:00:00+00:00",
+    "countries": [
+     "PL"
+    ]
+   },
+   {
+    "title": "EU Leaders Face January 2027 Deadline to Agree 2028 - 2034 Budget",
+    "url": "https://www.latintimes.com/eu-2028-2034-budget-talks-elections-603711",
+    "source": "latintimes.com",
+    "theme": "press",
+    "date": "2027-01-01T15:00:00+00:00",
+    "countries": [
      "PL"
     ]
    }
   ],
   "ES": [
    {
-    "title": "Why Elizabeth I remained the Virgin Queen",
-    "url": "https://www.historyextra.com/period/elizabethan/elizabeth-i-the-virgin-queen/",
-    "source": "historyextra.com",
+    "title": "World Welcomes 2027 With Fireworks as 2026 Leaves Behind War .",
+    "url": "https://dailyk2.com/world-welcomes-2027-with-fireworks-as-2026-leaves-behind-war-climate-disasters-and-ai-fears/",
+    "source": "dailyk2.com",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T20:15:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "Act of defiance , fierce clash over Ukraine leadership - They ask for 100 F - 16s , Europe completely cuts off Russian LNG",
-    "url": "https://www.bankingnews.gr/diethni/articles/920338/act-of-defiance-fierce-clash-over-ukraines-leadership-they-ask-for-100-f-16s-europe-completely-cuts-off-russian-lng",
-    "source": "bankingnews.gr",
+    "title": "Interview | 2026 FIM Women Enduro World Champion Rachel Gutish",
+    "url": "https://www.cyclenews.com/2027/01/article/interview-2026-fim-womens-enduro-world-champion-rachel-gutish/",
+    "source": "cyclenews.com",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T20:00:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "The British see Marine Le Pen in France , escalation in Ukraine , and Iran energy omnipotence in 2027",
-    "url": "https://www.bankingnews.gr/diethni/articles/920335/the-british-see-marine-le-pen-in-france-escalation-in-ukraine-and-irans-energy-omnipotence-in-2027%20title=",
-    "source": "bankingnews.gr",
+    "title": "HOW MALAWI CAN COME OUT OF PERENNIAL FOREIGN CURRENCY SHORTAGES",
+    "url": "https://www.maravipost.com/how-malawi-can-come-out-of-perennial-foreign-currency-shortages/",
+    "source": "maravipost.com",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T19:00:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "It history repeating : Donald Trump is not the first US president to want to control Cuba",
-    "url": "https://www.aol.co.uk/articles/history-repeating-donald-trump-not-120020000.html",
-    "source": "aol.co.uk",
+    "title": "12 Days of Amazing People from 2026 : Brooklyn Boldt",
+    "url": "https://cloverdalereporter.com/2027/01/01/12-days-of-amazing-people-from-2026-brooklyn-boldt/",
+    "source": "cloverdalereporter.com",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T17:45:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "The kids have stepped up on the world stage : Are we doing enough for U12 & U15 athletes ? – Interview with Joep Van Bakel",
-    "url": "https://www.totalsup.com/news/u12-u15-young-sup-athletes-on-the-world-stage-joep-van-bakel/",
-    "source": "totalsup.com",
+    "title": "Baby boomers had it all , but they didnt keep it all | Older people",
+    "url": "https://www.theguardian.com/society/2027/jan/01/baby-boomers-had-it-all-but-they-didnt-keep-it-all",
+    "source": "theguardian.com",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T17:30:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "Boiling Oil Was an Occasional Weapon in Medieval Sieges",
-    "url": "https://www.ancient-origins.net/news-history-archaeology/medieval-castles-boiling-oil-sieges-fact-check-00128642",
-    "source": "ancient-origins.net",
+    "title": "Foods believed to bring good luck in a new year include a few sweet surprises",
+    "url": "https://www.foxnews.com/food-drink/from-midnight-grapes-smashed-pomegranates-3-foods-bring-luck-new-year",
+    "source": "foxnews.com",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T17:30:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "Act of defiance , fierce clash over Ukraine leadership - They ask for 100 F - 16s , Europe completely cuts off Russian LNG",
-    "url": "https://www.bankingnews.gr/diethni/articles/920338/act-of-defiance-fierce-clash-over-ukraines-leadership-they-ask-for-100-f-16s-europe-completely-cuts-off-russian-lng%20title=",
-    "source": "bankingnews.gr",
+    "title": "What Next for Cuba ?",
+    "url": "https://pjmedia.com/eric-florack/2027/01/01/whats-next-for-cuba-n4960965",
+    "source": "pjmedia.com",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T17:30:00+00:00",
     "countries": [
      "ES"
     ]
    },
    {
-    "title": "The British see Marine Le Pen in France , escalation in Ukraine , and Iran energy omnipotence in 2027",
-    "url": "https://www.bankingnews.gr/diethni/articles/920335/the-british-see-marine-le-pen-in-france-escalation-in-ukraine-and-irans-energy-omnipotence-in-2027",
-    "source": "bankingnews.gr",
+    "title": "It only going to get worse : Britain heading for a climate crisis in 2027",
+    "url": "https://www.independent.co.uk/weather/uk-heatwaves-record-breaking-summer-climate-change-b3088813.html",
+    "source": "independent.co.uk",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T17:30:00+00:00",
     "countries": [
      "ES"
     ]
@@ -416,73 +944,105 @@
   ],
   "PT": [
    {
-    "title": "New Year Eve : How the world ushered in 2027",
-    "url": "https://www.dw.com/en/new-years-eve-how-the-world-ushered-in-2027/live-80324032",
-    "source": "dw.com",
+    "title": "Chinese welcome 2027 with pride , aspirations",
+    "url": "http://www.centralasiatimes.com/news/279537405/chinese-welcome-2027-with-pride-aspirations",
+    "source": "centralasiatimes.com",
     "theme": "press",
-    "date": "2027-01-01T12:15:00+00:00",
-    "countries": [
-     "PT"
-    ]
-   },
-   {
-    "title": "Ogbonge stories wey make headlines for 2026 – Information Nigeria Pidgin",
-    "url": "https://pidgin.informationng.com/?p=36725",
-    "source": "pidgin.informationng.com",
-    "theme": "press",
-    "date": "2027-01-01T12:15:00+00:00",
+    "date": "2027-01-01T19:45:00+00:00",
     "countries": [
      "PT"
     ]
    },
    {
     "title": "China Focus : Chinese welcome 2027 with pride , aspirations",
-    "url": "http://www.bignewsnetwork.com/news/279537277/china-focus-chinese-welcome-2027-with-pride-aspirations",
-    "source": "bignewsnetwork.com",
+    "url": "http://www.centralasiatimes.com/news/279537277/china-focus-chinese-welcome-2027-with-pride-aspirations",
+    "source": "centralasiatimes.com",
     "theme": "press",
-    "date": "2027-01-01T12:15:00+00:00",
+    "date": "2027-01-01T19:45:00+00:00",
     "countries": [
      "PT"
     ]
    },
    {
-    "title": "France 2027 presidential election has the country and Europe on edge – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2027/01/01/frances-2027-presidential-election-has-the-country-and-europe-on-edge-2/",
-    "source": "ghanamma.com",
+    "title": "Chinese welcome 2027 with pride , aspirations",
+    "url": "http://www.afghanistannews.net/news/279537405/chinese-welcome-2027-with-pride-aspirations",
+    "source": "afghanistannews.net",
     "theme": "press",
-    "date": "2027-01-01T11:30:00+00:00",
+    "date": "2027-01-01T19:30:00+00:00",
     "countries": [
      "PT"
     ]
    },
    {
-    "title": "70 Pieces Of Positive News To Remind You That It Not All Bad Out There",
-    "url": "https://www.aol.com/articles/70-pieces-positive-news-remind-060103000.html",
-    "source": "aol.com",
+    "title": "Chinese welcome 2027 with pride , aspirations",
+    "url": "http://www.japanherald.com/news/279537405/chinese-welcome-2027-with-pride-aspirations",
+    "source": "japanherald.com",
     "theme": "press",
-    "date": "2027-01-01T11:15:00+00:00",
+    "date": "2027-01-01T17:30:00+00:00",
     "countries": [
      "PT"
     ]
    },
    {
-    "title": "France 2027 presidential election has the country and Europe on edge – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2027/01/01/frances-2027-presidential-election-has-the-country-and-europe-on-edge/",
-    "source": "ghanamma.com",
+    "title": "China Focus : Chinese welcome 2027 with pride , aspirations",
+    "url": "http://www.hongkongherald.com/news/279537277/china-focus-chinese-welcome-2027-with-pride-aspirations",
+    "source": "hongkongherald.com",
     "theme": "press",
-    "date": "2027-01-01T11:15:00+00:00",
+    "date": "2027-01-01T17:15:00+00:00",
     "countries": [
      "PT"
     ]
    },
    {
-    "title": "70 Great Comics Illustrating Positive News Stories From Artist Mauro Gatti",
-    "url": "https://www.boredpanda.com/wholesome-good-news-mauro-gatti/",
-    "source": "boredpanda.com",
+    "title": "Chinese welcome 2027 with pride , aspirations",
+    "url": "http://www.shanghainews.net/news/279537405/chinese-welcome-2027-with-pride-aspirations",
+    "source": "shanghainews.net",
     "theme": "press",
-    "date": "2027-01-01T10:00:00+00:00",
+    "date": "2027-01-01T16:00:00+00:00",
     "countries": [
      "PT"
+    ]
+   },
+   {
+    "title": "Chinese welcome 2027 with pride , aspirations",
+    "url": "http://www.singaporestar.com/news/279537405/chinese-welcome-2027-with-pride-aspirations",
+    "source": "singaporestar.com",
+    "theme": "press",
+    "date": "2027-01-01T15:45:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   },
+   {
+    "title": "Chinese welcome 2027 with pride , aspirations",
+    "url": "http://www.asiabulletin.com/news/279537405/chinese-welcome-2027-with-pride-aspirations",
+    "source": "asiabulletin.com",
+    "theme": "press",
+    "date": "2027-01-01T15:30:00+00:00",
+    "countries": [
+     "PT"
+    ]
+   }
+  ],
+  "CZ": [
+   {
+    "title": "USA takes down Sweden to win Group A in Red Deer at World Juniors",
+    "url": "https://reddeeradvocate.com/2027/01/01/usa-takes-down-sweden-to-win-group-a-in-red-deer-at-world-juniors/",
+    "source": "reddeeradvocate.com",
+    "theme": "press",
+    "date": "2027-01-01T18:15:00+00:00",
+    "countries": [
+     "CZ"
+    ]
+   },
+   {
+    "title": "David Lewandowski form gives Germany some leverage ahead of relegation round contest vs Norway",
+    "url": "https://oilonwhyte.com/david-lewandowski-s-form-gives-germany-some-leverage-ahead-of-relegation-round-contest-vs-norway-01mb3x8e13kj",
+    "source": "oilonwhyte.com",
+    "theme": "press",
+    "date": "2027-01-01T13:15:00+00:00",
+    "countries": [
+     "CZ"
     ]
    },
    {
@@ -492,11 +1052,9 @@
     "theme": "press",
     "date": "2027-01-01T09:30:00+00:00",
     "countries": [
-     "PT"
+     "CZ"
     ]
-   }
-  ],
-  "CZ": [
+   },
    {
     "title": "Canada clinches top seed in New Year Eve victory over Czechia at World Juniors",
     "url": "https://www.ckom.com/2026/12/31/canada-clinches-top-seed-new-years-eve-victory-czechia-world-juniors/",
@@ -546,39 +1104,91 @@
     "countries": [
      "CZ"
     ]
-   },
+   }
+  ],
+  "GR": [
    {
-    "title": "Slovakia outlasts Germany in overtime at World Juniors",
-    "url": "https://reddeeradvocate.com/2026/12/31/slovakia-outlasts-germany-in-overtime-at-world-juniors/",
-    "source": "reddeeradvocate.com",
+    "title": "2026 in review : A look back at some of the biggest stories in Rochester",
+    "url": "https://www.whec.com/top-news/2026-in-review-a-look-back-at-some-of-the-biggest-stories-in-rochester/",
+    "source": "whec.com",
     "theme": "press",
-    "date": "2026-12-31T18:45:00+00:00",
+    "date": "2027-01-01T21:00:00+00:00",
     "countries": [
-     "CZ"
+     "GR"
     ]
    },
    {
-    "title": "Ukraine Receives 9 Electric Locomotives From Slovakia , Czechia",
-    "url": "https://www.kyivpost.com/post/94304",
-    "source": "kyivpost.com",
+    "title": "State Department Claims Historic 2026 Victories for Americans",
+    "url": "https://www.miragenews.com/state-department-claims-historic-2026-victories-1801367/",
+    "source": "miragenews.com",
     "theme": "press",
-    "date": "2026-12-31T18:30:00+00:00",
+    "date": "2027-01-01T18:15:00+00:00",
     "countries": [
-     "CZ"
+     "GR"
     ]
    },
    {
-    "title": "Canuck top prospects are owning the ice for Canada at World Juniors | Daily Hive",
-    "url": "https://dailyhive.com/vancouver/canucks-prospects-are-owning-the-ice-for-canada-at-world-juniors",
-    "source": "dailyhive.com",
+    "title": "What New Year resolutions should famous people have made ? 8 historians have their say",
+    "url": "https://www.historyextra.com/membership/what-new-years-resolutions-should-famous-people-have-made-8-historians-have-their-say/",
+    "source": "historyextra.com",
     "theme": "press",
-    "date": "2026-12-30T20:45:00+00:00",
+    "date": "2027-01-01T17:30:00+00:00",
     "countries": [
-     "CZ"
+     "GR"
+    ]
+   },
+   {
+    "title": "Archaeologists Just Found a Pebble Mosaic Half the Size of a Tennis Court at the Greek School Where Aristotle May Have Taught Alexander the Great",
+    "url": "https://dailygalaxy.com/2027/01/ancient-mosaic-found-aristotle-school/",
+    "source": "dailygalaxy.com",
+    "theme": "press",
+    "date": "2027-01-01T17:15:00+00:00",
+    "countries": [
+     "GR"
     ]
    }
   ],
   "NO": [
+   {
+    "title": "Finnish premier proposes wealth fund to share returns from data center investments",
+    "url": "https://aa.com.tr/en/europe/finnish-premier-proposes-wealth-fund-to-share-returns-from-data-center-investments/4178178",
+    "source": "aa.com.tr",
+    "theme": "press",
+    "date": "2027-01-01T17:15:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Remembering influential figures and stars who have died in 2026",
+    "url": "https://www.ksla.com/2026/12/31/remembering-influential-figures-stars-who-have-died-2026/",
+    "source": "ksla.com",
+    "theme": "press",
+    "date": "2027-01-01T14:00:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Energy bills soar by 26 per cent as new price cap comes into force today - NATIONAL NEWS",
+    "url": "https://bromsgrovestandard.co.uk/news/energy-bills-soar-by-26-per-cent-as-new-price-cap-comes-into-force-today-national-news-67005/",
+    "source": "bromsgrovestandard.co.uk",
+    "theme": "press",
+    "date": "2027-01-01T13:30:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
+   {
+    "title": "Energy bills soar by 26 per cent as new price cap comes into force today - NATIONAL NEWS",
+    "url": "https://redditchstandard.co.uk/news/energy-bills-soar-by-26-per-cent-as-new-price-cap-comes-into-force-today-national-news-67005/",
+    "source": "redditchstandard.co.uk",
+    "theme": "press",
+    "date": "2027-01-01T13:30:00+00:00",
+    "countries": [
+     "NO"
+    ]
+   },
    {
     "title": "Energy bills soar by 26 per cent as new price cap comes into force today - NATIONAL NEWS",
     "url": "https://droitwichstandard.co.uk/news/energy-bills-soar-by-26-per-cent-as-new-price-cap-comes-into-force-today-national-news-67005/",
@@ -588,79 +1198,203 @@
     "countries": [
      "NO"
     ]
-   },
+   }
+  ],
+  "SE": [
    {
-    "title": "2027 Almanac …",
-    "url": "https://sluggerotoole.com/2027/01/01/2027-almanac/",
-    "source": "sluggerotoole.com",
+    "title": "New York Rangers December Prospect Pipeline Scouting Report",
+    "url": "https://www.blueshirtbanter.com/new-york-rangers-december-prospect-pipeline-scouting-report-2/",
+    "source": "blueshirtbanter.com",
     "theme": "press",
-    "date": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01T19:15:00+00:00",
     "countries": [
-     "NO"
+     "SE"
     ]
    },
    {
-    "title": "Energy bills soar by 26 per cent as new price cap comes into force today - NATIONAL NEWS",
-    "url": "https://leamingtonobserver.co.uk/news/energy-bills-soar-by-26-per-cent-as-new-price-cap-comes-into-force-today-national-news-67005/",
-    "source": "leamingtonobserver.co.uk",
+    "title": "Ukraine to fight back with Swedish jets : Zelenskiy",
+    "url": "https://www.bendigoadvertiser.com.au/story/9416268/ukraine-to-fight-back-with-swedish-jets-zelenskiy/",
+    "source": "bendigoadvertiser.com.au",
     "theme": "press",
-    "date": "2027-01-01T11:45:00+00:00",
+    "date": "2027-01-01T18:15:00+00:00",
     "countries": [
-     "NO"
+     "SE"
     ]
    },
    {
-    "title": "Energy bills soar by 26 per cent as new price cap comes into force today - NATIONAL NEWS",
-    "url": "https://coventryobserver.co.uk/news/energy-bills-soar-by-26-per-cent-as-new-price-cap-comes-into-force-today-national-news-67005/",
-    "source": "coventryobserver.co.uk",
+    "title": "Ukraine to fight back with Swedish jets : Zelenskiy",
+    "url": "https://www.singletonargus.com.au/story/9416268/ukraine-to-fight-back-with-swedish-jets-zelenskiy/",
+    "source": "singletonargus.com.au",
     "theme": "press",
-    "date": "2027-01-01T11:15:00+00:00",
+    "date": "2027-01-01T18:15:00+00:00",
     "countries": [
-     "NO"
+     "SE"
     ]
    },
    {
-    "title": "Year in review : A look at events in November 2026",
-    "url": "https://www.niagarafallsreview.ca/news/canada/year-in-review-a-look-at-events-in-november-2026/article_20ee7596-fa10-511b-adbd-2d585e315462.html",
-    "source": "niagarafallsreview.ca",
+    "title": "Ukraine to fight back with Swedish jets : Zelenskiy",
+    "url": "https://www.newcastleherald.com.au/story/9416268/ukraine-to-fight-back-with-swedish-jets-zelenskiy/",
+    "source": "newcastleherald.com.au",
     "theme": "press",
-    "date": "2027-01-01T10:00:00+00:00",
+    "date": "2027-01-01T18:15:00+00:00",
     "countries": [
-     "NO"
+     "SE"
     ]
    },
    {
-    "title": "Year in review : A look at events in November 2026",
-    "url": "https://www.wellandtribune.ca/news/canada/year-in-review-a-look-at-events-in-november-2026/article_c2b5092b-e06c-54b3-b666-3376dd2ceb29.html",
-    "source": "wellandtribune.ca",
+    "title": "Ukraine to fight back with Swedish jets : Zelenskiy",
+    "url": "https://www.northerndailyleader.com.au/story/9416268/ukraine-to-fight-back-with-swedish-jets-zelenskiy/",
+    "source": "northerndailyleader.com.au",
     "theme": "press",
-    "date": "2027-01-01T10:00:00+00:00",
+    "date": "2027-01-01T18:15:00+00:00",
     "countries": [
-     "NO"
+     "SE"
     ]
    },
    {
-    "title": "Year in review : A look at events in September 2026",
-    "url": "https://www.wellandtribune.ca/news/canada/year-in-review-a-look-at-events-in-september-2026/article_1e8b47fb-4041-5266-85a7-8397cec7dbf4.html",
-    "source": "wellandtribune.ca",
+    "title": "Ukraine to fight back with Swedish jets : Zelenskiy",
+    "url": "https://www.examiner.com.au/story/9416268/ukraine-to-fight-back-with-swedish-jets-zelenskiy/",
+    "source": "examiner.com.au",
     "theme": "press",
-    "date": "2027-01-01T10:00:00+00:00",
+    "date": "2027-01-01T18:00:00+00:00",
     "countries": [
-     "NO"
+     "SE"
     ]
    },
    {
-    "title": "Year in review : A look at events in September 2026",
-    "url": "https://www.niagarafallsreview.ca/news/canada/year-in-review-a-look-at-events-in-september-2026/article_79eec527-95af-553b-9554-3cfec4470a59.html",
-    "source": "niagarafallsreview.ca",
+    "title": "Ukraine to fight back with Swedish jets : Zelenskiy",
+    "url": "https://www.dailyadvertiser.com.au/story/9416268/ukraine-to-fight-back-with-swedish-jets-zelenskiy/",
+    "source": "dailyadvertiser.com.au",
     "theme": "press",
-    "date": "2027-01-01T10:00:00+00:00",
+    "date": "2027-01-01T17:30:00+00:00",
     "countries": [
-     "NO"
+     "SE"
     ]
    }
   ],
-  "RS": [
+  "DK": [
+   {
+    "title": "Ukraine formally ends Zaluzhnyi tenure as ambassador to Britain – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2027/01/01/ukraine-formally-ends-zaluzhnyis-tenure-as-ambassador-to-britain-3/",
+    "source": "ghanamma.com",
+    "theme": "press",
+    "date": "2027-01-01T20:15:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   },
+   {
+    "title": "Ukraine formally ends Zaluzhnyi tenure as ambassador to Britain – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2027/01/01/ukraine-formally-ends-zaluzhnyis-tenure-as-ambassador-to-britain/",
+    "source": "ghanamma.com",
+    "theme": "press",
+    "date": "2027-01-01T19:45:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   },
+   {
+    "title": "She Was A Queen Who Fell In Love With Her Husband Doctor , Which Ended With His Execution And Her Exile",
+    "url": "https://www.chipchick.com/caroline-matilda-queen-of-denmark",
+    "source": "chipchick.com",
+    "theme": "press",
+    "date": "2027-01-01T19:30:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   },
+   {
+    "title": "We Do Not Own Greenland",
+    "url": "https://www.dailykos.com/stories/2027/1/1/800149539/community/we-do-not-own-greenland/",
+    "source": "dailykos.com",
+    "theme": "press",
+    "date": "2027-01-01T18:45:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   },
+   {
+    "title": "Last night , Europe had violent , third - world - style New Year celebrations",
+    "url": "https://www.americanthinker.com/blog/2027/01/last-night-europe-had-violent-third-world-style-new-year-s-celebrations/",
+    "source": "americanthinker.com",
+    "theme": "press",
+    "date": "2027-01-01T17:45:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   },
+   {
+    "title": "The Screening Room | Chuck Koplinski favorite films of 2026",
+    "url": "https://www.news-gazette.com/arts-entertainment/film-television/the-screening-room-chuck-koplinskis-favorite-films-of-2026/article_fb3a0f8f-e7ea-4878-9dff-9ff8c7b499fa.html",
+    "source": "news-gazette.com",
+    "theme": "press",
+    "date": "2027-01-01T17:30:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   },
+   {
+    "title": "2027 : Trump faces impeachment as new Congress convenes - Blueprint Newspapers Limited",
+    "url": "https://blueprint.ng/2027-trump-faces-impeachment-as-new-congress-convenes/",
+    "source": "blueprint.ng",
+    "theme": "press",
+    "date": "2027-01-01T16:30:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   },
+   {
+    "title": "EU ban on Russian LNG imports comes into effect",
+    "url": "https://www.thelocal.dk/20270101/eu-ban-on-russian-lng-imports-comes-into-effect",
+    "source": "thelocal.dk",
+    "theme": "press",
+    "date": "2027-01-01T16:00:00+00:00",
+    "countries": [
+     "DK"
+    ]
+   }
+  ],
+  "EE": [
+   {
+    "title": "The year ahead : What the world can expect in 2027 – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2027/01/01/the-year-ahead-what-the-world-can-expect-in-2027-17/",
+    "source": "ghanamma.com",
+    "theme": "press",
+    "date": "2027-01-01T14:00:00+00:00",
+    "countries": [
+     "EE"
+    ]
+   },
+   {
+    "title": "The year ahead : What the world can expect in 2027 – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2027/01/01/the-year-ahead-what-the-world-can-expect-in-2027-16/",
+    "source": "ghanamma.com",
+    "theme": "press",
+    "date": "2027-01-01T13:30:00+00:00",
+    "countries": [
+     "EE"
+    ]
+   },
+   {
+    "title": "Why 2027 Could Push Europe Integration Effort to the Brink - Jowhar News Leader",
+    "url": "https://jowhar.com/why-2027-could-push-europes-integration-effort-to-the-brink/",
+    "source": "jowhar.com",
+    "theme": "press",
+    "date": "2027-01-01T13:15:00+00:00",
+    "countries": [
+     "EE"
+    ]
+   },
+   {
+    "title": "The year ahead : What the world can expect in 2027 – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2027/01/01/the-year-ahead-what-the-world-can-expect-in-2027-15/",
+    "source": "ghanamma.com",
+    "theme": "press",
+    "date": "2027-01-01T13:00:00+00:00",
+    "countries": [
+     "EE"
+    ]
+   },
    {
     "title": "The year ahead : What the world can expect in 2027 – Ghanamma . com",
     "url": "https://www.ghanamma.com/2027/01/01/the-year-ahead-what-the-world-can-expect-in-2027-14/",
@@ -668,75 +1402,101 @@
     "theme": "press",
     "date": "2027-01-01T12:30:00+00:00",
     "countries": [
-     "RS"
+     "EE"
     ]
    },
    {
-    "title": "The year ahead : What the world can expect in 2027 – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2027/01/01/the-year-ahead-what-the-world-can-expect-in-2027-13/",
+    "title": "Vienna New Year Concert 2027 : Sokhiev amid 4 - country boycott",
+    "url": "https://www.el-balad.com/17082040",
+    "source": "el-balad.com",
+    "theme": "press",
+    "date": "2027-01-01T12:15:00+00:00",
+    "countries": [
+     "EE"
+    ]
+   }
+  ],
+  "LV": [
+   {
+    "title": "Pakistan concludes eighth UNSC term amid global crises",
+    "url": "https://dunyanews.tv/en/Pakistan/991262-pakistan-concludes-eighth-unsc-term-amid-global-crises",
+    "source": "dunyanews.tv",
+    "theme": "press",
+    "date": "2026-12-31T23:30:00+00:00",
+    "countries": [
+     "LV"
+    ]
+   },
+   {
+    "title": "Michael Celmins of Santa Barbara , 1944 - 2026",
+    "url": "https://www.noozhawk.com/michael-celmins-of-santa-barbara-1944-2026/",
+    "source": "noozhawk.com",
+    "theme": "press",
+    "date": "2026-12-31T20:00:00+00:00",
+    "countries": [
+     "LV"
+    ]
+   },
+   {
+    "title": "Pakistan ends eighth UNSC term amid global crises , citing commitment to UN Charter",
+    "url": "https://tribune.com.pk/story/2648328/pakistan-ends-eighth-unsc-term-amid-global-crises-citing-commitment-to-un-charter",
+    "source": "tribune.com.pk",
+    "theme": "press",
+    "date": "2026-12-31T19:45:00+00:00",
+    "countries": [
+     "LV"
+    ]
+   }
+  ],
+  "LT": [
+   {
+    "title": "Lithuania takes over EU presidency with defence and Ukraine high on agenda – Ghanamma . com",
+    "url": "https://www.ghanamma.com/2027/01/01/lithuania-takes-over-eu-presidency-with-defence-and-ukraine-high-on-agenda/",
     "source": "ghanamma.com",
     "theme": "press",
-    "date": "2027-01-01T12:00:00+00:00",
+    "date": "2027-01-01T14:15:00+00:00",
     "countries": [
-     "RS"
+     "LT"
     ]
    },
    {
-    "title": "The year ahead : What the world can expect in 2027",
-    "url": "https://www.weaa.org/2027-01-01/the-year-ahead-what-the-world-can-expect-in-2027",
-    "source": "weaa.org",
+    "title": "Ukraine Doubles Strikes on Russian Oil Refineries in 2026 , Analyst Says",
+    "url": "https://www.kyivpost.com/post/94322",
+    "source": "kyivpost.com",
     "theme": "press",
-    "date": "2027-01-01T11:45:00+00:00",
+    "date": "2027-01-01T08:30:00+00:00",
     "countries": [
-     "RS"
+     "LT"
     ]
    },
    {
-    "title": "The year ahead : What the world can expect in 2027",
-    "url": "https://www.wemu.org/npr-national-news/2027-01-01/the-year-ahead-what-the-world-can-expect-in-2027",
-    "source": "wemu.org",
+    "title": "Lithuania approves $212m defence industry investment plan",
+    "url": "https://www.army-technology.com/news/lithuania-defence-industry-investment-plan/",
+    "source": "army-technology.com",
     "theme": "press",
-    "date": "2027-01-01T11:45:00+00:00",
+    "date": "2027-01-01T00:15:00+00:00",
     "countries": [
-     "RS"
+     "LT"
     ]
    },
    {
-    "title": "The year ahead : What the world can expect in 2027",
-    "url": "https://www.upr.org/npr-news/2026-12-31/the-year-ahead-what-the-world-can-expect-in-2027",
-    "source": "upr.org",
+    "title": "Russia Plans Kaliningrad Troop Buildup As Ukraine Truce Begins",
+    "url": "https://www.worthynews.com/120130-russia-kaliningrad-troop-buildup-ukraine-ceasefire",
+    "source": "worthynews.com",
     "theme": "press",
-    "date": "2027-01-01T11:45:00+00:00",
+    "date": "2026-12-31T18:45:00+00:00",
     "countries": [
-     "RS"
+     "LT"
     ]
-   },
+   }
+  ],
+  "RS": [
    {
-    "title": "The year ahead : What the world can expect in 2027 – Ghanamma . com",
-    "url": "https://www.ghanamma.com/2027/01/01/the-year-ahead-what-the-world-can-expect-in-2027-12/",
-    "source": "ghanamma.com",
+    "title": "No shortage of countries for old people",
+    "url": "https://www.taipeitimes.com/News/editorials/archives/2027/01/02/2003870482",
+    "source": "taipeitimes.com",
     "theme": "press",
-    "date": "2027-01-01T11:30:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "The year ahead : What the world can expect in 2027",
-    "url": "https://www.interlochenpublicradio.org/2027-01-01/the-year-ahead-what-the-world-can-expect-in-2027",
-    "source": "interlochenpublicradio.org",
-    "theme": "press",
-    "date": "2027-01-01T11:15:00+00:00",
-    "countries": [
-     "RS"
-    ]
-   },
-   {
-    "title": "The year ahead : What the world can expect in 2027",
-    "url": "https://wysu.org/npr-national-news/2027-01-01/the-year-ahead-what-the-world-can-expect-in-2027",
-    "source": "wysu.org",
-    "theme": "press",
-    "date": "2027-01-01T11:15:00+00:00",
+    "date": "2027-01-01T19:30:00+00:00",
     "countries": [
      "RS"
     ]
@@ -745,8 +1505,9 @@
  },
  "feed_status": {
   "ACER": {
-   "ok": false,
-   "tried": "https://www.acer.europa.eu/rss.xml -> URLError"
+   "ok": true,
+   "url": "https://www.acer.europa.eu/rss.xml",
+   "items": 10
   },
   "ENTSOG": {
    "ok": true,
@@ -800,7 +1561,6 @@
   }
  },
  "errors": [
-  "ACER: https://www.acer.europa.eu/rss.xml -> URLError",
   "gdelt/FR: HTTPError",
   "gdelt/DE: HTTPError",
   "gdelt/NL: HTTPError",
@@ -809,21 +1569,7 @@
   "gdelt/IE: HTTPError",
   "gdelt/CH: HTTPError",
   "gdelt/AT: HTTPError",
-  "gdelt/IT: HTTPError",
-  "gdelt/PL: HTTPError",
-  "gdelt/SK: HTTPError",
-  "gdelt/HU: HTTPError",
-  "gdelt/RO: HTTPError",
-  "gdelt/GR: HTTPError",
-  "gdelt/BG: HTTPError",
-  "gdelt/SE: HTTPError",
-  "gdelt/DK: HTTPError",
   "gdelt/FI: HTTPError",
-  "gdelt/EE: HTTPError",
-  "gdelt/LV: HTTPError",
-  "gdelt/LT: HTTPError",
-  "gdelt/SI: HTTPError",
-  "gdelt/HR: HTTPError",
-  "gdelt/world: HTTPError"
+  "gdelt/HR: HTTPError"
  ]
 }
